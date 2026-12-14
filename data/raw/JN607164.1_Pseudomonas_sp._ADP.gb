@@ -1,0 +1,70 @@
+LOCUS       JN607164                1092 bp    DNA     linear   BCT 25-JUL-2016
+DEFINITION  Pseudomonas sp. ADP plasmid pADP1 cyanuric acid amidohydrolase
+            (atzD) gene, complete cds.
+ACCESSION   JN607164
+VERSION     JN607164.1
+KEYWORDS    .
+SOURCE      Pseudomonas sp. ADP
+  ORGANISM  Pseudomonas sp. ADP
+            Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria;
+            Pseudomonadales; Pseudomonadaceae; Pseudomonas.
+REFERENCE   1  (bases 1 to 1092)
+  AUTHORS   Changey,F., Devers-Lamrani,M., Rouard,N. and Martin-Laurent,F.
+  TITLE     In vitro evolution of an atrazine-degrading population under
+            cyanuric acid selection pressure: Evidence for the selective loss
+            of a 47kb region on the plasmid ADP1 containing the atzA, B and C
+            genes
+  JOURNAL   Gene 490 (1-2), 18-25 (2011)
+   PUBMED   21959051
+REFERENCE   2  (bases 1 to 1092)
+  AUTHORS   Changey,F., Devers,M., Rouard,N. and Martin-Laurent,F.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-AUG-2011) Soil and Environmental Microbiology
+            Laboratory, INRA, 17 rue Sully, Dijon, BP 86510 21065, France
+FEATURES             Location/Qualifiers
+     source          1..1092
+                     /organism="Pseudomonas sp. ADP"
+                     /mol_type="genomic DNA"
+                     /strain="ADPE"
+                     /isolation_source="agricultural soil"
+                     /db_xref="taxon:47660"
+                     /plasmid="pADP1"
+     gene            1..1092
+                     /gene="atzD"
+     CDS             1..1092
+                     /gene="atzD"
+                     /note="amidohydrolase ring-opening protein;
+                     amido_AtzD_TrzD"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="cyanuric acid amidohydrolase"
+                     /protein_id="AET43038.1"
+                     /translation="MYHIDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGN
+                     GCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPA
+                     IDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQ
+                     VKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESV
+                     LNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIE
+                     SLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASV
+                     VGHGMVYVSGGAEHQGPAGGGPFAVIARA"
+ORIGIN      
+        1 atgtatcaca tcgacgtttt ccgaatccct tgccacagcc ctggtgatac atcgggtctc
+       61 gaggatttga ttgaaacagg ccgcgttgcc cccgccgaca tcgtcgcggt aatgggcaag
+      121 accgagggca atggctgcgt caacgattac acgcgtgaat acgccaccgc catgcttgct
+      181 gcgtgccttg ggcgtcattt gcaactccca ccccatgagg tggaaaagcg ggtcgcgttt
+      241 gtgatgtcag gtgggacgga aggcgtgctg tccccccacc acacggtatt cgcaagacgt
+      301 ccggcaatcg acgcgcatcg tcccgctggc aaacgtctca cgcttggaat cgccttcacg
+      361 cgtgattttc tgccggagga aattggccgc cacgctcaga taacggagac agccggcgcc
+      421 gtcaaacgcg caatgcgaga tgccgggatc gcttcgattg acgatctgca ttttgtgcag
+      481 gtgaagtgtc cgctgctgac accagcaaag atcgcctcgg cgcgatcacg cggatgcgct
+      541 ccagtcacga cggatacgta tgaatcgatg ggctattcgc gcggcgcttc ggccctgggc
+      601 atcgctctcg ctacagaaga ggtgccctcc tcgatgctcg tagacgaatc agtgctgaat
+      661 gactggagtc tctcatcgtc actggcgtcg gcgtctgcag gcatcgaact ggagcacaac
+      721 gtggtgatcg ctattggcat gagcgagcag gcaaccagtg aactggtcat tgcccacggc
+      781 gtgatgagcg acgcgatcga cgcggcctcg gtgcggcgaa cgattgaatc gctgggcata
+      841 cgtagcgatg acgagatgga tcgcatcgtc aacgtattcg ccaaagcgga ggcgagcccg
+      901 gacggggttg tacgaggtat gcggcacacg atgctaagtg actccgacat taattcgacc
+      961 cgccatgcgc gggcggtcac cggcgcggcc attgcctcgg tagttgggca tggcatggtg
+     1021 tatgtgtccg gtggcgccga gcatcaggga cctgccggcg gcggcccttt tgcagtcatt
+     1081 gcccgcgctt aa
+//
+

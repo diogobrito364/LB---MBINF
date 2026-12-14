@@ -1,0 +1,881 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.17.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_629117</BlastOutput_query-ID>
+  <BlastOutput_query-def>AAK50270.1 atzA - atrazine chlorohydrolase [Pseudomonas sp. ADP]</BlastOutput_query-def>
+  <BlastOutput_query-len>474</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>10</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_629117</Iteration_query-ID>
+  <Iteration_query-def>AAK50270.1 atzA - atrazine chlorohydrolase [Pseudomonas sp. ADP]</Iteration_query-def>
+  <Iteration_query-len>474</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|P72156.2|</Hit_id>
+  <Hit_def>RecName: Full=Atrazine chlorohydrolase [Pseudomonas sp. ADP]</Hit_def>
+  <Hit_accession>P72156</Hit_accession>
+  <Hit_len>474</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>979.548</Hsp_bit-score>
+      <Hsp_score>2531</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>474</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>474</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>474</Hsp_identity>
+      <Hsp_positive>474</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>474</Hsp_align-len>
+      <Hsp_qseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRANMVANPAWRSL</Hsp_qseq>
+      <Hsp_hseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRANMVANPAWRSL</Hsp_hseq>
+      <Hsp_midline>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRANMVANPAWRSL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|Q9EYU0.1|</Hit_id>
+  <Hit_def>RecName: Full=Melamine deaminase [Paracidovorax citrulli]</Hit_def>
+  <Hit_accession>Q9EYU0</Hit_accession>
+  <Hit_len>474</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>960.288</Hsp_bit-score>
+      <Hsp_score>2481</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>474</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>474</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>465</Hsp_identity>
+      <Hsp_positive>469</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>474</Hsp_align-len>
+      <Hsp_qseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRANMVANPAWRSL</Hsp_qseq>
+      <Hsp_hseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQLYDWLFNVLYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINDNADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPAITPAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERLHWMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDDGNCNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRANMVANPAWRSL</Hsp_hseq>
+      <Hsp_midline>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQ YDWLFNV+YPGQKAMRPEDVAVAVRLYCAEAVRSGITTIN+NADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPA T AVTVEGMRWAQAFARDRAVMWTLHMAESDHDER+H MSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTD+GN NDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRANMVANPAWRSL</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|Q52725.2|</Hit_id>
+  <Hit_def>RecName: Full=S-triazine hydrolase; AltName: Full=N-ethylammeline chlorohydrolase [Gordonia rubripertincta]</Hit_def>
+  <Hit_accession>Q52725</Hit_accession>
+  <Hit_len>477</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>352.829</Hsp_bit-score>
+      <Hsp_score>904</Hsp_score>
+      <Hsp_evalue>3.6489e-116</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>474</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>475</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>203</Hsp_identity>
+      <Hsp_positive>282</Hsp_positive>
+      <Hsp_gaps>43</Hsp_gaps>
+      <Hsp_align-len>496</Hsp_align-len>
+      <Hsp_qseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYP------------GQKAMRPEDVAVAVRLYCAEAVR-----SGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQ----YHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLP-PERELAFLEEAQSRATAILQRANMVANPAWRSL</Hsp_qseq>
+      <Hsp_hseq>MTRIAITGGRVLTMDPERRVLEPGTVVVEDQFIAQVGS-------PTTSTSAAPKSSTPPGWQCSPASSTPTPTSHKSSSG---------VVHPMTATSSNGCTTCSIPASLPTQTTTSESEHCCTAPKPFVLASPLSSTTRTSDPTTS-PAPGPPGSPFTDAGIRAIYARMYFDAPRAELEELVATIHAKAPGAVR---MDESA-STDHVLADLDQLITRHDRTADGRIRVWPAPAIPFMVSEKGMKAAQEIAASRTDGWTMHVSEDPIEARVHSMNAPEYLHHLGCLDDRLLAAHCVHIDSRDIRLFRQHDVKISTQPVSNSYLAAGIAPVPEMLAHGVTVGIGTDDANCNDSVNLISDMKVLALIHRAAHRDASIITPEKIIEMATIDGARCIGMADQIGSLEAGKRADIITLDLRHAQTTPAHDLAATIVFQAYGNEVNDVLVNGSVVMRDRVLSFLPTPQEEKALYDDASERSAAMLARAGLTGTRTWQTL</Hsp_hseq>
+      <Hsp_midline>M  ++I  G ++TMD  RRVL    V V+D  I  +G        P      A      PG+  +             S G         VV+P               A  P     +   +C  A +     S +++    +D            + + + G+R +YARM+FD     ++  V  + A++P       M+E+A + D + A  DQ    +  TA GRI VWPAPA    V+ +GM+ AQ  A  R   WT+H++E   + R+H M+  EY+   G LD+RL  AHCV+ D +D+RL  +H+VK+++Q VSN+YL +G+APVPEM+  G+ VGIGTD+ N NDSVN+I DMK +A IHRA HRDA ++TPEKI+EMATIDGAR +GM  +IGS+E GKRAD+I LDLRH QTTP H LAATIVFQAYGNEV+ VL++G+VVM +R LSFLP P+ E A  ++A  R+ A+L RA +     W++L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|A3DEQ2.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Acetivibrio thermocellus ATCC 27405]</Hit_def>
+  <Hit_accession>A3DEQ2</Hit_accession>
+  <Hit_len>431</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>220.32</Hsp_bit-score>
+      <Hsp_score>560</Hsp_score>
+      <Hsp_evalue>1.6301e-65</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>428</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>140</Hsp_identity>
+      <Hsp_positive>226</Hsp_positive>
+      <Hsp_gaps>36</Hsp_gaps>
+      <Hsp_align-len>455</Hsp_align-len>
+      <Hsp_qseq>IQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPP-PADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLH----MAESDHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSR</Hsp_qseq>
+      <Hsp_hseq>IKNADIITCNASDDVLQGAFLGIKDGYIDFIDTKEDALKDFKADRIIDAKGKLVMPGLVNAHTHSGMTILRN-FANDLALEDWLFGNVLPVEEKLTPEDIYWGTLLGIAEMIKSGTTTFAD-----MYLHMEEVARAV-SETGIRANLCRSPLKDSDKSVEDAV------------------------RCFEYFKKWDNSFNGRIKVYIEVHSVYLFDEPSLRMSAEVAKEINTGIHIHVQETLKECEDSNKKYGMSPAEICCKTGIFDVPVIAAHCVHLSDGDMGIIRDKGVNVIHNPTSNLKLGSGIAKVDDMLKNGINVALGTDGAASNNNLNMFEEMHLAALIHKGVHMDPTLIGASCALKMATVNGAKALGFGGEIGEISKGMKADLILIDMDKTHLCPVNDPVSAVVYSAQSSDVDTVIIDGNIVMENRELKTIDEEKVKFNVKEIAKR</Hsp_hseq>
+      <Hsp_midline>I++  ++T +    VL  +++ ++DG I  +    +++    ADR+IDA+GK+V+PG +NAHTH    +LR   ++     DWLF  V P ++ + PED+     L  AE ++SG TT  +     +Y    E A AV  E G+R    R      D  ++  V                        R      ++  +  GRI V+    +        +R +   A++      +H    + E +   + +GMSPAE     G+ D  +  AHCV+    D+ ++    V V     SN  LGSG+A V +M++ G+ V +GTD   SN+++NM  +M   A IH+ VH D  ++     L+MAT++GA++LG   EIG I  G +ADLIL+D+      P +   + +V+ A  ++VDTV+IDGN+VMENR L  +  E+    ++E   R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|B0K2W0.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Thermoanaerobacter sp. X514] &gt;sp|B0K8R8.1| RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Thermoanaerobacter pseudethanolicus ATCC 33223]</Hit_def>
+  <Hit_accession>B0K2W0</Hit_accession>
+  <Hit_len>431</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>218.779</Hsp_bit-score>
+      <Hsp_score>556</Hsp_score>
+      <Hsp_evalue>6.31407e-65</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>462</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>431</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>140</Hsp_identity>
+      <Hsp_positive>237</Hsp_positive>
+      <Hsp_gaps>42</Hsp_gaps>
+      <Hsp_align-len>465</Hsp_align-len>
+      <Hsp_qseq>LSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPP--PADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAES----DHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQR</Hsp_qseq>
+      <Hsp_hseq>LLIKNVALLSMKEEQPLMENTNIYIEGDTITYIG----EINPDIKVDRVIDGTKKIATPGLINAHTHLGMSLLRNY-ADDVPLFDWLSKHIWPVESKLSAEDVYWGSLLSMIEMIYSGTTTF---CDMYFFMDEVAKATE---EVGIRGVLTRGIIEESDAEI----NKEKLRDTR------------------KLYNTWHNKADGRIKVMVGPHAPYTCSSSYLKEVVELAKELNTGIHIHVSETKKEVEESFQKHGKSPVKHLKDIGVFDVPTVAAHCVHVSDEDTEILKEMKVSPVYNPTSNAKLASGFAPVDQMLKKGINVALGTDGPASNNNLNMFEEIHFAATINKALNYDALAVPALEALKMATINGAKALLWDKEIGSIEVGKKADIVIIDIDKPHFYPHHNLISALAYTAQASDVDTVIINGKIIMENREIKTVDVEKVMYNVEK---RAKNLIQR</Hsp_hseq>
+      <Hsp_midline>L I++  L++M + + ++ ++ ++++   I  +G     + P    DRVID   K+  PG INAHTH+   LLR   +     +DWL   ++P +  +  EDV     L   E + SG TT     D   +   +  A     EVG+R V  R   +  D  I    +  K R  +                   L + +H  A GRI V   P      +   ++     A++      +H++E+    +   + HG SP ++++  G+ D     AHCV+   +D  +L    V       SNA L SG APV +M+++G+ V +GTD   SN+++NM  ++ F A I++A++ DA  +   + L+MATI+GA++L  D EIGSIE GK+AD++++D+  P   PHH+L + + + A  ++VDTV+I+G ++MENR +  +  E+ +  +E+   RA  ++QR</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>sp|Q0AYV2.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Syntrophomonas wolfei subsp. wolfei str. Goettingen G311]</Hit_def>
+  <Hit_accession>Q0AYV2</Hit_accession>
+  <Hit_len>431</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>216.853</Hsp_bit-score>
+      <Hsp_score>551</Hsp_score>
+      <Hsp_evalue>2.92494e-64</Hsp_evalue>
+      <Hsp_query-from>48</Hsp_query-from>
+      <Hsp_query-to>458</Hsp_query-to>
+      <Hsp_hit-from>46</Hsp_hit-from>
+      <Hsp_hit-to>425</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>140</Hsp_identity>
+      <Hsp_positive>221</Hsp_positive>
+      <Hsp_gaps>41</Hsp_gaps>
+      <Hsp_align-len>416</Hsp_align-len>
+      <Hsp_qseq>DRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAES--DHDE--RIHGMSPAEYMECYGLLDER-LQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATA</Hsp_qseq>
+      <Hsp_hseq>DHIIDGENQVLLPGFINAHTHAAMTLLRG-YADDLPLMEWLENKIWPLEAKLTPEDIYWGTMLAIVEMIKSGTTTFND-----MYFCMDEVARAVELS-GMRAVLAR---------------GMVGVGPE-------SEQAIEDSR--ELIGKWQGQAGGRISFRLGPHAPYTCPPAYLERVMQLSDELQAGIHIHVAETRVEYEDILKQYGKTPVSHLESLGLFQGRQVLAAHCVHLNEEEIGILHQYQVGVAHNPESNMKLASGIAPVPRMLESGIAVALGTDGASSNNNLDMLQEMRSSSFLHKVNTMDPMVLPAYQALEMATANGAISLGMGNELGRLEPGYRADMIIMNLKEAHMTPRYDLLANIVYSAQASDVNSVIIDGKIVMENREIKTFDEQEVL-----AKARETA</Hsp_hseq>
+      <Hsp_midline>D +ID   +V+LPGFINAHTH    LLRG  +      +WL N ++P +  + PED+     L   E ++SG TT N+     +Y    E A AV    G+R V AR                +    P+        E A+   R   L  ++ G AGGRIS    P          +      + +      +H+AE+  ++++  + +G +P  ++E  GL   R +  AHCV+ + +++ +LH++ V VA    SN  L SG+APVP M+E G+AV +GTD  +SN++++M+ +M+  + +H+    D  VL   + LEMAT +GA SLGM +E+G +E G RAD+I+++L+    TP + L A IV+ A  ++V++V+IDG +VMENR +     +  L     A++R TA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>sp|Q92342.1|</Hit_id>
+  <Hit_def>RecName: Full=Uncharacterized protein C1F8.04c [Schizosaccharomyces pombe 972h-]</Hit_def>
+  <Hit_accession>Q92342</Hit_accession>
+  <Hit_len>463</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>209.92</Hsp_bit-score>
+      <Hsp_score>533</Hsp_score>
+      <Hsp_evalue>3.21577e-61</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>474</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>463</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>145</Hsp_identity>
+      <Hsp_positive>240</Hsp_positive>
+      <Hsp_gaps>26</Hsp_gaps>
+      <Hsp_align-len>476</Hsp_align-len>
+      <Hsp_qseq>HGTLVTMDQYRRVLGDSWVHVQDGR--IVALGVHAESVPP-PADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERIHGM---SPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHN--VKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHP-QTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRANMVANPAWRSL</Hsp_qseq>
+      <Hsp_hseq>HANIITVNPTRDILIDGAILVKDGSNTIDDIGKTDRLVSIYPNEKHKSLEGHIVMPGLISLHVHLAQSLLRSA-ADDLPLISWLCDTVWKMQGNFTQEDGYVASQLTIAEMLKSGTTTFVEALFAQRY--GIEGAVKAVIESGIRGCIGKVVMDQ----------PRYATQTGVSMHEGLIENSNSLNQAVESHSKFHGKGNGRVEIWFGARTPGGVSEELYRKMVKIARANNIGITMHCAEVKADREFFASKEHTPMTYCKDLGLLGPKTVLAHMVHLDTQDLEILEKHGNGTSVAHCPVSNSKLGSGIAPLKEMLEKSIIVGIGCDGCPCNNTMDLLQEMKMASLLPKALHGDPSIVPAEKIVEMATINGAKALGRD-DLGSLEVGKKADFISLDLSNKLYAQPLRDLVSAVVYIATGADVATVVIDGKLIVEDHVLLTID---EPKLIDKAKKHGKKLQERAKVDVKGRWKEI</Hsp_hseq>
+      <Hsp_midline>H  ++T++  R +L D  + V+DG   I  +G     V   P ++     G +V+PG I+ H H+ Q LLR   +       WL + V+  Q     ED  VA +L  AE ++SG TT  E   +  Y   IE A+    E G+R    ++  D+             A    V +   + E + + ++      ++HG   GR+ +W    T   V+ E  R     AR   +  T+H AE   D         +P  Y +  GLL  +  +AH V+ D +D+ +L +H     VA   VSN+ LGSG+AP+ EM+E+ + VGIG D    N++++++ +MK  + + +A+H D  ++  EKI+EMATI+GA++LG D ++GS+E GK+AD I LDL +     P   L + +V+ A G +V TV+IDG +++E+  L  +    E   +++A+     + +RA +     W+ +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>sp|A5D1G6.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Pelotomaculum thermopropionicum SI]</Hit_def>
+  <Hit_accession>A5D1G6</Hit_accession>
+  <Hit_len>433</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>207.223</Hsp_bit-score>
+      <Hsp_score>526</Hsp_score>
+      <Hsp_evalue>1.71864e-60</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>462</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>432</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>147</Hsp_identity>
+      <Hsp_positive>229</Hsp_positive>
+      <Hsp_gaps>42</Hsp_gaps>
+      <Hsp_align-len>468</Hsp_align-len>
+      <Hsp_qseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPP--ADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAES-DHDERI---HGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQR</Hsp_qseq>
+      <Hsp_hseq>MANILIQGATVLTMEGPDGVYRDGEIAIAGNSILSVGPRG-SVPEGFRPGRSIDGTGMVAMPGFVNCHTHAAMTLLR-SYADDMPLMKWLSEKIWPVEERLQPEDIYWGTMLCCLEMIKSGTTTFADMYFS------MERVAAAVEESGMRACLSRGMIGVGSG----------ARK--------------AIDESLSFVREWNGGADGRITAMFGPHAPYTCPPEYLKKVVDLAAREGAGIHIHVAETRDEIEQIRAGYGTTPVRYLDAAGVFELPVLAAHCVHLDEGDIEILSAKRVGIAHCPESNMKLASGIAPVTELLQAGAAVGLGTDGAASNNNLDMLEEMRSASLLHKVSTGDPLALPSFEALRMATAGGALALGL-KDVGLLKPGMKADLILVDFRRPHLCPQHDLIAHLVYAAQSADVDTVIINGKVVMEKRQVLNLDEEKIMA---EAQKRALRLVNR</Hsp_hseq>
+      <Hsp_midline>M  + IQ  T++TM+    V  D  + +    I+++G    SVP      R ID  G V +PGF+N HTH    LLR   +       WL   ++P ++ ++PED+     L C E ++SG TT  +   S      +E   A   E G+R   +R       G          AR               A D   +   +++G A GRI+    P        E ++     A        +H+AE+ D  E+I   +G +P  Y++  G+ +  +  AHCV+ D  D+ +L    V +A    SN  L SG+APV E+++ G AVG+GTD   SN++++M+ +M+  + +H+    D   L   + L MAT  GA +LG+  ++G ++ G +ADLIL+D R P   P H L A +V+ A   +VDTV+I+G VVME R++  L  E+ +A   EAQ RA  ++ R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>sp|A5UMN6.1|</Hit_id>
+  <Hit_def>RecName: Full=5&apos;-deoxyadenosine deaminase; Short=5&apos;-dA deaminase; AltName: Full=5&apos;-methylthioadenosine deaminase; Short=MTA deaminase; AltName: Full=Adenosine deaminase; AltName: Full=S-adenosylhomocysteine deaminase; Short=SAH deaminase [Methanobrevibacter smithii ATCC 35061]</Hit_def>
+  <Hit_accession>A5UMN6</Hit_accession>
+  <Hit_len>435</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>206.838</Hsp_bit-score>
+      <Hsp_score>525</Hsp_score>
+      <Hsp_evalue>2.52753e-60</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>444</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>418</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>130</Hsp_identity>
+      <Hsp_positive>230</Hsp_positive>
+      <Hsp_gaps>44</Hsp_gaps>
+      <Hsp_align-len>451</Hsp_align-len>
+      <Hsp_qseq>QTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVW---PAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHD----ERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHH-LAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPER</Hsp_qseq>
+      <Hsp_hseq>NTILIKDALILNPLDFKEIKGS--LLIKNDKIAEIGTDIDE--SNVDKVIDAKGKILLPGFVNTHTHLSMTLFRG-LADDLSLDSWLNDNIWPMEANLTSEYCYIGALLGAIELIKSGTTTF---SDMYFYMEDVAKAVE---ESGIRAVLSYGMIDFGDD---------EKREHEI------------KENI-ALFEKCNGMADGRIKVFFGPHSPYTASKDLLEDVRW---LANEYNTGIHIHVSETQKEINDSLEAHDLRPFEYLDSIGFLGPDVVAAHSVWLSHNEIEIIKRNNVKISHNPCSNMKLASGIAPIQDLITNDICVGIGTDGASSNNNLDLIEELRTASLLQKVNLLNPKALTSNEALAMGTIKGAEVLGLEQEIGSIEVGKKADLILIDTNNANMVPDSSATSSNIIYSANGYNVDTTICDGKILMENRKLTTLDEEE</Hsp_hseq>
+      <Hsp_midline> T+ I+   ++    ++ + G   + +++ +I  +G   +      D+VIDA+GK++LPGF+N HTH++  L RG  +       WL + ++P +  +  E   +   L   E ++SG TT    +D   Y  ++  A+    E G+R V +    D  D          + R  ++            K+ I AL ++ +G A GRI V+    +P T +   +E +RW    A +      +H++E+  +       H + P EY++  G L   +  AH V+    ++ ++ R+NVK++    SN  L SG+AP+ +++   + VGIGTD  +SN+++++I +++  + + +    +   LT  + L M TI GA  LG++ EIGSIE GK+ADLIL+D  +    P     ++ I++ A G  VDT + DG ++MENR+L+ L  E </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>sp|Q8TRA4.2|</Hit_id>
+  <Hit_def>RecName: Full=5&apos;-deoxyadenosine deaminase; Short=5&apos;-dA deaminase; AltName: Full=5&apos;-methylthioadenosine deaminase; Short=MTA deaminase; AltName: Full=Adenosine deaminase; AltName: Full=S-adenosylhomocysteine deaminase; Short=SAH deaminase [Methanosarcina acetivorans C2A]</Hit_def>
+  <Hit_accession>Q8TRA4</Hit_accession>
+  <Hit_len>432</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>202.216</Hsp_bit-score>
+      <Hsp_score>513</Hsp_score>
+      <Hsp_evalue>1.07937e-58</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>464</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>431</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>139</Hsp_identity>
+      <Hsp_positive>234</Hsp_positive>
+      <Hsp_gaps>43</Hsp_gaps>
+      <Hsp_align-len>469</Hsp_align-len>
+      <Hsp_qseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHD-----ERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRAN</Hsp_qseq>
+      <Hsp_hseq>MADIIIKNAYVLTMDPDAGDLKNGTVVIEDGKITEIG---ENTKENADTVIDAKGSVVMPGLANTHTHAAMTLFRG-YADDLQLAEWLEKHIWPAEAQLKAEDVYKGSLLACLEMIKSGTTSF---ADMYFYMD--ETAKAVEAS-GLRASLS-----------HGLIELWNEEKGEADLKE-------GKRFVRA----WQGAADGRIKTMYGPHAPNTCSEEFLTKVKEEAHRDGAGLHIHVLETEAELNAMKER-YGKCSVHLLEDIGFFGPDVLAAHCVWLSDGDIEILRQREVNVSHNPISNMKLASGIAPVYKMLEKGVNVTLGTDGCASNNNLDLFEEIKTAALLHKVSTGNPTALPARQVLEMATVNGAKALGT--ETGMLKVGKKADMIVVDMKKPHLTPCFDVPSHLVYSAKGCDVRTTIVDGKVLMDNYRVLVMDEEK---VIEEARTAAEELVARAN</Hsp_hseq>
+      <Hsp_midline>M  + I++  ++TMD     L +  V ++DG+I  +G   E+    AD VIDA+G VV+PG  N HTH    L RG  +   Q  +WL   ++P +  ++ EDV     L C E ++SG T+    AD   Y    E A AV    G+R   +            G ++       + +L          K  + A    + G A GRI     P      + E +   +  A        +H+ E++ +     ER +G      +E  G     +  AHCV+    D+ +L +  V V+   +SN  L SG+APV +M+E+G+ V +GTD   SN+++++  ++K  A +H+    +   L   ++LEMAT++GA++LG   E G ++ GK+AD+I++D++ P  TP   + + +V+ A G +V T ++DG V+M+N R+  +  E+    +EEA++ A  ++ RAN</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>sp|A4J675.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Desulforamulus reducens MI-1]</Hit_def>
+  <Hit_accession>A4J675</Hit_accession>
+  <Hit_len>433</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>201.83</Hsp_bit-score>
+      <Hsp_score>512</Hsp_score>
+      <Hsp_evalue>1.79254e-58</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>429</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>137</Hsp_identity>
+      <Hsp_positive>232</Hsp_positive>
+      <Hsp_gaps>36</Hsp_gaps>
+      <Hsp_align-len>460</Hsp_align-len>
+      <Hsp_qseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGV-HAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAES----DHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSR</Hsp_qseq>
+      <Hsp_hseq>MNRLLIRGATILTMEGPEAIIETGELLIEDGWITHVGLPGSASGSFDMDEVIEADGQVAMPGFINCHTHAAMTLLR-GYADDLPLMTWLSEKIWPFEGRMTNEDIYWGTMLACLEMIKSGTTCFGD-----MYDCMHDVARAVE-KTGMRAMLSR---------------GMIGIAPTADKALIEAEE---------LARNWNGKADGRITVMVAPHAPYTCPPDYLDKAMNLAAKHKLGINIHLAETLTEFEDIKKQYGKTPVKHLDQLGLFKLPVLAAHCVHLDEEDMDILAQKAMGVAYNPQSNMKLASGIAPVAKLLELGATVGIGTDGTASNNNLDMLEELRAGSFLQKVSTMNPEVIPAYRALQMATIDGALCMGLGDRVGLIKEGMRGDVILLDTQQPHMCPRHNLVANIAYAANSSDVRTVVIDGKVVMLDRVVKTIDEERVMYEVRERAAR</Hsp_hseq>
+      <Hsp_midline>M  L I+  T++TM+    ++    + ++DG I  +G+  + S     D VI+A G+V +PGFIN HTH    LLR G +       WL   ++P +  M  ED+     L C E ++SG T   +     +Y    + A AV  + G+R + +R                +   +P  +   I  E          L+  ++G A GRI+V  AP        + +  A   A    +   +H+AE+    +  ++ +G +P ++++  GL    +  AHCV+ D +D+ +L +  + VA    SN  L SG+APV +++E G  VGIGTD   SN++++M+ +++  + + +    + +V+   + L+MATIDGA  +G+   +G I+ G R D+ILLD + P   P H+L A I + A  ++V TV+IDG VVM +R +  +  ER +  + E  +R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>sp|Q8PUQ3.2|</Hit_id>
+  <Hit_def>RecName: Full=5&apos;-deoxyadenosine deaminase; Short=5&apos;-dA deaminase; AltName: Full=5&apos;-methylthioadenosine deaminase; Short=MTA deaminase; AltName: Full=Adenosine deaminase; AltName: Full=S-adenosylhomocysteine deaminase; Short=SAH deaminase [Methanosarcina mazei Go1]</Hit_def>
+  <Hit_accession>Q8PUQ3</Hit_accession>
+  <Hit_len>432</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>198.364</Hsp_bit-score>
+      <Hsp_score>503</Hsp_score>
+      <Hsp_evalue>3.41058e-57</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>464</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>431</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>136</Hsp_identity>
+      <Hsp_positive>231</Hsp_positive>
+      <Hsp_gaps>43</Hsp_gaps>
+      <Hsp_align-len>469</Hsp_align-len>
+      <Hsp_qseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHD-----ERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRAN</Hsp_qseq>
+      <Hsp_hseq>MADIIIKNAYVLTMDPDAGDIKKGTVVIEDGKITEIGVKTKE---SADTVIDAKGSVVMPGLVNTHTHAAMTLFRG-YADDLQLAEWLEKHIWPAEAQLTAEDVYRGSLLACLEMIRSGTTSFAD-----MYFFMDETAKAVEAS-GLRASLS-----------HGLIELWNEEKGENDLKE-------GKRFVRA----WQGAAKGRIKTMYGPHAPNTCSDEFLAKVKEAARQDGAGLHIHVLETEAELLAMKER-YGKCSVHMLDDIGFFGPDVLAAHCVWLSDGDIEVLREKGVNVSHNPISNMKLASGTAPVYKMLERGVNVSLGTDGCASNNNLDLFEEMKTAALLHKLSTCNPTALPARQVLQMATVNGAKALGT--ETGMLKTGMKADMIIVDMKKPHLTPCFDVPSHLVYSAGGSDVRTTIVDGKILMQDYRVMVLDEQK---VIEEAQKAAEELVARVN</Hsp_hseq>
+      <Hsp_midline>M  + I++  ++TMD     +    V ++DG+I  +GV  +     AD VIDA+G VV+PG +N HTH    L RG  +   Q  +WL   ++P +  +  EDV     L C E +RSG T+  +     +Y    E A AV    G+R   +            G ++       + +L          K  + A    + G A GRI     P      + E +   +  AR       +H+ E++ +     ER +G      ++  G     +  AHCV+    D+ +L    V V+   +SN  L SG APV +M+ERG+ V +GTD   SN+++++  +MK  A +H+    +   L   ++L+MAT++GA++LG   E G ++TG +AD+I++D++ P  TP   + + +V+ A G++V T ++DG ++M++ R+  L  ++    +EEAQ  A  ++ R N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>sp|Q8U0P7.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Pyrococcus furiosus DSM 3638]</Hit_def>
+  <Hit_accession>Q8U0P7</Hit_accession>
+  <Hit_len>419</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.823</Hsp_bit-score>
+      <Hsp_score>499</Hsp_score>
+      <Hsp_evalue>9.76606e-57</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>432</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>397</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>127</Hsp_identity>
+      <Hsp_positive>227</Hsp_positive>
+      <Hsp_gaps>40</Hsp_gaps>
+      <Hsp_align-len>431</Hsp_align-len>
+      <Hsp_qseq>IQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHD----ERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVM</Hsp_qseq>
+      <Hsp_hseq>IKNGMIIYGDEFTIVRSD--VLIEDGVIKEVG---KNIRAPADMVIDASSHLVIPGLINAHTHVSMVLLR-GLAEDVPLQEWLQNYIWPRERELKRKDIYWGTLLGLVEMARSGVTTF---VDMYFH---IEEVAKATIEVGLRGFLG-----------YGMVDLENREKLEVEI----KETEKFYEYVTKINSPL-------VNFVLAPHAPYTCSLECLKWVSKKANQWNVPVTIHLSETKKEVEEIRKKYGMTPTQLLDEVGLLNEKLIAAHGVWLSEEELRMLSSANATVVHCPASNMKLGSGVFPLRKALDLGVNVALGTDGAASNNTLDMLREMRLASLLQKVAHLNPAIVKSEEILKMATVNPAKALGLKS--GVIKEGYIADLALINLRRPHLLPLNSPTSLLIYSARGGDVDTLFVNGEIVI</Hsp_hseq>
+      <Hsp_midline>I++G ++  D++  V  D  V ++DG I  +G   +++  PAD VIDA   +V+PG INAHTHV+ +LLR G +      +WL N ++P ++ ++ +D+     L   E  RSG+TT     D   +   IE       EVG+R                G VD       +VE+    +ET    + +T ++          ++   AP      ++E ++W    A    V  T+H++E+  +     + +GM+P + ++  GLL+E+L  AH V+   +++R+L   N  V     SN  LGSGV P+ + ++ G+ V +GTD   SN++++M+ +M+  + + +  H +  ++  E+IL+MAT++ A++LG+    G I+ G  ADL L++LR P   P +   + +++ A G +VDT+ ++G +V+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>sp|Q3AC64.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Carboxydothermus hydrogenoformans Z-2901]</Hit_def>
+  <Hit_accession>Q3AC64</Hit_accession>
+  <Hit_len>433</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.052</Hsp_bit-score>
+      <Hsp_score>497</Hsp_score>
+      <Hsp_evalue>3.25405e-56</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>444</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>418</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>135</Hsp_identity>
+      <Hsp_positive>230</Hsp_positive>
+      <Hsp_gaps>37</Hsp_gaps>
+      <Hsp_align-len>446</Hsp_align-len>
+      <Hsp_qseq>TLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERI----HGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPER</Hsp_qseq>
+      <Hsp_hseq>TILIKNTTVLDLNKFAAVEND--ILIEGNKISKIGVDIEVNDKENLKIIDGSNKVALPGLINGHTHVAMTLFRGA-SDDLPLMDWLNNVIWPSESRLTGEDVYWGSLLGIVEMIKSGTTTFCD-----MYFFMDEVAHAVE-QSGIRAILSR-----------GMV-ALDPENGEKGL----------KESIDFI-EKWQGKANGRITTALAPHAPYTCPPEFLKDVIWEAKRLNVPINIHISETLDEISIIKERYGTTPVRHLESLGLFEVKTIGAHLVHVDDEEIQILKRYQVGAIHNPQSNMKLASGIAPVAKMLEAGVLVGLGTDGAASNNDLDMIEELRAASYLQKVSSMNPEALNAKTSIAMATSLGARALGLT-EVGLLKEGYKADIILLNTNETNFYPRHNIFNLIAYSAKGADVDTVIVDGEIIMEKRQLTRLDEEK</Hsp_hseq>
+      <Hsp_midline>T+ I++ T++ ++++  V  D  + ++  +I  +GV  E       ++ID   KV LPG IN HTHV   L RG  S      DWL NV++P +  +  EDV     L   E ++SG TT  +     +Y    E A AV  + G+R + +R           G V AL   + +  L          K+ I  + +++ G A GRI+   AP        E ++     A+   V   +H++E+  +  I    +G +P  ++E  GL + +   AH V+ D +++++L R+ V       SN  L SG+APV +M+E G+ VG+GTD   SN+ ++MI +++  +++ +    + + L  +  + MAT  GAR+LG+  E+G ++ G +AD+ILL+       P H++   I + A G +VDTV++DG ++ME R+L+ L  E+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>sp|B5YLB7.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Thermodesulfovibrio yellowstonii DSM 11347]</Hit_def>
+  <Hit_accession>B5YLB7</Hit_accession>
+  <Hit_len>439</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>196.052</Hsp_bit-score>
+      <Hsp_score>497</Hsp_score>
+      <Hsp_evalue>3.47947e-56</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>440</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>420</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>132</Hsp_identity>
+      <Hsp_positive>228</Hsp_positive>
+      <Hsp_gaps>43</Hsp_gaps>
+      <Hsp_align-len>450</Hsp_align-len>
+      <Hsp_qseq>QTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGK---VVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQ-KAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITAL-SDQYHGTAGGRISVWPA--PATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDE----RIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFL</Hsp_qseq>
+      <Hsp_hseq>KTFIVRAQYLLTMNKKDEVIENGALVVEDGRIKDVGEFTEILKKYKDPSIPVYGNSYSALMPGFINTHTHAAMVLFRG-IADDLPLKQWLTEHIWPKEAKFLSPEFVHDGTSLACIEMLKSGTTTFN---DMYFFT---EAIAQAAKKLGIRAVVGQGVLDFPTASGKGADDYL----------------AKAKEFIEKYKSDEL---------ILPAVAPHAIYTCSRETLLKSKELALKNNVPIHIHLSETFHEVEECLKNNGKRPVKYLKNIGFLEGRITAAHSVWLDDEEIDIMAERNIGVSHCIESNLKLSSGIAPVAKMIKKGVKVSMGTDGAASNNNLDLLEEISIAAKVQKGITADPTVLDVKTCMKMLTIWAAESLGVEKEIGSIETGKRADLVLMNLRKPHLQPVYDIYSTIIYSAKASDIEDVFVNGILVILNGRHQFI</Hsp_hseq>
+      <Hsp_midline>+T  ++   L+TM++   V+ +  + V+DGRI  +G   E +    D  I   G     ++PGFIN HTH   +L RG  +       WL   ++P + K + PE V     L C E ++SG TT N   D   +    EA      ++G+R V  +   D      +G  D L                A AK+ I    SD+          + PA  P      + E +  ++  A    V   +H++E+ H+     + +G  P +Y++  G L+ R+  AH V+ D +++ ++   N+ V+  + SN  L SG+APV +M+++G+ V +GTD   SN++++++ ++   A + + +  D  VL  +  ++M TI  A SLG++ EIGSIETGKRADL+L++LR P   P + + +TI++ A  ++++ V ++G +V+ N R  F+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>sp|Q466Q9.1|</Hit_id>
+  <Hit_def>RecName: Full=5&apos;-deoxyadenosine deaminase; Short=5&apos;-dA deaminase; AltName: Full=5&apos;-methylthioadenosine deaminase; Short=MTA deaminase; AltName: Full=Adenosine deaminase; AltName: Full=S-adenosylhomocysteine deaminase; Short=SAH deaminase [Methanosarcina barkeri str. Fusaro]</Hit_def>
+  <Hit_accession>Q466Q9</Hit_accession>
+  <Hit_len>432</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>195.667</Hsp_bit-score>
+      <Hsp_score>496</Hsp_score>
+      <Hsp_evalue>4.04402e-56</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>464</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>431</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>134</Hsp_identity>
+      <Hsp_positive>230</Hsp_positive>
+      <Hsp_gaps>55</Hsp_gaps>
+      <Hsp_align-len>475</Hsp_align-len>
+      <Hsp_qseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSD------QYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHD-----ERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRAN</Hsp_qseq>
+      <Hsp_hseq>MADIIVKNAYVMTMDPDEGDLKNGTVVIEDGKITEIG---EKTSESADTVIDAKHSVVMPGLVNTHTHAAMTLFRG-YADDLQLADWLEGHIWPAEAKLTAEDVYKGSLLACLEMIRSGTTS-----------------------------FADMYF-YMDETAK----AVEASGLRASLCHGLIELWNEEKGATDLKEGKRFVRAWQGAADGRIKTMYGPHAPNTCSEEFLAKVREEANRDGAGIHIHLLETEAELLAMKER-YGKCSVHLLEDIGFLGPDVLAAHCVWLSDGDIEILGKRGVNVSHNVISNMKLASGIAPVYKMLEKGVNVSLGTDGCASNNNLDLFEEMKTAALLHKVNTFSPTALPARQVLQMGTVNGAKALGT--ETGMLKVGMKADLIVVDMKKAHLTPCFDVPSHLVYSAKGSDVRTTIVNGKVLMDDYKVLALDEQK---VMEDAQKAAEELVTRVN</Hsp_hseq>
+      <Hsp_midline>M  + +++  ++TMD     L +  V ++DG+I  +G   E     AD VIDA+  VV+PG +N HTH    L RG  +   Q  DWL   ++P +  +  EDV     L C E +RSG T+                             +A M+F  MD   +    A++A   +  LC  + E    +   T L +       + G A GRI     P      + E +   +  A        +H+ E++ +     ER +G      +E  G L   +  AHCV+    D+ +L +  V V+  V+SN  L SG+APV +M+E+G+ V +GTD   SN+++++  +MK  A +H+        L   ++L+M T++GA++LG   E G ++ G +ADLI++D++    TP   + + +V+ A G++V T +++G V+M++ ++  L  ++    +E+AQ  A  ++ R N</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>sp|B1I2P4.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Candidatus Desulforudis audaxviator MP104C]</Hit_def>
+  <Hit_accession>B1I2P4</Hit_accession>
+  <Hit_len>430</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>193.741</Hsp_bit-score>
+      <Hsp_score>491</Hsp_score>
+      <Hsp_evalue>1.89418e-55</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>22</Hsp_hit-from>
+      <Hsp_hit-to>425</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>141</Hsp_identity>
+      <Hsp_positive>208</Hsp_positive>
+      <Hsp_gaps>40</Hsp_gaps>
+      <Hsp_align-len>437</Hsp_align-len>
+      <Hsp_qseq>VHVQDGRIVALGVHAESVPPP--ADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVE-LCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHD-ERI---HGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSR</Hsp_qseq>
+      <Hsp_hseq>VAVEEGRIVFAGPTG-AVPGTFEADETIDATGMVATPGLVNCHTHAAMTLFRG-YADDLPLMEWLTRKIWPVENLLTGDDIYWGSLLAGLEMLKSGTTT-----------------------------FADQYFE-MD-RVAQAVEEIGLRASLCRGLIGVSEHAEKALAEGCEFVRRWHGAAAGRISAMLGPHAPYTCPPAYLKKVVAASEELDVGLHIHLSETRTEIEQIKAEYGCSPIALMEETGLFHRPVLAAHCVHLSEADIKILARRGVGVAHNPQSNMKLASGIAPVVRMLAAGVRVGIGTDGAASNNDLNMVEEMRTAALLQKVAQGDPTVLPAGLVLEMATAGGARVLGLEDRIGTLEVGKRADVVLWRVNQPHLCPAHNYQAHLVYSAGRADVDTVIVDGHVVMRGRRVLTVDEETVLRQAERTARR</Hsp_hseq>
+      <Hsp_midline>V V++GRIV  G    +VP    AD  IDA G V  PG +N HTH    L RG  +      +WL   ++P +  +  +D+     L   E ++SG TT                             +A  +F+ MD R+   V+ +  R+     L  + E    A         ++HG A GRIS    P          ++   A + +  V   +H++E+  + E+I   +G SP   ME  GL    +  AHCV+    D+++L R  V VA    SN  L SG+APV  M+  G+ VGIGTD   SN+ +NM+ +M+  A + +    D  VL    +LEMAT  GAR LG++  IG++E GKRAD++L  +  P   P H+  A +V+ A   +VDTV++DG+VVM  RR+  +  E  L   E    R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>sp|Q8R9L4.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Caldanaerobacter subterraneus subsp. tengcongensis MB4]</Hit_def>
+  <Hit_accession>Q8R9L4</Hit_accession>
+  <Hit_len>433</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>192.971</Hsp_bit-score>
+      <Hsp_score>489</Hsp_score>
+      <Hsp_evalue>3.49972e-55</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>461</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>429</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>136</Hsp_identity>
+      <Hsp_positive>233</Hsp_positive>
+      <Hsp_gaps>41</Hsp_gaps>
+      <Hsp_align-len>464</Hsp_align-len>
+      <Hsp_qseq>TLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPP-PADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHD--ERI--HGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQ</Hsp_qseq>
+      <Hsp_hseq>NLLIKNVNLLSMEE-DKVLEGVNVYVEGDTIKHIG---ELLPDVKVDVVIEGKDKLAMPGLINAHTHLGMSLFRN-YANDVPLFDWLTKYIWPLEARLTAEDVYWGSLLSMIEMIYSGTTTY---CDMYFF---MEEVAKATEEIGIRGVISRGIIEEQDAKVN-------------------EEKL--KDT-ENLYNAWNGKAEGRIKVMVGPHAPYTCGPTYLKEILDLAKRLGTGIHIHVSETKREVEESLEKYGKTPVQHLKDLGIFEVPTVAAHCVHLTDEDIEVLKEMKVSPVYNPTSNLKLASGFAPVEKMLKKGINVALGTDGPASNNNLNMFEEIHFAATINKALNEDALSVPAFEALKMATVSGARALLWEREIGTIEVGKKADVILIDLNKPHLHPKNDLISALAYSVQGSDVDTVIVNGKVIMEKREIKTVDVER---VYYEVEKRAQNLIR</Hsp_hseq>
+      <Hsp_midline> L I++  L++M++  +VL    V+V+   I  +G   E +P    D VI+ + K+ +PG INAHTH+   L R   ++    +DWL   ++P +  +  EDV     L   E + SG TT     D   +   +E       E+G+R V +R   +  D ++                    EE    KD    L + ++G A GRI V   P          ++     A+       +H++E+  +  E +  +G +P ++++  G+ +     AHCV+   +D+ +L    V       SN  L SG APV +M+++G+ V +GTD   SN+++NM  ++ F A I++A++ DA  +   + L+MAT+ GAR+L  + EIG+IE GK+AD+IL+DL  P   P + L + + +   G++VDTV+++G V+ME R +  +  ER      E + RA  +++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>sp|O27549.1|</Hit_id>
+  <Hit_def>RecName: Full=5&apos;-deoxyadenosine deaminase; Short=5&apos;-dA deaminase; AltName: Full=5&apos;-methylthioadenosine deaminase; Short=MTA deaminase; AltName: Full=Adenosine deaminase; AltName: Full=S-adenosylhomocysteine deaminase; Short=SAH deaminase [Methanothermobacter thermautotrophicus str. Delta H]</Hit_def>
+  <Hit_accession>O27549</Hit_accession>
+  <Hit_len>427</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>192.2</Hsp_bit-score>
+      <Hsp_score>487</Hsp_score>
+      <Hsp_evalue>6.52894e-55</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>440</Hsp_query-to>
+      <Hsp_hit-from>24</Hsp_hit-from>
+      <Hsp_hit-to>409</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>127</Hsp_identity>
+      <Hsp_positive>207</Hsp_positive>
+      <Hsp_gaps>37</Hsp_gaps>
+      <Hsp_align-len>419</Hsp_align-len>
+      <Hsp_qseq>VHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHD----ERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFL</Hsp_qseq>
+      <Hsp_hseq>VLIEDNRIA--DVSNTLSPGDADTVIDGTGKLLIPGLVNTHTHLSMTLFRG-IADDLPLDRWLNDHIWPAEARLNGDYCYAGALLGCIEMIRSGTTSFN---DMYFYMDHVARAVE---EAGLRCVISHGMIDL--GDTEKMTAELRESRRIIKEC--------------------HGMADDRIRVALGPHSPYTCSEELLKETAALADKNDLMIHIHVSETENEVSEVSRSHGMTPVEYLDEVGVLGPRTVAAHCVWLKDWEIDVLAERDVKVSHNPSSNMKLASGVSPVARLLQRGVNVSLGTDGAASNNNLDMFQEMKTASLLQKVNLEDPTALPAMDVFSMATLNGARALGID--AGLIAPGKLADIVILNTRRPHLTPWRNPPSHTVYSASGADVDTVICDGRILLRDGELEVL</Hsp_hseq>
+      <Hsp_midline>V ++D RI    V     P  AD VID  GK+++PG +N HTH++  L RG  +       WL + ++P +  +  +       L C E +RSG T+ N   D   Y  ++  A+    E G+R V +    D   G  +     L+     ++ C                    HG A  RI V   P +    + E ++   A A    +M  +H++E++++     R HGM+P EY++  G+L  R   AHCV+    ++ +L   +VKV+    SN  L SGV+PV  +++RG+ V +GTD   SN++++M  +MK  + + +    D   L    +  MAT++GAR+LG+D   G I  GK AD+++L+ R P  TP  +  +  V+ A G +VDTV+ DG +++ +  L  L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>sp|Q2RJW1.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Moorella thermoacetica ATCC 39073]</Hit_def>
+  <Hit_accession>Q2RJW1</Hit_accession>
+  <Hit_len>428</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>192.2</Hsp_bit-score>
+      <Hsp_score>487</Hsp_score>
+      <Hsp_evalue>6.96883e-55</Hsp_evalue>
+      <Hsp_query-from>20</Hsp_query-from>
+      <Hsp_query-to>444</Hsp_query-to>
+      <Hsp_hit-from>18</Hsp_hit-from>
+      <Hsp_hit-to>416</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>133</Hsp_identity>
+      <Hsp_positive>211</Hsp_positive>
+      <Hsp_gaps>40</Hsp_gaps>
+      <Hsp_align-len>432</Hsp_align-len>
+      <Hsp_qseq>VLGDSWVHVQDGRIVALGVHAESVPP--PADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAES-----DHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPER</Hsp_qseq>
+      <Hsp_hseq>VIGKGVIAINDDRLHYVG-PAGGLPAGWQADTVIDAGDMVALPGLVNAHTHAAMTLLR-SYADDLPLKQWLEEKIWPREDRLEREDIYWGSKIALLEMIRSGTTT-----------------------------FADMYF-HMDAVAGAVVEAGLRASLCQGLIGLQDTSNKRLEAGISMVKEWHGAGEGRITTMLGPHAPNTCTPEYLTRVAETAAGLGVGLHIHLAETRGEVEDVKAR-YGATPVALVNKLGLLDLPVLAAHCVHLTTEEIAILAEKKVGVAHCPESNLKLASGVAPVKEMLAAGVNVAIGTDGASSNNNLDMVAETRTAALLAKGITGDPTVVPAHQALVMATLNGARALGLEKEIGTLEAGKKADLILVDMRQPHLMPPNDVEANLVYAARGSDVDTVIVNGKILMARGEVKTLDAEE</Hsp_hseq>
+      <Hsp_midline>V+G   + + D R+  +G  A  +P    AD VIDA   V LPG +NAHTH    LLR   +       WL   ++P +  +  ED+    ++   E +RSG TT                             +A M+F  MD      V+A    S    L  + + +    +   ++  ++HG   GRI+    P      T E +      A    V   +H+AE+     D   R +G +P   +   GLLD  +  AHCV+   +++ +L    V VA    SN  L SGVAPV EM+  G+ V IGTD  +SN++++M+ + +  A + + +  D  V+   + L MAT++GAR+LG++ EIG++E GK+ADLIL+D+R P   P + + A +V+ A G++VDTV+++G ++M    +  L  E </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>sp|Q67NQ5.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Symbiobacterium thermophilum IAM 14863]</Hit_def>
+  <Hit_accession>Q67NQ5</Hit_accession>
+  <Hit_len>436</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>189.504</Hsp_bit-score>
+      <Hsp_score>480</Hsp_score>
+      <Hsp_evalue>8.08428e-54</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>432</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>144</Hsp_identity>
+      <Hsp_positive>223</Hsp_positive>
+      <Hsp_gaps>35</Hsp_gaps>
+      <Hsp_align-len>461</Hsp_align-len>
+      <Hsp_qseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAES----DHDERIHGMSPAEYMECYGLLDER-LQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIG-DMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSR</Hsp_qseq>
+      <Hsp_hseq>MERLVIEGGTVLPMTGQADVYENGVVLVEAGRIVYAGPRDGAPHLAGARRIDASGRIVMPGIVNTHCHAAMTLLRGYADDMR-LMEWLQTKIWPAEARMTADDVYWGTALGAYEMLSGGITTFLD----MYFPAD--AVARAIQDTGIRGIVARGIIG-----VGGPSEAL----------SRLDESREAFHR-------WNGKAGGRITFMVGPHAPYTCPPDALQACAELADELGVGIHIHLSETRDEVEEARRNWGKSPIRHVYDLGLMKGRHVVAAHCVHVDDDDIAILAETGTGVCHCPVSNLKLASGRTPVAKMRRKGVAVGFGTDGASSENMLHILGSEMRIGAIQAKELEGDPAVYTAYDAVAMATIEAARVLGMESEIGSLEPGKKADLILIDAERPHLTPNHDVFALIAYSALPGDVVMTIVDGRIVYEDGRLTTMDGREIMARVREAAAR</Hsp_hseq>
+      <Hsp_midline>M+ L I+ GT++ M     V  +  V V+ GRIV  G    +      R IDA G++V+PG +N H H    LLRG     R   +WL   ++P +  M  +DV     L   E +  GITT  +      +P +  A      + G+R + AR         + G  +AL          S ++E+  A  R       ++G AGGRI+    P        + ++     A +  V   +H++E+    +   R  G SP  ++   GL+  R +  AHCV+ D  D+ +L      V    VSN  L SG  PV +M  +G+AVG GTD  +S + ++++G +M+  A   + +  D  V T    + MATI+ AR LGM+ EIGS+E GK+ADLIL+D   P  TP+H + A I + A   +V   ++DG +V E+ RL+ +     +A + EA +R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>sp|Q891Y7.2|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Clostridium tetani E88]</Hit_def>
+  <Hit_accession>Q891Y7</Hit_accession>
+  <Hit_len>429</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>187.963</Hsp_bit-score>
+      <Hsp_score>476</Hsp_score>
+      <Hsp_evalue>2.64707e-53</Hsp_evalue>
+      <Hsp_query-from>3</Hsp_query-from>
+      <Hsp_query-to>451</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>421</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>225</Hsp_positive>
+      <Hsp_gaps>39</Hsp_gaps>
+      <Hsp_align-len>454</Hsp_align-len>
+      <Hsp_qseq>TLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVR-VVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERI----HGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEE</Hsp_qseq>
+      <Hsp_hseq>SILIENVMIVTMDEEQDVIKEGYILIKEDKIKEVNLGAYLGNKENLYIINGEGRCAIPGLVNAHTHAGMTIFRG-YGEGLPLMRWLNEKIWPIESKLKGEHVKIATELAALEMLRSGTTCFN---DMYFYE---EQVVKVAKEFNIRGIIGVSIMGDSWEHQLKEAIDI---------------DKKIKEDK------------SGLLDSMIAPHSPYTLSKEALESIGKEAKLQNKNIHIHISETQDEVNIIKEKYNKTPCEFLQSVGIFNSKVAAAHCVYLTDEDMNILKQNGTSVIYNPQSNMKLASGIAKIAEMIDMDINVCLGTDGTSSNNNLNMIEEMETGTILQKLYYKDATKLSAKKALEMATYNGAKALINNKKLGKIKKDYLADIALLDLNKPNMLPVNDIHSNIVFSANGSEIDYVIVNGSVVMEKGEFKHIDEEKVLYNFKE</Hsp_hseq>
+      <Hsp_midline>++ I++  +VTMD+ + V+ + ++ +++ +I  + + A         +I+  G+  +PG +NAHTH    + RG    G     WL   ++P +  ++ E V +A  L   E +RSG T  N   D   Y    E  + V  E  +R ++   +  D  + +++  +D                +  + +D+             G +    AP +   ++ E +      A+ +     +H++E+  +  I    +  +P E+++  G+ + ++  AHCVY   +D+ +L ++   V     SN  L SG+A + EM++  + V +GTD  +SN+++NMI +M+    + +  ++DA  L+ +K LEMAT +GA++L  + ++G I+    AD+ LLDL  P   P + + + IVF A G+E+D V+++G+VVME      +  E+ L   +E</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>sp|Q24UA2.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Desulfitobacterium hafniense Y51]</Hit_def>
+  <Hit_accession>Q24UA2</Hit_accession>
+  <Hit_len>431</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>187.193</Hsp_bit-score>
+      <Hsp_score>474</Hsp_score>
+      <Hsp_evalue>6.31487e-53</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>461</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>429</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>131</Hsp_identity>
+      <Hsp_positive>221</Hsp_positive>
+      <Hsp_gaps>45</Hsp_gaps>
+      <Hsp_align-len>443</Hsp_align-len>
+      <Hsp_qseq>VHVQDGRIVALGVHA---ESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERI----HGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQ</Hsp_qseq>
+      <Hsp_hseq>IGIENDRILFVGEKGSAPDSFIP--DQIIDLPEDVVMPGLINTHTHAAMTMLRS-YADDLPLMPWLQTKIWPFEDKMSDEDIYWGTLLALGEMIQSGTTTMLD-----MYASMDQVAKAVL-EAGTRGVLSR-------GLIGNAPNGERAFAENIDLVK-----------------NYHGAGQGRIQVMFGPHAPYTCSGEFLQRVKQEADRLGVGIHIHVAETEDEIKTIKEQYGKTPVQWLEELGLFGGHVVAAHCVHLTEEDQEIMAQNKVFIAHNPESNMKLNSGTAPIPELRSRGVVVGLGTDGTSSNNNLDMFGEMRSAAFQQKLV-KGATALPAYEVLQMATVDGARTLGL-HDVGVLAPGYKADLISINFDQPHFYPRFSIPAHLVYVAHAGDVRTVMVDGKILMQERQLMTIDIKR---VCREVEKRAKGIAQ</Hsp_hseq>
+      <Hsp_midline>+ +++ RI+ +G      +S  P  D++ID    VV+PG IN HTH    +LR   +       WL   ++P +  M  ED+     L   E ++SG TT+ +     +Y    + A AV  E G R V +R       G I    +  +A +  ++L                    YHG   GRI V   P      + E ++  +  A    V   +H+AE++ + +     +G +P +++E  GL    +  AHCV+   +D  ++ ++ V +A    SN  L SG AP+PE+  RG+ VG+GTD  +SN++++M G+M+  A   + V + A  L   ++L+MAT+DGAR+LG+ H++G +  G +ADLI ++   P   P   + A +V+ A+  +V TV++DG ++M+ R+L  +  +R      E + RA  I Q</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>sp|Q2NHL6.1|</Hit_id>
+  <Hit_def>RecName: Full=5&apos;-deoxyadenosine deaminase; Short=5&apos;-dA deaminase; AltName: Full=5&apos;-methylthioadenosine deaminase; Short=MTA deaminase; AltName: Full=Adenosine deaminase; AltName: Full=S-adenosylhomocysteine deaminase; Short=SAH deaminase [Methanosphaera stadtmanae DSM 3091]</Hit_def>
+  <Hit_accession>Q2NHL6</Hit_accession>
+  <Hit_len>425</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>186.037</Hsp_bit-score>
+      <Hsp_score>471</Hsp_score>
+      <Hsp_evalue>1.30857e-52</Hsp_evalue>
+      <Hsp_query-from>47</Hsp_query-from>
+      <Hsp_query-to>443</Hsp_query-to>
+      <Hsp_hit-from>43</Hsp_hit-from>
+      <Hsp_hit-to>412</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>117</Hsp_identity>
+      <Hsp_positive>199</Hsp_positive>
+      <Hsp_gaps>35</Hsp_gaps>
+      <Hsp_align-len>401</Hsp_align-len>
+      <Hsp_qseq>ADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHD----ERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPE</Hsp_qseq>
+      <Hsp_hseq>ASKVIDGTNKITMPGLVNTHSHVAMTLLR-GVGDDEELQTWLNDYIWPKEAKLDEKLVYAGSKLAMAEMIKTGTTTFND-----MYFYMEETAKAVE-ESGIRGVLGYGMIDLFDDEKRK------------------QEIKATKNLIK----NSHNTANGRVQVAVAPHAPYTCSKELLSESKKLANKHNLKLHIHVSETQQEVNDLEKQRNQTPFEYLDSIDLLDENTIAAHGVWTTDNEMKLLKEKQVSISHNPSSNMKLASGIAPVSKYIKNDINVAIGTDGVSSNNNLDMFSEMKLTALLQKVNTMNAKTLPAQATFNMATENGARALGIN--TGSIKEGKLADIVLVNMNVPHMIPVRNPLSNIIYSALGSDVDTVICDGQLLLEDKKLLTINEE</Hsp_hseq>
+      <Hsp_midline>A +VID   K+ +PG +N H+HV   LLR G     +   WL + ++P +  +  + V    +L  AE +++G TT N+     +Y    E A AV  E G+R V      D  D   +                   +E    K+ I       H TA GR+ V  AP      + E +  ++  A    +   +H++E+  +    E+    +P EY++   LLDE    AH V+    +++LL    V ++    SN  L SG+APV + ++  + V IGTD  +SN++++M  +MK  A + +    +A  L  +    MAT +GAR+LG++   GSI+ GK AD++L+++  P   P  +  + I++ A G++VDTV+ DG +++E+++L  +  E</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>sp|B8FRL9.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Desulfitobacterium hafniense DCB-2]</Hit_def>
+  <Hit_accession>B8FRL9</Hit_accession>
+  <Hit_len>431</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>186.037</Hsp_bit-score>
+      <Hsp_score>471</Hsp_score>
+      <Hsp_evalue>1.36553e-52</Hsp_evalue>
+      <Hsp_query-from>26</Hsp_query-from>
+      <Hsp_query-to>461</Hsp_query-to>
+      <Hsp_hit-from>25</Hsp_hit-from>
+      <Hsp_hit-to>429</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>133</Hsp_identity>
+      <Hsp_positive>221</Hsp_positive>
+      <Hsp_gaps>45</Hsp_gaps>
+      <Hsp_align-len>443</Hsp_align-len>
+      <Hsp_qseq>VHVQDGRIVALGVHA---ESVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERI----HGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQ</Hsp_qseq>
+      <Hsp_hseq>IGIENDRILFVGEKGSAPDSFIP--DQIIDLPEDVVMPGLINTHTHAAMTMLRS-YADDLPLMPWLQTKIWPFEDKMSDEDIYWGTLLALGEMIQSGTTTMLD-----MYASMDQVAKAVL-EAGTRGVLSR---------------GLIGNAPN-------GERAFAEN--MDLVKNYHGAGQGRIQVMFGPHAPYTCSGEFLQRVKQEADRLGVGIHIHVAETEDEIKTIKEQYGKTPVQWLEELGLFGGHVVAAHCVHLTEEDQEIMAQNKVFIAHNPESNMKLNSGTAPIPELRSRGVVVGLGTDGTSSNNNLDMFGEMRSAAFQQKLV-KGATALPAYEVLQMATVDGARTLGL-HDVGVLAPGYKADLISINFDQPHFYPRFSIPAHLVYVAHAGDVRTVMVDGKILMQERQLMTIDIKR---VCREVEKRAKGIAQ</Hsp_hseq>
+      <Hsp_midline>+ +++ RI+ +G      +S  P  D++ID    VV+PG IN HTH    +LR   +       WL   ++P +  M  ED+     L   E ++SG TT+ +     +Y    + A AV  E G R V +R                L   +P         E A A++    L   YHG   GRI V   P      + E ++  +  A    V   +H+AE++ + +     +G +P +++E  GL    +  AHCV+   +D  ++ ++ V +A    SN  L SG AP+PE+  RG+ VG+GTD  +SN++++M G+M+  A   + V + A  L   ++L+MAT+DGAR+LG+ H++G +  G +ADLI ++   P   P   + A +V+ A+  +V TV++DG ++M+ R+L  +  +R      E + RA  I Q</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>sp|Q9V0Y5.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Pyrococcus abyssi GE5]</Hit_def>
+  <Hit_accession>Q9V0Y5</Hit_accession>
+  <Hit_len>425</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.267</Hsp_bit-score>
+      <Hsp_score>469</Hsp_score>
+      <Hsp_evalue>2.65845e-52</Hsp_evalue>
+      <Hsp_query-from>42</Hsp_query-from>
+      <Hsp_query-to>450</Hsp_query-to>
+      <Hsp_hit-from>39</Hsp_hit-from>
+      <Hsp_hit-to>421</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>121</Hsp_identity>
+      <Hsp_positive>208</Hsp_positive>
+      <Hsp_gaps>36</Hsp_gaps>
+      <Hsp_align-len>414</Hsp_align-len>
+      <Hsp_qseq>SVPPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERI----HGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPEREL-AFLE</Hsp_qseq>
+      <Hsp_hseq>NINKPADEVLDVSKSLVIPSFINAHTHSPMVILRG-LAEDVPLMEWLQEYIWPVERKLRRKDVYWGSKLALIEMAHSGTSTF---VDMYFHMEEIAKATE---EVGLRAYLG-----------YGMVDLDDEEKRKIE----MRETEKLYEFIKKLD-------SSKVNFILAPHAPYTCSFDCLRWVSEKSREWNSLVTIHLAETQDEIKIIREKYGKSPVDVLEDVGLLNEKLIAAHGIWLSDEDIRKISSAGATIAHCPASNMKLGSGVFPMKKALENNVNVALGTDGAASNNTLDILREMRLASLLQKVIHRDPSIVKSEDIFRMATLNGAKALGL--KAGVIAEGYLADIAVIDLRKAHLLPVNSPLASIIFSARGGDVDTLIVGGEIVMLDSELLTVDEEKVIDKFLE</Hsp_hseq>
+      <Hsp_midline>++  PAD V+D    +V+P FINAHTH   ++LRG  +      +WL   ++P ++ +R +DV    +L   E   SG +T     D   +   I  A     EVG+R                G VD       ++E    M ET    + I  L          +++   AP      + + +RW    +R+   + T+H+AE+  + +I    +G SP + +E  GLL+E+L  AH ++   +D+R +      +A    SN  LGSGV P+ + +E  + V +GTD   SN++++++ +M+  + + + +HRD  ++  E I  MAT++GA++LG+  + G I  G  AD+ ++DLR     P +   A+I+F A G +VDT+++ G +VM +  L  +  E+ +  FLE</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>sp|Q2LTB7.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase 1; Short=MTA/SAH deaminase 1 [Syntrophus aciditrophicus SB]</Hit_def>
+  <Hit_accession>Q2LTB7</Hit_accession>
+  <Hit_len>443</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>185.652</Hsp_bit-score>
+      <Hsp_score>470</Hsp_score>
+      <Hsp_evalue>3.16414e-52</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>437</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>416</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>130</Hsp_identity>
+      <Hsp_positive>210</Hsp_positive>
+      <Hsp_gaps>35</Hsp_gaps>
+      <Hsp_align-len>438</Hsp_align-len>
+      <Hsp_qseq>IQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVPPPADR-VIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQ-KAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAE-SDHDERIHGMSPAEYMECY---GLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRL</Hsp_qseq>
+      <Hsp_hseq>ILGGTVLCLDETMTRIEDGALAIAGDAIAAVGTEREFRQRFTSRNIVDGKHSLILPGLVNSHTHAAMTCFRG-IADDMALMDWLGNYIFPAEARNVDPELVYWGSLLACAEMIKSGTTTFCD-----MYIFEEETARAAR-EAGMRCLLGEVLFD---------FPSPNVKTPQ---------EGLAYTR--KLLYRWSGDPLVRIAVEPHALYTCSRSL--LLEAGNLATEYQVPLALHLLENSSEKKQLQEKLGQDALSCLRELGLLNERLIAFHCVCLDDEDIETFRDEGCKAVYNPESNMKLASGFAPVSRMLREGICVGLGTDGCASNNNLDLFQEMDTAAKLEKVRHLDPTLMPAETVVRMATCQGARVLGMDGITGCLKAGMKADFILIDLNRPHLTPMYNPYSHLVYTVNGSDVKTVFINGKMVMKDRQL</Hsp_hseq>
+      <Hsp_midline>I  GT++ +D+    + D  + +    I A+G   E       R ++D +  ++LPG +N+HTH      RG  +      DWL N ++P + + + PE V     L CAE ++SG TT  +     +Y    E A A   E G+R +   + FD           +   ++PQ           +A  R   L  ++ G    RI+V P    T + ++  +  A   A +  V   LH+ E S   +++      + + C    GLL+ERL   HCV  D +D+        K      SN  L SG APV  M+  G+ VG+GTD   SN+++++  +M   A + +  H D  ++  E ++ MAT  GAR LGMD   G ++ G +AD IL+DL  P  TP ++  + +V+   G++V TV I+G +VM++R+L</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>sp|B5YDN9.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Dictyoglomus thermophilum H-6-12]</Hit_def>
+  <Hit_accession>B5YDN9</Hit_accession>
+  <Hit_len>426</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>184.111</Hsp_bit-score>
+      <Hsp_score>466</Hsp_score>
+      <Hsp_evalue>6.38961e-52</Hsp_evalue>
+      <Hsp_query-from>48</Hsp_query-from>
+      <Hsp_query-to>463</Hsp_query-to>
+      <Hsp_hit-from>42</Hsp_hit-from>
+      <Hsp_hit-to>426</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>122</Hsp_identity>
+      <Hsp_positive>212</Hsp_positive>
+      <Hsp_gaps>53</Hsp_gaps>
+      <Hsp_align-len>427</Hsp_align-len>
+      <Hsp_qseq>DRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWP---APATTTAVTVEGMRWAQAFARDRAVMWTL----HMAES----DHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQRA</Hsp_qseq>
+      <Hsp_hseq>DYIIDGKNKIALPGLVNTHTHLAMTLFRGF-ADDLPLEEWLEEKIWPQEAKLTADDVYWGSLLGICEMIRGG-----------------------------TIAFSDMYF-FMDEMAKAVAESGIKASLSVGMIGIAGDENETLNRGVSFAKNWHNAEDGRIRVMLGPHAPYTCPPSFLEKVI-------DKAIEMSLGIHTHLSETYLEVENIKNMYGLTPIRLMDRVGLFNVPVLAAHCVFVDDEEIEILSEKGVGVAHNPQSNLKLASGVAPVKKMLEKGVKVGLGTDGPASNNNLDMWEEIRLVATLHKGVERDPICVPARDALIMATKNGMEILGFENS-GIIKEGYKADLILVDVNKPHFYPRHNLVSHLVYSASSSDVDTVIVDGRILMEKRELKTLDEEK---IMYEAEKRAFELIKKS</Hsp_hseq>
+      <Hsp_midline>D +ID + K+ LPG +N HTH+   L RG  +      +WL   ++P +  +  +DV     L   E +R G                              + ++ M+F  MD   +   ++    S  V +  I  +     +R  + +  +H    GRI V     AP T     +E +        D+A+  +L    H++E+    ++ + ++G++P   M+  GL +  +  AHCV+ D +++ +L    V VA    SN  L SGVAPV +M+E+G+ VG+GTD   SN++++M  +++ +A +H+ V RD   +     L MAT +G   LG ++  G I+ G +ADLIL+D+  P   P H+L + +V+ A  ++VDTV++DG ++ME R L  L  E+    + EA+ RA  +++++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>sp|B8CX03.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Halothermothrix orenii H 168]</Hit_def>
+  <Hit_accession>B8CX03</Hit_accession>
+  <Hit_len>431</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>182.57</Hsp_bit-score>
+      <Hsp_score>462</Hsp_score>
+      <Hsp_evalue>3.33389e-51</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>455</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>429</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>128</Hsp_identity>
+      <Hsp_positive>224</Hsp_positive>
+      <Hsp_gaps>40</Hsp_gaps>
+      <Hsp_align-len>462</Hsp_align-len>
+      <Hsp_qseq>MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESV--PPPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAESDHD----ERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQ-TTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSR</Hsp_qseq>
+      <Hsp_hseq>MKILIKNVDVIYTADSNRSIIKNGYIIIQDNKIKEINDMDNLVYQSNDFDDVISGKGKMALPGLVNAHTHSAMTLLRGF-ADDMPLHKWLQEKIWPFEKTLIPEDIYWGAKLAILEMIKTGTTTF---ADMYFEMGQVAK---VVEEGGLRAVLSQGLIEANDGE-EGLNRALK-------FCL-----------------EWNNRADGRILTMLAPHAPYTCSPDFFRRVVDLSQEYNLGIHTHIAETKEEFQQIREKYDCTPLQYLEKTGALKRPVLAAHCIYITEEDMDLMAQKPIGVAYNPQSNMKLGSGIAPVTRMLSKGIKVGIGTDGTSSNNNLDLIEEARSGSFLQKVNDLDSTALPVDTVLKMLTVNGAKILGFD-KLGVLKEGYLADIILIGLNESTFYYPHYNNLSNLFYAGSGNDVTTVIVNGRVIMKDREVLTINEEEVYYKIEEIARR</Hsp_hseq>
+      <Hsp_midline>M+ L      + T D  R ++ + ++ +QD +I  +      V      D VI  +GK+ LPG +NAHTH    LLRG  +     + WL   ++P +K + PED+    +L   E +++G TT    AD     G +     V  E G+R V ++   +  DG  +G   ALK        C                  +++  A GRI    AP      + +  R     +++  +    H+AE+  +       +  +P +Y+E  G L   +  AHC+Y   +D+ L+ +  + VA    SN  LGSG+APV  M+ +G+ VGIGTD  +SN+++++I + +  + + +    D+  L  + +L+M T++GA+ LG D ++G ++ G  AD+IL+ L       PH++  + + +   GN+V TV+++G V+M++R +  +  E     +EE   R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>sp|B8E183.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Dictyoglomus turgidum DSM 6724]</Hit_def>
+  <Hit_accession>B8E183</Hit_accession>
+  <Hit_len>426</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>182.185</Hsp_bit-score>
+      <Hsp_score>461</Hsp_score>
+      <Hsp_evalue>4.2028e-51</Hsp_evalue>
+      <Hsp_query-from>48</Hsp_query-from>
+      <Hsp_query-to>462</Hsp_query-to>
+      <Hsp_hit-from>42</Hsp_hit-from>
+      <Hsp_hit-to>425</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>116</Hsp_identity>
+      <Hsp_positive>204</Hsp_positive>
+      <Hsp_gaps>39</Hsp_gaps>
+      <Hsp_align-len>419</Hsp_align-len>
+      <Hsp_qseq>DRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPEDVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRMDGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATTTAVTVEGMRWAQAFARDRAVMWTLHMAES----DHDERIHGMSPAEYMECYGLLDERLQVAHCVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDSVNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADLILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLEEAQSRATAILQR</Hsp_qseq>
+      <Hsp_hseq>DYVIEGKNKIALPGLVNTHTHLAMTLFRGF-ADDLPLKEWLEEKIWPQEAKLTAEDVYWGSLLGICEMIKGG-----------------------------TIAFADMYF-FMDEVAKAVSESGVKASLSVGMIGVSGNENEILNRGVNFAQNWHNAENGRIKVMLAPHAPYTCPPSFLEKVINKAVEMNLSIHTHLSETYLEVENIKNIYGLTPVRLMDRIGLFNVPVLAAHCVFVDDEEIEILSEKGVGVAHNPQSNLKLASGVAPVKKMVEKRVKIGLGTDGPASNNNLDLWEEIRLVATLHKGVEKDPVCIPAKEALNMATKNGMEILGFENS-GIIKEGYKADLILVNINKPHFYPRHNLISHLVYSALSSDVDTVIVDGKVLMEKRELKILDEEK---IMFEAEKRAFDLIKK</Hsp_hseq>
+      <Hsp_midline>D VI+ + K+ LPG +N HTH+   L RG  +      +WL   ++P +  +  EDV     L   E ++ G                              + +A M+F  MD   +   ++    S  V +  +        +R    +  +H    GRI V  AP          +      A +  +    H++E+    ++ + I+G++P   M+  GL +  +  AHCV+ D +++ +L    V VA    SN  L SGVAPV +MVE+ + +G+GTD   SN+++++  +++ +A +H+ V +D   +  ++ L MAT +G   LG ++  G I+ G +ADLIL+++  P   P H+L + +V+ A  ++VDTV++DG V+ME R L  L  E+    + EA+ RA  ++++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>

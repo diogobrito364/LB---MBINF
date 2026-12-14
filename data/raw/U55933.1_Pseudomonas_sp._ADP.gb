@@ -1,0 +1,97 @@
+LOCUS       PAU55933                1861 bp    DNA     linear   BCT 20-OCT-1998
+DEFINITION  Pseudomonas ADP atrazine chlorohydrolase (atzA) gene, complete cds.
+ACCESSION   U55933
+VERSION     U55933.1
+KEYWORDS    .
+SOURCE      Pseudomonas sp. ADP
+  ORGANISM  Pseudomonas sp. ADP
+            Bacteria; Pseudomonadati; Pseudomonadota; Gammaproteobacteria;
+            Pseudomonadales; Pseudomonadaceae; Pseudomonas.
+REFERENCE   1  (bases 1 to 1861)
+  AUTHORS   de Souza,M.L., Wackett,L.P., Boundy-Mills,K.L., Mandelbaum,R.T. and
+            Sadowsky,M.J.
+  TITLE     Cloning, characterization, and expression of a gene region from
+            Pseudomonas sp. strain ADP involved in the dechlorination of
+            atrazine
+  JOURNAL   Appl. Environ. Microbiol. 61 (9), 3373-3378 (1995)
+   PUBMED   7574646
+REFERENCE   2  (bases 1 to 1861)
+  AUTHORS   de Souza,M.L., Sadowsky,M.J. and Wackett,L.P.
+  TITLE     Atrazine chlorohydrolase from Pseudomonas sp. strain ADP: gene
+            sequence, enzyme purification, and protein characterization
+  JOURNAL   J. Bacteriol. 178 (16), 4894-4900 (1996)
+   PUBMED   8759853
+REFERENCE   3  (bases 1 to 1861)
+  AUTHORS   de Sozua,M.L., Sadowsky,M.J. and Wackett,L.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (22-APR-1996) Michael J. Sadowsky, Soil, Water, and
+            Climate, University of Minnesota, 1991 Upper Buford Circle, 439
+            BorH, St. Paul, MN 55108, USA
+REFERENCE   4  (bases 1 to 1861)
+  AUTHORS   de Sozua,M.L., Sadowsky,M.J. and Wackett,L.P.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-OCT-1998) Michael J. Sadowsky, Soil, Water, and
+            Climate, University of Minnesota, 1991 Upper Buford Circle, 439
+            BorH, St. Paul, MN 55108, USA
+  REMARK    Sequence update by submitter
+COMMENT     On Oct 19, 1998 this sequence version replaced gi:1493839.
+FEATURES             Location/Qualifiers
+     source          1..1861
+                     /organism="Pseudomonas sp. ADP"
+                     /mol_type="genomic DNA"
+                     /strain="ADP"
+                     /db_xref="taxon:47660"
+     gene            236..1660
+                     /gene="atzA"
+     CDS             236..1660
+                     /gene="atzA"
+                     /function="hydrolytically dechlorinates atrazine to
+                     hydroxyatrazine; hydrolase"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="atrazine chlorohydrolase"
+                     /protein_id="AAC64663.1"
+                     /translation="MQTLSIQHGTLVTMDQYRRVLGDSWVHVQDGRIVALGVHAESVP
+                     PPADRVIDARGKVVLPGFINAHTHVNQILLRGGPSHGRQFYDWLFNVVYPGQKAMRPE
+                     DVAVAVRLYCAEAVRSGITTINENADSAIYPGNIEAAMAVYGEVGVRVVYARMFFDRM
+                     DGRIQGYVDALKARSPQVELCSIMEETAVAKDRITALSDQYHGTAGGRISVWPAPATT
+                     TAVTVEGMRWAQAFARDRAVMWTLHMAESDHDERIHGMSPAEYMECYGLLDERLQVAH
+                     CVYFDRKDVRLLHRHNVKVASQVVSNAYLGSGVAPVPEMVERGMAVGIGTDNGNSNDS
+                     VNMIGDMKFMAHIHRAVHRDADVLTPEKILEMATIDGARSLGMDHEIGSIETGKRADL
+                     ILLDLRHPQTTPHHHLAATIVFQAYGNEVDTVLIDGNVVMENRRLSFLPPERELAFLE
+                     EAQSRATAILQRANMVANPAWRSL"
+ORIGIN      
+        1 ctcgggtaac ttcttgagcg cggccacagc agccttgatc atgaaggcga gcatggtgac
+       61 cttgacgccg ctcttttcgt tctctttgtt gaactgcacg cgaaaggctt ccaggtcggt
+      121 gatgtccgcg tcgtcgtggt tggtgacgtg cgggatgacc acccagttgc ggtgcaggtt
+      181 tttcgatggc ataatatctg cgttgcgacg tgtaacacac tattggagac atatcatgca
+      241 aacgctcagc atccagcacg gtaccctcgt cacgatggat cagtaccgca gagtccttgg
+      301 ggatagctgg gttcacgtgc aggatggacg gatcgtcgcg ctcggagtgc acgccgagtc
+      361 ggtgcctccg ccagcggatc gggtgatcga tgcacgcggc aaggtcgtgt tacccggttt
+      421 catcaatgcc cacacccatg tgaaccagat cctcctgcgc ggagggccct cgcacgggcg
+      481 tcaattctat gactggctgt tcaacgttgt gtatccggga caaaaggcga tgagaccgga
+      541 ggacgtagcg gtggcggtga ggttgtattg tgcggaagct gtgcgcagcg ggattacgac
+      601 gatcaacgaa aacgccgatt cggccatcta cccaggcaac atcgaggccg cgatggcggt
+      661 ctatggtgag gtgggtgtga gggtcgtcta cgcccgcatg ttctttgatc ggatggacgg
+      721 gcgcattcaa gggtatgtgg acgccttgaa ggctcgctct ccccaagtcg aactgtgctc
+      781 gatcatggag gaaacggctg tggccaaaga tcggatcaca gccctgtcag atcagtatca
+      841 tggcacggca ggaggtcgta tatcagtttg gcccgctcct gccactacca cggcggtgac
+      901 agttgaagga atgcgatggg cacaagcctt cgcccgtgat cgggcggtaa tgtggacgct
+      961 tcacatggcg gagagcgatc atgatgagcg gattcatggg atgagtcccg ccgagtacat
+     1021 ggagtgttac ggactcttgg atgagcgtct gcaggtcgcg cattgcgtgt actttgaccg
+     1081 gaaggatgtt cggctgctgc accgccacaa tgtgaaggtc gcgtcgcagg ttgtgagcaa
+     1141 tgcctacctc ggctcagggg tggcccccgt gccagagatg gtggagcgcg gcatggccgt
+     1201 gggcattgga acagataacg ggaatagtaa tgactccgta aacatgatcg gagacatgaa
+     1261 gtttatggcc catattcacc gcgcggtgca tcgggatgcg gacgtgctga ccccagagaa
+     1321 gattcttgaa atggcgacga tcgatggggc gcgttcgttg ggaatggacc acgagattgg
+     1381 ttccatcgaa accggcaagc gcgcggacct tatcctgctt gacctgcgtc accctcagac
+     1441 gactcctcac catcatttgg cggccacgat cgtgtttcag gcttacggca atgaggtgga
+     1501 cactgtcctg attgacggaa acgttgtgat ggagaaccgc cgcttgagct ttcttccccc
+     1561 tgaacgtgag ttggcgttcc ttgaggaagc gcagagccgc gccacagcta ttttgcagcg
+     1621 ggcgaacatg gtggctaacc cagcttggcg cagcctctag gaaatgacgc cgttgctgca
+     1681 tccgccgccc cttgaggaaa tcgctgccat cttggcgcgg ctcggattgg ggggcggaca
+     1741 tgaccttgat ggatacagaa ttgccatgaa tgcggcactt ccgtccttcg ctcgtgtgga
+     1801 atcgttggta ggtgagggtc gactgcgggc gccagcttcc cgaagaggtg aaaggcccga
+     1861 g
+//
+
