@@ -1,3 +1,36 @@
+# Ambientes virtuais Python
+.venv/
+venv/
+env/
+ENV/
+
+# Bytecode e caches Python
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
 .ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Variáveis de ambiente e credenciais (ex.: e-mail Entrez)
+.env
+.env.local
+
+# Editores e Sistema Operativo
+.vscode/
+.idea/
+*.swp
 .DS_Store
+Thumbs.db
+
+# Ficheiros de dados brutos/intermédios pesados (opcional: descomentar se não quiser versionar caches)
+# data/raw/*.gb
+# data/blast/*.xml
+# data/pdb/*.ent
+# data/pdb/*.pdb
