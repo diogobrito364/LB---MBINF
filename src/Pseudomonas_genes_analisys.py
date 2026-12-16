@@ -228,7 +228,7 @@ def blast_to_dataframe(blast_record, evalue_thresh=1e-10, cov_thresh=80.0, criti
         best_hsp = hit[0]
         evalue = best_hsp.annotations["evalue"]
 
-        # coordinates[1] corresponde à query; o fim é exclusivo
+        # coordinates[1] corresponde à query;
         q_start, q_end = best_hsp.coordinates[1][0], best_hsp.coordinates[1][-1]
         query_cov = 100 * (q_end - q_start) / query_len
 
