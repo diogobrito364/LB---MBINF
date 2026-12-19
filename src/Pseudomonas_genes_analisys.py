@@ -7,7 +7,7 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
-import py3Dmol
+
 import Bio
 from Bio import AlignIO, Blast, Entrez, ExPASy, Phylo, SeqIO, SwissProt
 from Bio.PDB import NeighborSearch, PDBList, PDBParser
@@ -15,6 +15,10 @@ from Bio.PDB.SASA import ShrakeRupley
 from Bio.Phylo.TreeConstruction import DistanceCalculator, DistanceTreeConstructor
 from Bio.Seq import Seq
 from Bio.SeqRecord import SeqRecord
+from pathlib import Path
+from Bio.PDB import PDBList, PDBParser
+from Bio.PDB.SASA import ShrakeRupley
+
 
 def search_ncbi_records(email, query, db="nuccore", retmax=20):
     """
@@ -332,6 +336,72 @@ def analyze_swissprot_record(uniprot_id, gene_name, output_dir="../data/raw", ex
 
     return record
 
+def strutural_analysis(pdb_id, letra_cadeia, residuos, pasta_pdb="pdb_dir", cofator=None, ligacoes=None):
+    
+    pasta_pdb = Path(pasta_pdb)
+
+    ficheiro = PDBList().retrieve_pdb_file(pdb_id, pdir=str(pasta_pdb), file_format="pdb")
+    estrutura = PDBParser(QUIET=True).get_structure(pdb_id, ficheiro)
+    cadeia = estrutura[0][letra_cadeia]
+
+    # Remover moléculas de água (no PDB têm o tipo "W")
+    for res in list(cadeia):
+        if res.id[0] == "W":
+            cadeia.detach_child(res.id)
+
+    # 1. Os resíduos (e o cofator) estão presentes?
+    print(f"=== 1. RESÍDUOS EM {pdb_id.upper()} (cadeia {letra_cadeia}) ===")
+    atomo_cof = None
+
+    if cofator is not None:
+        cofator = cofator.upper()
+        for res in cadeia:
+            if res.get_resname().strip() == cofator:
+                atomo_cof = list(res.get_atoms())[0]
+                print(f"Cofator {cofator} presente (posição {res.id[1]})")
+                break
+
+    for num in residuos:
+        if num in cadeia:
+            nome = cadeia[num].get_resname().strip()
+            print(f"{nome} {num}: presente")
+        else:
+            print(f"Resíduo {num}: NÃO encontrado")
+
+    # 2. Distâncias dos resíduos ao sítio
+    print("\n=== 2. DISTÂNCIAS (Å) ===")
+    if ligacoes is not None and atomo_cof is not None:
+        for num, atomo in ligacoes:
+            dist = atomo_cof - cadeia[num][atomo]
+            print(f"{cofator} - {num}({atomo}): {dist:.2f} Å")
+
+    # 3A. O sítio está livre de substrato? (procurar ligandos além da água e do cofator)
+    print("\n=== 3A. LIGANDOS ENCONTRADOS ===")
+    encontrou = False
+    for res in cadeia:
+        nome = res.get_resname().strip()
+        if res.id[0] != " " and nome != cofator:
+            encontrou = True
+            if atomo_cof is not None:
+                distancias = []
+                for atomo in res:
+                    distancias.append(atomo_cof - atomo)
+                print(f"{nome} {res.id[1]} -> dist. mínima ao {cofator}: {min(distancias):.2f} Å")
+            else:
+                print(f"{nome} {res.id[1]} presente")
+
+    if not encontrou:
+        print("Nenhum ligando encontrado.")
+
+    # 3B. O sítio está livre/aberto ao solvente? (SASA)
+    print(f"\n=== 3B. SASA NA CADEIA {letra_cadeia} (sonda 1,4 Å) ===")
+    ShrakeRupley(probe_radius=1.4).compute(cadeia, level="R")
+    for num in residuos:
+        if num in cadeia:
+            nome = cadeia[num].get_resname().strip()
+            print(f"{nome} {num}: {cadeia[num].sasa:.3f} Å²")
+
+
 
 def fetch_msa_sequences(email, accession_list, gene_name, output_dir=os.path.join("..", "data", "msa")):
     """
@@ -396,12 +466,9 @@ def run_msa_mafft(
 def plot_conservation_profile(
     alignment_file,
     gene_name,
-    target_residues=None,
     output_dir=os.path.join("..", "data", "msa"),
 ):
     """Calcula o consenso, gera o gráfico de conservação e destaca os resíduos alvo."""
-    if target_residues is None:
-        target_residues = {84: "F84", 328: "N328", 331: "S331"}
 
     os.makedirs(output_dir, exist_ok=True)
     img_file = os.path.join(output_dir, f"{gene_name}_conservacao.png")
@@ -417,25 +484,14 @@ def plot_conservation_profile(
         conservation.append(k / n)
         consensus += res if k / n >= 0.5 else "x"
 
-    # 2. Localizar as colunas dos resíduos alvo na 1.ª sequência
-    colunas_vermelhas = {}
-    pos = 0
-    for j, aa in enumerate(str(aln[0].seq)):
-        if aa != "-":
-            pos += 1
-            if pos in target_residues:
-                colunas_vermelhas[j + 1] = target_residues[pos]
 
     # 3. Desenhar e guardar o gráfico
     cols = range(1, len(conservation) + 1)
-    cores = ["#d9383a" if c in colunas_vermelhas else "#2c6b63" for c in cols]
+    cores = ["#2c6b63" for c in cols]
+    
 
     fig, ax = plt.subplots(figsize=(10, 4))
     ax.bar(cols, conservation, color=cores, width=0.85)
-
-    for col, nome in colunas_vermelhas.items():
-        ax.text(col, conservation[col - 1] + 0.03, nome, color="#d9383a",
-                ha="center", fontweight="bold", fontsize=9)
 
     ax.set_title("Fraction of the column taken by the most frequent residue", fontsize=12, pad=15)
     ax.set_xlabel("alignment column", fontsize=11, color="#555555")
