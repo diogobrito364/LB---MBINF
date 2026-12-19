@@ -488,7 +488,6 @@ def plot_conservation_profile(
     # 3. Desenhar e guardar o gráfico
     cols = range(1, len(conservation) + 1)
     cores = ["#2c6b63" for c in cols]
-    
 
     fig, ax = plt.subplots(figsize=(10, 4))
     ax.bar(cols, conservation, color=cores, width=0.85)
@@ -514,13 +513,26 @@ def build_phylogenetic_tree(
     alignment_file,
     gene_name,
     output_dir=os.path.join("..", "data", "msa"),
-):
-    """Infere (NJ + BLOSUM62), enraíza no ponto médio e guarda a árvore filogenética."""
+    figsize=(12, 4),
+    label_space=0.6,
+    label_fontsize=10
+    ):
+
+    
+    """
+     Infere (NJ + BLOSUM62), enraíza no ponto médio e guarda a árvore filogenética.
+
+    figsize: (largura, altura) da figura em polegadas.
+    label_space: espaço reservado para os nomes, como fração da profundidade da árvore
+                 (0.6 = 60% a mais do que o ramo mais longo).
+    label_fontsize: tamanho da letra dos nomes dos táxons.
+    """
+     
     os.makedirs(output_dir, exist_ok=True)
     tree_file = os.path.join(output_dir, f"{gene_name}_pipe.treefile")
     img_file = os.path.join(output_dir, f"{gene_name}_pipe_tree.png")
 
-    # 1. Inferir a árvore Neighbor-Joining (com cache)
+    # 1. Inferir a árvore Neighbor-Joining com BLOSUM62 (com cache)
     if not os.path.exists(tree_file):
         aln = AlignIO.read(alignment_file, "fasta")
         dm = DistanceCalculator("blosum62").get_distance(aln)
@@ -532,14 +544,24 @@ def build_phylogenetic_tree(
 
         Phylo.write(tree_nj, tree_file, "newick")
 
-    # 2. Ler, enraizar no ponto médio, ordenar e desenhar
+    # 2. Ler, enraizar no ponto médio e ordenar
     tree = Phylo.read(tree_file, "newick")
     tree.root_at_midpoint()
     tree.ladderize()
 
-    fig, ax = plt.subplots(figsize=(11, 6))
-    Phylo.draw(tree, axes=ax, branch_labels=lambda c: None, do_show=False)
-    ax.set_xlim(-0.02, 0.65)
+   # 3. Desenhar com espaço reservado à direita para os nomes
+    max_depth = max(tree.depths().values())
+
+    fig, ax = plt.subplots(figsize=figsize)
+    Phylo.draw(tree, axes=ax, branch_labels=lambda c: None, do_show=False,
+               label_colors=None)
+
+    for txt in ax.texts:
+        txt.set_fontsize(label_fontsize)
+
+    ax.set_xlim(-0.02 * max_depth, max_depth * (1 + label_space))
+
+    plt.tight_layout()
     plt.savefig(img_file, dpi=300, bbox_inches="tight")
     plt.close(fig)
 
