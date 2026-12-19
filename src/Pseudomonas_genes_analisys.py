@@ -403,7 +403,9 @@ def strutural_analysis(pdb_id, letra_cadeia, residuos, pasta_pdb="pdb_dir", cofa
 
 
 
-def fetch_msa_sequences(email, accession_list, gene_name, output_dir=os.path.join("..", "data", "msa")):
+def fetch_msa_sequences(email, accession_list, gene_name,
+                        output_dir=os.path.join("..", "data", "msa"),
+                        db="protein", rettype="gp"):
     """
     Descarrega sequências proteicas do NCBI (com cache) e limpa os cabeçalhos
     para ficarem prontos para o alinhamento múltiplo (MSA) e árvore filogenética.
@@ -418,8 +420,11 @@ def fetch_msa_sequences(email, accession_list, gene_name, output_dir=os.path.joi
         registos_limpos = []
 
         for acc in accession_list:
-            handle = Entrez.efetch(db="protein", id=acc, rettype="gp", retmode="text")
-            record = SeqIO.read(handle, "genbank")
+            handle = Entrez.efetch(db=db, id=acc, rettype=rettype, retmode="text")
+            if rettype == "fasta":
+                record = SeqIO.read(handle, "fasta")
+            else:
+                record = SeqIO.read(handle, "genbank")
             handle.close()
 
             org = record.annotations.get("organism", "Desconhecido").replace(" ", "_")
@@ -513,29 +518,30 @@ def build_phylogenetic_tree(
     alignment_file,
     gene_name,
     output_dir=os.path.join("..", "data", "msa"),
-    figsize=(12, 4),
-    label_space=0.6,
-    label_fontsize=10
-    ):
+    model="blosum62",          
+    suffix=None,               
+    figsize=(11, 6),
+    label_space=0.65,
+):
 
-    
+
     """
      Infere (NJ + BLOSUM62), enraíza no ponto médio e guarda a árvore filogenética.
 
     figsize: (largura, altura) da figura em polegadas.
     label_space: espaço reservado para os nomes, como fração da profundidade da árvore
                  (0.6 = 60% a mais do que o ramo mais longo).
-    label_fontsize: tamanho da letra dos nomes dos táxons.
     """
      
     os.makedirs(output_dir, exist_ok=True)
-    tree_file = os.path.join(output_dir, f"{gene_name}_pipe.treefile")
-    img_file = os.path.join(output_dir, f"{gene_name}_pipe_tree.png")
+    tag = suffix or gene_name
+    tree_file = os.path.join(output_dir, f"{tag}_pipe.treefile")
+    img_file = os.path.join(output_dir, f"{tag}_pipe_tree.png")
 
     # 1. Inferir a árvore Neighbor-Joining com BLOSUM62 (com cache)
     if not os.path.exists(tree_file):
         aln = AlignIO.read(alignment_file, "fasta")
-        dm = DistanceCalculator("blosum62").get_distance(aln)
+        dm = DistanceCalculator(model).get_distance(aln)
         tree_nj = DistanceTreeConstructor().nj(dm)
 
         for clade in tree_nj.find_clades():
@@ -551,14 +557,8 @@ def build_phylogenetic_tree(
 
    # 3. Desenhar com espaço reservado à direita para os nomes
     max_depth = max(tree.depths().values())
-
     fig, ax = plt.subplots(figsize=figsize)
-    Phylo.draw(tree, axes=ax, branch_labels=lambda c: None, do_show=False,
-               label_colors=None)
-
-    for txt in ax.texts:
-        txt.set_fontsize(label_fontsize)
-
+    Phylo.draw(tree, axes=ax, branch_labels=lambda c: None, do_show=False)
     ax.set_xlim(-0.02 * max_depth, max_depth * (1 + label_space))
 
     plt.tight_layout()
