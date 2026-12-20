@@ -58,7 +58,7 @@ def search_ncbi_records(email, query, db="nuccore", retmax=20):
         )
     return [i["AccessionVersion"] for i in summaries]
 
-def fetch_genbank_record(email, seq_id, organism, output_dir="../data/raw"):
+def fetch_genbank_record(email, seq_id, organism, output_dir = os.path.join("..", "data", "raw")):
 
     """
     Descarrega um registo do NCBI em formato GenBank (.gb) e guarda-o localmente.
@@ -67,7 +67,7 @@ def fetch_genbank_record(email, seq_id, organism, output_dir="../data/raw"):
         email (str): Endereço de e-mail para identificação junto do NCBI.
         seq_id (str): Accession ID do registo a descarregar (ex.: "U66917.2").
         organism (str): Nome do organismo usado para nomear o ficheiro guardado.
-        output_dir (str): Pasta onde o ficheiro .gb será guardado (por defeito: "../data/raw").
+        output_dir (str): Pasta onde o ficheiro .gb será guardado (por defeito: os.path.join("..", "data", "raw")).
 
     Exemplo:
         ficheiro = fetch_genbank_record("aluno@uminho.pt", "U66917.2", "Pseudomonas sp. ADP")
@@ -90,7 +90,7 @@ def fetch_genbank_record(email, seq_id, organism, output_dir="../data/raw"):
 
     return gb_filename
 
-def extract_genes_from_genbank(file, genes, output_dir="../data/fasta"):
+def extract_genes_from_genbank(file, genes, output_dir= os.path.join("..", "data", "fasta")):
 
     """
     Extrai as sequências de DNA (CDS) e proteína dos genes indicados para ficheiros FASTA.
@@ -98,7 +98,7 @@ def extract_genes_from_genbank(file, genes, output_dir="../data/fasta"):
     Argumentos:
         file (str): Caminho para o ficheiro GenBank (.gb) local.
         genes (list[str]): Lista com os nomes dos genes a extrair (ex.: ["atzA", "atzB"]).
-        output_dir (str): Pasta onde os ficheiros .fasta serão guardados (por defeito: "../data/fasta").
+        output_dir (str): Pasta onde os ficheiros .fasta serão guardados (por defeito: os.path.join("..", "data", "fasta")).
 
     Exemplo:
         extract_genes_from_genbank("../data/raw/U66917.2_Pseudomonas_sp._ADP.gb", ["atzA", "atzB"])
@@ -145,7 +145,7 @@ def extract_genes_from_genbank(file, genes, output_dir="../data/fasta"):
         else:
             print(f"PROTEIN AND DNA FILES OF {gene.upper()} ALREADY EXTRACTED")
 
-def analyze_genomic_context(file, target_genes, window_size=4, output_dir="../data/raw"):
+def analyze_genomic_context(file, target_genes, window_size=4, output_dir= os.path.join("..", "data", "raw")):
 
     """
     Mostra a informação da estirpe/plasmídeo e os genes vizinhos a montante e a jusante de cada gene alvo.
@@ -267,7 +267,7 @@ def blast_to_dataframe(blast_record, evalue_thresh=1e-10, cov_thresh=80.0, criti
     return pd.DataFrame(rows)
 
 
-def analyze_swissprot_record(uniprot_id, gene_name, output_dir="../data/raw", expected_residues=None):
+def analyze_swissprot_record(uniprot_id, gene_name, output_dir= os.path.join("..", "data", "raw"), expected_residues=None):
     """
     Descarrega (com cache) e analisa um registo curado do Swiss-Prot.
     Extrai função, cofatores, cinética, localização, referências cruzadas e valida resíduos-chave.
@@ -404,7 +404,7 @@ def strutural_analysis(pdb_id, letra_cadeia, residuos, pasta_pdb="pdb_dir", cofa
 
 
 def fetch_msa_sequences(email, accession_list, gene_name,
-                        output_dir=os.path.join("..", "data", "msa"),
+                        output_dir=os.path.join("..", "data", "msa", ""),
                         db="protein", rettype="gp"):
     """
     Descarrega sequências proteicas do NCBI (com cache) e limpa os cabeçalhos
@@ -447,7 +447,7 @@ def fetch_msa_sequences(email, accession_list, gene_name,
 def run_msa_mafft(
     input_fasta,
     output_filename="atzA_alinhado.fasta",
-    output_dir=os.path.join("..", "data", "msa"),
+    output_dir=os.path.join("..", "data", "msa", ""),
     mafft_path=r"C:\tools\mafft\mafft.bat",
 ):
     """
@@ -471,7 +471,7 @@ def run_msa_mafft(
 def plot_conservation_profile(
     alignment_file,
     gene_name,
-    output_dir=os.path.join("..", "data", "msa"),
+    output_dir=os.path.join("..", "results", "", "figuras"),
 ):
     """Calcula o consenso, gera o gráfico de conservação e destaca os resíduos alvo."""
 
@@ -517,7 +517,8 @@ def plot_conservation_profile(
 def build_phylogenetic_tree(
     alignment_file,
     gene_name,
-    output_dir=os.path.join("..", "data", "msa"),
+    output_dir=os.path.join("..", "data", "msa", ""),
+    output_dir_img=os.path.join("..", "results", "", ""),
     model="blosum62",          
     suffix=None,               
     figsize=(11, 6),
@@ -536,11 +537,13 @@ def build_phylogenetic_tree(
     os.makedirs(output_dir, exist_ok=True)
     tag = suffix or gene_name
     tree_file = os.path.join(output_dir, f"{tag}_pipe.treefile")
-    img_file = os.path.join(output_dir, f"{tag}_pipe_tree.png")
+    img_file = os.path.join(output_dir_img, f"{tag}_pipe_tree.png")
 
     # 1. Inferir a árvore Neighbor-Joining com BLOSUM62 (com cache)
     if not os.path.exists(tree_file):
         aln = AlignIO.read(alignment_file, "fasta")
+        for record in aln:
+            record.seq = record.seq.upper()
         dm = DistanceCalculator(model).get_distance(aln)
         tree_nj = DistanceTreeConstructor().nj(dm)
 
