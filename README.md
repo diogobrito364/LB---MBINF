@@ -36,24 +36,24 @@ Projeto desenvolvido no âmbito da unidade curricular de **Laboratórios de Bioi
 
 ## Requisitos e Instalação
 
-### 1. Dependências Python
+Ambiente testado: **Python 3.12** e **MAFFT v7.526**.
 
-Recomenda-se a utilização de um ambiente virtual (`venv` ou `conda`):
+### 1. Criar ambiente e instalar dependências Python
+
+Recomenda-se a utilização de um ambiente dedicado com **Conda**:
 
 ```bash
-python -m venv .venv
-source .venv/bin/activate   # Linux/macOS
-# .venv\Scripts\activate    # Windows
-
-pip install -r requirements.txt
+conda create -n lbinf python=3.12 -y
+conda activate lbinf
+python -m pip install -r requirements.txt
 ```
 
 ### 2. Dependências Externas
 
-* **MAFFT:** necessário para o alinhamento múltiplo de sequências (função `run_msa_mafft`). Deve estar instalado no sistema e acessível no `PATH` 
-* **PyMOL** : utilizado para visualização estrutural e geração de figuras dos centros ativos.
+* **MAFFT (`v7.526`):** necessário para o alinhamento múltiplo de sequências (função `run_msa_mafft`). Deve estar instalado no sistema e acessível no `PATH` (ex.: `conda install -c bioconda mafft`, `apt install mafft`, `brew install mafft` ou instalador oficial para Windows em `C:\tools\mafft\`).
+* **PyMOL** *(opcional)*: utilizado para visualização estrutural e geração de figuras dos centros ativos.
 * **Ferramentas web externas:** InterProScan, SignalP 6.0, DeepTMHMM e PSORTb (os respetivos resultados são guardados em `results/<gene>/`).
-
+* 
 ## Fluxo de Análise
 
 1. **Seleção de registos e contexto genómico:** recolha e validação cruzada dos registos do NCBI e análise da vizinhança genómica dos genes `atz`.
