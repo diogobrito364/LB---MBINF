@@ -29,8 +29,3 @@ dist/
 .DS_Store
 Thumbs.db
 
-# Ficheiros de dados brutos/intermédios pesados (opcional: descomentar se não quiser versionar caches)
-# data/raw/*.gb
-# data/blast/*.xml
-# data/pdb/*.ent
-# data/pdb/*.pdb

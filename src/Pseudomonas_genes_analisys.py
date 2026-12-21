@@ -22,16 +22,26 @@ from Bio.PDB.SASA import ShrakeRupley
 
 def search_ncbi_records(email, query, db="nuccore", retmax=20):
     """
-    Pesquisa registos numa base de dados do NCBI e devolve uma lista com os Accession IDs.
+    Pesquisa registos numa base de dados do NCBI através da API Entrez, apresenta
+    um resumo dos resultados obtidos no terminal e devolve os respetivos Accession IDs.
 
     Argumentos:
-        email (str): Endereço de e-mail para identificação junto do NCBI.
-        query (str): Expressão de pesquisa a utilizar no Entrez.
-        db (str): Base de dados do NCBI a pesquisar (por defeito: "nuccore").
-        retmax (int): Número máximo de registos a devolver (por defeito: 20).
+        email (str): Endereço de e-mail para identificação junto dos servidores do NCBI.
+        query (str): Expressão de pesquisa compatível com a sintaxe do Entrez
+        db (str, opcional): Nome da base de dados do NCBI a pesquisar 
+        retmax (int, opcional): Número máximo de registos a recuperar na pesquisa
+
+    Retorna:
+        list[str]: Lista de strings contendo os códigos `AccessionVersion` dos registos
+            encontrados. Devolve uma lista vazia (`[]`) caso não existam resultados.
 
     Exemplo:
-        registos = search_ncbi_records("aluno@uminho.pt", '"Pseudomonas sp. ADP"[Organism]')
+        >>> registos = search_ncbi_records(
+        ...     email="aluno@uminho.pt",
+        ...     query='"Pseudomonas sp. ADP"[Organism]',
+        ...     db="nuccore",
+        ...     retmax=5
+        ... )
     """
 
     Entrez.email = str(email)
@@ -61,17 +71,26 @@ def search_ncbi_records(email, query, db="nuccore", retmax=20):
 def fetch_genbank_record(email, seq_id, organism, output_dir = os.path.join("..", "data", "raw")):
 
     """
-    Descarrega um registo do NCBI em formato GenBank (.gb) e guarda-o localmente.
+    Descarrega um registo do NCBI (base de dados `nuccore`) em formato GenBank
+    (`.gb`) através da API Entrez e guarda-o localmente. Caso o ficheiro já exista
+    no destino, ignora o download.
 
     Argumentos:
-        email (str): Endereço de e-mail para identificação junto do NCBI.
-        seq_id (str): Accession ID do registo a descarregar (ex.: "U66917.2").
-        organism (str): Nome do organismo usado para nomear o ficheiro guardado.
-        output_dir (str): Pasta onde o ficheiro .gb será guardado (por defeito: os.path.join("..", "data", "raw")).
+        email (str): Endereço de e-mail para identificação junto dos servidores do NCBI
+        seq_id (str): Accession ID do registo a descarregar 
+        organism (str): Nome do organismo utilizado para compor o nome do ficheiro.
+        output_dir (str, opcional): Diretório onde o ficheiro `.gb` será guardado
+
+    Retorna:
+        str: Caminho completo para o ficheiro `.gb` guardado (ou já existente).
 
     Exemplo:
-        ficheiro = fetch_genbank_record("aluno@uminho.pt", "U66917.2", "Pseudomonas sp. ADP")
-    """
+        >>> ficheiro = fetch_genbank_record(
+        ...     email="aluno@uminho.pt",
+        ...     seq_id="U66917.2",
+        ...     organism="Pseudomonas sp. ADP"
+        ...)
+        """
    
     os.makedirs(output_dir, exist_ok=True)
     Entrez.email = str(email)
@@ -93,15 +112,23 @@ def fetch_genbank_record(email, seq_id, organism, output_dir = os.path.join(".."
 def extract_genes_from_genbank(file, genes, output_dir= os.path.join("..", "data", "fasta")):
 
     """
-    Extrai as sequências de DNA (CDS) e proteína dos genes indicados para ficheiros FASTA.
+    Extrai as sequências de DNA (CDS) e proteína dos genes indicados a partir de um
+    ficheiro GenBank e guarda-as em ficheiros FASTA individuais no diretório de destino.
+    Caso ambos os ficheiros já existam para um gene, ignora a sua extração.
 
     Argumentos:
-        file (str): Caminho para o ficheiro GenBank (.gb) local.
-        genes (list[str]): Lista com os nomes dos genes a extrair (ex.: ["atzA", "atzB"]).
-        output_dir (str): Pasta onde os ficheiros .fasta serão guardados (por defeito: os.path.join("..", "data", "fasta")).
+        file (str): Caminho para o ficheiro GenBank local.
+        genes (list[str]): Lista com os nomes dos genes a extrair.
+        output_dir (str, opcional): Diretório onde os ficheiros `.fasta` serão guardados.
+
+    Retorna:
+        None
 
     Exemplo:
-        extract_genes_from_genbank("../data/raw/U66917.2_Pseudomonas_sp._ADP.gb", ["atzA", "atzB"])
+        >>> extract_genes_from_genbank(
+        ...     file="../data/raw/U66917.2_Pseudomonas_sp._ADP.gb",
+        ...     genes=["atzA", "atzB"]
+        ... )
     """
     
     os.makedirs(output_dir, exist_ok=True)
@@ -148,16 +175,27 @@ def extract_genes_from_genbank(file, genes, output_dir= os.path.join("..", "data
 def analyze_genomic_context(file, target_genes, window_size=4, output_dir= os.path.join("..", "data", "raw")):
 
     """
-    Mostra a informação da estirpe/plasmídeo e os genes vizinhos a montante e a jusante de cada gene alvo.
+    Apresenta no terminal a informação da estirpe e do plasmídeo a partir de um
+    ficheiro GenBank, bem como o contexto genómico dos genes alvo, listando os
+    genes vizinhos a montante e a jusante dentro da janela definida.
 
     Argumentos:
-        file (str): Caminho para o ficheiro GenBank (.gb) local.
-        target_genes (list[str]): Lista com os nomes dos genes a analisar (ex.: ["atzA", "atzB"]).
-        window_size (int): Número de genes vizinhos a mostrar antes e depois de cada gene alvo (por defeito: 4).
+        file (str): Nome ou caminho para o ficheiro GenBank local.
+        target_genes (list[str]): Lista com os nomes dos genes alvo a analisar.
+        window_size (int, opcional): Número de genes vizinhos a mostrar antes e depois de cada gene alvo.
+        output_dir (str, opcional): Diretório onde o ficheiro será procurado caso não exista no caminho direto.
+
+    Retorna:
+        None
 
     Exemplo:
-        analyze_genomic_context("U66917.2_Pseudomonas_sp._ADP.gb", ["atzA", "atzD"], window_size=4)
+        >>> analyze_genomic_context(
+        ...     file="U66917.2_Pseudomonas_sp._ADP.gb",
+        ...     target_genes=["atzA", "atzD"],
+        ...     window_size=4
+        ... )
     """
+
     filepath = file if os.path.exists(file) else os.path.join(output_dir, file)
     record = SeqIO.read(filepath, "genbank")
 
@@ -192,19 +230,31 @@ def analyze_genomic_context(file, target_genes, window_size=4, output_dir= os.pa
 
 
 def blast_or_load(xml_file, program=None, database=None, query=None, **kwargs):
+    
     """
-    Devolve um registo BLAST já lido, correndo a pesquisa no NCBI apenas se o ficheiro XML ainda não existir.
+    Executa uma pesquisa BLAST no NCBI e guarda o resultado em formato XML caso
+    o ficheiro ainda não exista localmente. Em qualquer dos casos, lê e devolve
+    o registo BLAST a partir desse ficheiro XML.
 
     Argumentos:
         xml_file (str): Caminho onde o ficheiro XML será guardado ou lido.
-        program (str): Programa BLAST a utilizar (ex.: "blastp", "blastn").
-        database (str): Base de dados alvo no NCBI (ex.: "swissprot", "nr").
-        query (str): Sequência de pesquisa em formato FASTA ou texto.
-        **kwargs: Parâmetros extra opcionais aceites pelo Blast.qblast (ex.: hitlist_size=50).
+        program (str, opcional): Programa BLAST a utilizar.
+        database (str, opcional): Base de dados alvo no NCBI.
+        query (str, opcional): Sequência de pesquisa em formato FASTA ou texto.
+        **kwargs: Parâmetros adicionais opcionais aceites pelo `Blast.qblast`.
+
+    Retorna:
+        Bio.Blast.Record.Blast: Objeto com o registo BLAST lido do ficheiro XML.
 
     Exemplo:
-        blast_rec = blast_or_load("../data/blast/atzA_swissprot.xml", program="blastp", database="swissprot", query=seq_fasta)
+        >>> blast_rec = blast_or_load(
+        ...     xml_file="../data/blast/atzA_swissprot.xml",
+        ...     program="blastp",
+        ...     database="swissprot",
+        ...     query=seq_fasta
+        ... )
     """
+
     if os.path.dirname(xml_file):
         os.makedirs(os.path.dirname(xml_file), exist_ok=True)
 
@@ -221,10 +271,32 @@ def blast_or_load(xml_file, program=None, database=None, query=None, **kwargs):
 
 
 def blast_to_dataframe(blast_record, evalue_thresh=1e-10, cov_thresh=80.0, critical_positions=None):
+
     """
-    Converte os hits que cumprem E-value e cobertura mínimos numa tabela pandas.
-    Opcionalmente inspeciona resíduos em posições específicas da query (1-based).
+    Filtra os hits de um registo BLAST pelos limites máximos de E-value e mínimos
+    de cobertura da query, convertendo os resultados numa tabela pandas com métricas
+    de alinhamento. Opcionalmente, extrai os resíduos alinhados em posições
+    específicas da query.
+
+    Argumentos:
+        blast_record (Bio.Blast.Record.Blast): Objeto com o registo BLAST a processar.
+        evalue_thresh (float, opcional): Valor máximo de E-value permitido para manter o hit.
+        cov_thresh (float, opcional): Percentagem mínima de cobertura da query exigida.
+        critical_positions (list[int], opcional): Lista de posições da query a inspecionar.
+
+    Retorna:
+        pandas.DataFrame: Tabela com as métricas de alinhamento dos hits filtrados e,
+            caso fornecido, os resíduos correspondentes às posições críticas.
+
+    Exemplo:
+        >>> df = blast_to_dataframe(
+        ...     blast_record=blast_rec,
+        ...     evalue_thresh=1e-10,
+        ...     cov_thresh=80.0,
+        ...     critical_positions=[92, 125]
+        ... )
     """
+     
     query_len = len(blast_record.query.seq)
     rows = []
 
@@ -268,16 +340,30 @@ def blast_to_dataframe(blast_record, evalue_thresh=1e-10, cov_thresh=80.0, criti
 
 
 def analyze_swissprot_record(uniprot_id, gene_name, output_dir= os.path.join("..", "data", "raw"), expected_residues=None):
+
     """
-    Descarrega (com cache) e analisa um registo curado do Swiss-Prot.
-    Extrai função, cofatores, cinética, localização, referências cruzadas e valida resíduos-chave.
+    Descarrega um registo curado do Swiss-Prot através da API ExPASy e guarda-o
+    localmente caso ainda não exista. Apresenta no terminal as propriedades
+    bioquímicas, localização, referências cruzadas, sítios ativos, validação
+    opcional de resíduos críticos e referências bibliográficas.
 
     Argumentos:
-        uniprot_id (str): ID de acesso UniProt/Swiss-Prot (ex.: "P72156").
-        gene_name (str): Nome do gene (ex.: "atzA").
-        output_dir (str): Pasta onde o ficheiro .txt será guardado (por defeito: "../data/raw").
-        expected_residues (dict, opcional): Dicionário {posicao_1based: "AA"} para validar na sequência.
+        uniprot_id (str): ID de acesso UniProt/Swiss-Prot.
+        gene_name (str): Nome do gene.
+        output_dir (str, opcional): Diretório onde o ficheiro `.txt` será guardado.
+        expected_residues (dict, opcional): Dicionário com as posições e aminoácidos esperados a validar na sequência.
+
+    Retorna:
+        Bio.SwissProt.Record: Objeto com o registo Swiss-Prot lido do ficheiro local.
+
+    Exemplo:
+        >>> record = analyze_swissprot_record(
+        ...     uniprot_id="P72156",
+        ...     gene_name="atzA",
+        ...     expected_residues={92: "F", 328: "N"}
+        ... )
     """
+
     os.makedirs(output_dir, exist_ok=True)
     txt_file = os.path.join(output_dir, f"{uniprot_id}_{gene_name}.txt")
 
@@ -337,6 +423,34 @@ def analyze_swissprot_record(uniprot_id, gene_name, output_dir= os.path.join("..
     return record
 
 def strutural_analysis(pdb_id, letra_cadeia, residuos, pasta_pdb="pdb_dir", cofator=None, ligacoes=None):
+
+    """
+    Descarrega e analisa uma estrutura proteica em formato PDB. Remove as moléculas
+    de água da cadeia indicada, verifica a presença do cofator e dos resíduos de
+    interesse, calcula distâncias atómicas ao cofator, identifica outros ligandos
+    presentes e determina a área de superfície acessível ao solvente (SASA) para
+    os resíduos especificados.
+
+    Argumentos:
+        pdb_id (str): Identificador da estrutura no Protein Data Bank.
+        letra_cadeia (str): Identificador da cadeia a analisar.
+        residuos (list[int]): Lista com os números dos resíduos a verificar e analisar.
+        pasta_pdb (str, opcional): Diretório onde o ficheiro PDB será guardado.
+        cofator (str, opcional): Nome do cofator a procurar na cadeia.
+        ligacoes (list[tuple], opcional): Lista de pares com o número do resíduo e o nome do átomo para cálculo de distância ao cofator.
+
+    Retorna:
+        None
+
+    Exemplo:
+        >>> strutural_analysis(
+        ...     pdb_id="4V1X",
+        ...     letra_cadeia="A",
+        ...     residuos=[66, 68, 243, 276],
+        ...     cofator="FE",
+        ...     ligacoes=[(66, "NE2"), (68, "NE2")]
+        ... )
+    """
     
     pasta_pdb = Path(pasta_pdb)
 
@@ -406,10 +520,32 @@ def strutural_analysis(pdb_id, letra_cadeia, residuos, pasta_pdb="pdb_dir", cofa
 def fetch_msa_sequences(email, accession_list, gene_name,
                         output_dir=os.path.join("..", "data", "msa", ""),
                         db="protein", rettype="gp"):
+
     """
-    Descarrega sequências proteicas do NCBI (com cache) e limpa os cabeçalhos
-    para ficarem prontos para o alinhamento múltiplo (MSA) e árvore filogenética.
+    Descarrega uma lista de sequências do NCBI através da API Entrez, formata os
+    cabeçalhos com o Accession ID e o nome do organismo, e guarda-as num único
+    ficheiro FASTA pronto para alinhamento múltiplo. Caso o ficheiro já exista
+    no destino, ignora o download.
+
+    Argumentos:
+        email (str): Endereço de e-mail para identificação junto dos servidores do NCBI.
+        accession_list (list[str]): Lista de códigos de acesso das sequências a descarregar.
+        gene_name (str): Nome do gene utilizado para compor o nome do ficheiro de saída.
+        output_dir (str, opcional): Diretório onde o ficheiro `.fasta` será guardado.
+        db (str, opcional): Base de dados do NCBI a consultar.
+        rettype (str, opcional): Formato de retorno do registo pedido ao Entrez.
+
+    Retorna:
+        str: Caminho completo para o ficheiro `.fasta` guardado (ou já existente).
+
+    Exemplo:
+        >>> ficheiro_msa = fetch_msa_sequences(
+        ...     email="aluno@uminho.pt",
+        ...     accession_list=["WP_003112345.1", "AAC64663.1"],
+        ...     gene_name="atzA"
+        ... )
     """
+    
     os.makedirs(output_dir, exist_ok=True)
     output_file = os.path.join(output_dir, f"{gene_name}_SEQS_FOR_MSA.fasta")
 
@@ -450,10 +586,28 @@ def run_msa_mafft(
     output_dir=os.path.join("..", "data", "msa", ""),
     mafft_path=r"C:\tools\mafft\mafft.bat",
 ):
+
     """
-    Executa o alinhamento múltiplo de sequências (MSA) usando o MAFFT (com cache).
-    Compatível com instalações manuais (C:\\tools\\mafft\\mafft.bat), Conda, Windows, macOS e Linux.
+    Executa o alinhamento múltiplo de sequências através do programa MAFFT com a
+    opção automática e guarda o resultado num ficheiro FASTA. Caso o ficheiro de
+    alinhamento já exista no destino, reutiliza-o sem voltar a correr o programa.
+
+    Argumentos:
+        input_fasta (str): Caminho para o ficheiro FASTA com as sequências a alinhar.
+        output_filename (str, opcional): Nome do ficheiro FASTA onde será guardado o alinhamento.
+        output_dir (str, opcional): Diretório onde o ficheiro de saída será guardado.
+        mafft_path (str, opcional): Caminho para o executável do MAFFT.
+
+    Retorna:
+        str: Caminho completo para o ficheiro `.fasta` com o alinhamento gerado (ou já existente).
+
+    Exemplo:
+        >>> alinhamento = run_msa_mafft(
+        ...     input_fasta="../data/msa/atzA_SEQS_FOR_MSA.fasta",
+        ...     output_filename="atzA_alinhado.fasta"
+        ... )
     """
+     
     os.makedirs(output_dir, exist_ok=True)
     output_file = os.path.join(output_dir, output_filename)
 
@@ -473,7 +627,25 @@ def plot_conservation_profile(
     gene_name,
     output_dir=os.path.join("..", "results", "", "figuras"),
 ):
-    """Calcula o consenso, gera o gráfico de conservação e destaca os resíduos alvo."""
+    """
+    Lê um ficheiro de alinhamento múltiplo em formato FASTA, calcula a sequência
+    de consenso e a fração de conservação de cada coluna, gera um gráfico de
+    barras com o perfil de conservação e guarda a imagem em formato PNG.
+
+    Argumentos:
+        alignment_file (str): Caminho para o ficheiro de alinhamento múltiplo em formato FASTA.
+        gene_name (str): Nome do gene utilizado para compor o nome do ficheiro de imagem.
+        output_dir (str, opcional): Diretório onde o gráfico gerado será guardado.
+
+    Retorna:
+        tuple[str, str]: Tuplo contendo a sequência de consenso e o caminho completo para a imagem guardada.
+
+    Exemplo:
+        >>> consensus, img_file = plot_conservation_profile(
+        ...     alignment_file="../data/msa/atzA_alinhado.fasta",
+        ...     gene_name="atzA"
+        ... )
+    """
 
     os.makedirs(output_dir, exist_ok=True)
     img_file = os.path.join(output_dir, f"{gene_name}_conservacao.png")
@@ -525,13 +697,30 @@ def build_phylogenetic_tree(
     label_space=0.65,
 ):
 
-
     """
-     Infere (NJ + BLOSUM62), enraíza no ponto médio e guarda a árvore filogenética.
+    Infere uma árvore filogenética pelo método Neighbor-Joining a partir de um
+    alinhamento múltiplo e guarda-a em formato Newick caso o ficheiro ainda não
+    exista. De seguida, lê a árvore, enraíza-a no ponto médio, ordena os ramos e
+    guarda a representação gráfica em formato PNG.
 
-    figsize: (largura, altura) da figura em polegadas.
-    label_space: espaço reservado para os nomes, como fração da profundidade da árvore
-                 (0.6 = 60% a mais do que o ramo mais longo).
+    Argumentos:
+        alignment_file (str): Caminho para o ficheiro de alinhamento múltiplo em formato FASTA.
+        gene_name (str): Nome do gene utilizado para nomear os ficheiros de saída.
+        output_dir (str, opcional): Diretório onde o ficheiro Newick da árvore será guardado.
+        output_dir_img (str, opcional): Diretório onde a imagem da árvore será guardada.
+        model (str, opcional): Modelo de matriz de substituição utilizado no cálculo das distâncias.
+        suffix (str, opcional): Prefixo alternativo para nomear os ficheiros de saída em substituição de `gene_name`.
+        figsize (tuple[int, int], opcional): Largura e altura da figura em polegadas.
+        label_space (float, opcional): Espaço adicional reservado à direita para os rótulos da árvore.
+
+    Retorna:
+        tuple[str, str]: Tuplo contendo o caminho para o ficheiro Newick da árvore e o caminho para a imagem guardada.
+
+    Exemplo:
+        >>> tree_file, img_file = build_phylogenetic_tree(
+        ...     alignment_file="../data/msa/atzA_alinhado.fasta",
+        ...     gene_name="atzA"
+        ... )
     """
      
     os.makedirs(output_dir, exist_ok=True)
