@@ -1,4 +1,0 @@
-proteína,PDB,cadeia,identidade_%,cobertura_AtzB_%,pares_inicial,pares_final,RMS_inicial_Å,RMS_final_Å,metais_na_cadeia,avisos
-AtzA,4V1X,A,27.2,86.5,410,326,4.51,1.74,FE481,identidade local de sequência 27.2 %: sobreposição fiável só no miolo alinhado
-AtzA,4V1Y,A,27.2,86.5,410,325,4.47,1.73,FE481,identidade local de sequência 27.2 %: sobreposição fiável só no miolo alinhado
-AtzC,2QT3,A,26.1,4.8,23,23,1.7,1.7,ZN501,identidade local de sequência 26.1 %: sobreposição fiável só no miolo alinhado

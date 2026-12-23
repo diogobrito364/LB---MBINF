@@ -1,1 +1,0 @@
-iqtree2 -s results\phylogeny\atzB_msa.fasta -m MFP -B 1000 -T AUTO --seed 0 --prefix results\phylogeny\atzB_iqtree

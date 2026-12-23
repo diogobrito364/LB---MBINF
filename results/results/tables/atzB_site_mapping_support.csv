@@ -1,7 +1,0 @@
-posição,resíduo,equivalente_referência,n_configurações,frac_mesma_posição,frac_resíduo_idêntico,sem_equivalente,alternativas,nível,frac_posição_local,frac_posição_semiglobal,frac_posição_global
-74,H,H66,90,0.989,0.989,1,— (1),robusto,0.967,1.0,1.0
-76,H,H68,90,0.989,0.989,1,— (1),robusto,0.967,1.0,1.0
-245,H,H243,90,0.9,0.933,0,E251 (6); H254 (3),robusto,0.9,0.9,0.9
-248,E,E246,90,0.9,0.9,3,H254 (6); — (3),robusto,0.9,0.9,0.9
-280,H,H276,90,0.967,1.0,0,H289 (3),robusto,0.967,0.967,0.967
-331,D,D327,90,1.0,1.0,0,nenhuma,robusto,1.0,1.0,1.0
