@@ -1,0 +1,234 @@
+IQ-TREE multicore version 2.0.7 for Linux 64-bit built Nov 30 2024
+Developed by Bui Quang Minh, Nguyen Lam Tung, Olga Chernomor,
+Heiko Schmidt, Dominik Schrempf, Michael Woodhams.
+
+Host:    LAPTOP-JIHU50QV (AVX2, FMA3, 7 GB RAM)
+Command: /usr/bin/iqtree2 -s /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/in.fasta -m MFP -B 1000 -T AUTO --seed 0 --prefix /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out -quiet
+Seed:    0 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Tue Dec  8 01:10:21 2026
+Kernel:  AVX+FMA - auto-detect threads (16 CPU cores detected)
+
+Reading alignment file /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/in.fasta ... Fasta format detected
+Alignment most likely contains protein sequences
+Alignment has 41 sequences with 497 columns, 395 distinct patterns
+320 parsimony-informative, 48 singleton sites, 129 constant sites
+              Gap/Ambiguity  Composition  p-value
+   1  P95442          3.22%    passed     45.79%
+   2  AAY40323        3.22%    passed     39.69%
+   3  AGU71906        1.41%    passed     46.32%
+   4  WP_192321895    2.41%    passed     38.95%
+   5  MIB9350259      6.64%    passed     78.08%
+   6  MEM0955746      7.04%    passed     87.67%
+   7  MEE4661360      5.23%    passed     68.49%
+   8  MHZ0943734      6.04%    passed     80.13%
+   9  TGD74630        6.44%    passed      6.35%
+  10  MEM1112501      5.43%    passed     90.82%
+  11  MFV8816326      6.44%    passed     79.01%
+  12  WP_418257571    6.64%    passed     77.69%
+  13  MEX0344764      7.65%    passed     75.78%
+  14  MIJ7981238      8.05%    passed     97.37%
+  15  WP_146366487    8.05%    passed     98.26%
+  16  MFT5111953      6.44%    passed     90.46%
+  17  MFV0245156      8.05%    passed     99.86%
+  18  MEE9333235      7.24%    passed     49.10%
+  19  MEP2945426      7.65%    failed      1.19%
+  20  WP_369757878    6.84%    passed     99.63%
+  21  MBX2880405      7.24%    passed     94.94%
+  22  MGV8985348      8.25%    passed     99.99%
+  23  MEO9458749      7.44%    failed      1.34%
+  24  MBO6916842      7.65%    failed      1.32%
+  25  WP_317930083    8.85%    passed     29.31%
+  26  WP_472666787    7.44%    failed      0.82%
+  27  WP_449111548    7.65%    passed     98.12%
+  28  MEP3199012      7.44%    failed      3.99%
+  29  MEY4780515      8.25%    passed     99.86%
+  30  MEJ6500066      6.84%    passed     99.98%
+  31  WP_026793093    7.65%    passed     99.93%
+  32  MEI6799314      8.05%    passed     98.33%
+  33  MBS1168142      7.65%    passed     99.43%
+  34  WP_322320555    9.05%    passed     99.99%
+  35  WP_251730559    7.65%    passed     97.20%
+  36  WP_489930998    9.05%    passed     99.98%
+  37  WP_478008184    8.25%    passed     99.98%
+  38  MES2432803      9.05%    passed     99.99%
+  39  WP_140196079    8.65%    passed     81.95%
+  40  WP_101287147    7.65%    passed     99.80%
+  41  WP_054007318    9.05%    passed     99.99%
+****  TOTAL           7.05%  5 sequences failed composition chi2 test (p-value<5%; df=19)
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.006 seconds
+Measuring multi-threading efficiency up to 16 CPU cores
+Increase to 10 rounds for branch lengths
+82 trees examined
+Threads: 1 / Time: 16.154 sec / Speedup: 1.000 / Efficiency: 100% / LogL: -20422
+Threads: 2 / Time: 9.827 sec / Speedup: 1.644 / Efficiency: 82% / LogL: -20422
+Threads: 3 / Time: 8.961 sec / Speedup: 1.803 / Efficiency: 60% / LogL: -20422
+Threads: 4 / Time: 8.333 sec / Speedup: 1.939 / Efficiency: 48% / LogL: -20422
+BEST NUMBER OF THREADS: 3
+
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -12964.620
+Optimal log-likelihood: -12964.057
+Proportion of invariable sites: 0.142
+Gamma shape alpha: 0.891
+Parameters optimization took 1 rounds (0.042 sec)
+Time for fast ML tree search: 0.259 seconds
+
+NOTE: ModelFinder requires 27 MB RAM!
+ModelFinder will test up to 546 protein models (sample size: 497) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG            13787.859    79  27733.717    27764.029    28066.196
+  2  LG+I          13388.396    80  26936.791    26967.945    27273.478
+  3  LG+G4         12976.204    80  26112.409    26143.562    26449.096
+  4  LG+I+G4       12963.597    81  26089.193    26121.203    26430.089
+  5  LG+R2         13102.973    81  26367.946    26399.956    26708.842
+  6  LG+R3         12980.423    83  26126.846    26160.609    26476.159
+  7  LG+R4         12957.733    85  26085.466    26121.038    26443.196
+  8  LG+R5         12956.801    87  26087.602    26125.040    26453.750
+ 17  LG+F+I+G4     12931.476    100 26062.951    26113.961    26483.810
+ 30  WAG+I+G4      12991.720    81  26145.439    26177.449    26486.335
+ 43  WAG+F+I+G4    12950.227    100 26100.454    26151.464    26521.313
+ 56  JTT+I+G4      13117.196    81  26396.393    26428.402    26737.288
+ 69  JTT+F+I+G4    13119.422    100 26438.844    26489.854    26859.703
+ 82  JTTDCMut+I+G4 13116.827    81  26395.654    26427.664    26736.550
+ 95  JTTDCMut+F+I+G4 13116.251    100 26432.502    26483.512    26853.361
+108  DCMut+I+G4    13147.538    81  26457.075    26489.085    26797.971
+121  DCMut+F+I+G4  13117.789    100 26435.578    26486.588    26856.437
+134  VT+I+G4       13063.465    81  26288.930    26320.940    26629.826
+147  VT+F+I+G4     13036.585    100 26273.170    26324.180    26694.029
+160  PMB+I+G4      13143.601    81  26449.202    26481.212    26790.098
+173  PMB+F+I+G4    13099.898    100 26399.796    26450.806    26820.655
+186  Blosum62+I+G4 13134.535    81  26431.071    26463.081    26771.967
+199  Blosum62+F+I+G4 13073.989    100 26347.977    26398.987    26768.836
+212  Dayhoff+I+G4  13147.163    81  26456.327    26488.336    26797.222
+225  Dayhoff+F+I+G4 13117.518    100 26435.036    26486.046    26855.895
+238  mtREV+I+G4    13925.239    81  28012.478    28044.487    28353.373
+251  mtREV+F+I+G4  13362.151    100 26924.303    26975.313    27345.162
+264  mtART+I+G4    14176.505    81  28515.010    28547.020    28855.906
+277  mtART+F+I+G4  13597.119    100 27394.239    27445.249    27815.098
+290  mtZOA+I+G4    13747.870    81  27657.741    27689.750    27998.637
+303  mtZOA+F+I+G4  13357.471    100 26914.941    26965.951    27335.800
+316  mtMet+I+G4    14063.222    81  28288.445    28320.454    28629.341
+329  mtMet+F+I+G4  13435.798    100 27071.595    27122.605    27492.454
+342  mtVer+I+G4    14120.762    81  28403.524    28435.534    28744.420
+355  mtVer+F+I+G4  13633.415    100 27466.830    27517.840    27887.689
+368  mtInv+I+G4    14109.026    81  28380.052    28412.062    28720.948
+381  mtInv+F+I+G4  13291.693    100 26783.386    26834.397    27204.245
+394  mtMAM+I+G4    14340.535    81  28843.070    28875.080    29183.966
+407  mtMAM+F+I+G4  13793.098    100 27786.196    27837.206    28207.055
+420  HIVb+I+G4     13523.513    81  27209.026    27241.036    27549.922
+433  HIVb+F+I+G4   13468.118    100 27136.235    27187.245    27557.094
+446  HIVw+I+G4     14220.890    81  28603.780    28635.790    28944.676
+459  HIVw+F+I+G4   13941.852    100 28083.705    28134.715    28504.564
+472  FLU+I+G4      13490.129    81  27142.258    27174.268    27483.154
+485  FLU+F+I+G4    13299.736    100 26799.472    26850.482    27220.331
+498  rtREV+I+G4    13145.364    81  26452.727    26484.737    26793.623
+511  rtREV+F+I+G4  13023.304    100 26246.609    26297.619    26667.468
+524  cpREV+I+G4    13167.820    81  26497.640    26529.649    26838.536
+537  cpREV+F+I+G4  13048.296    100 26296.592    26347.602    26717.451
+Akaike Information Criterion:           LG+F+I+G4
+Corrected Akaike Information Criterion: LG+F+I+G4
+Bayesian Information Criterion:         LG+I+G4
+Best-fit model: LG+I+G4 chosen according to BIC
+
+All model information printed to /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.model.gz
+CPU time for ModelFinder: 156.686 seconds (0h:2m:36s)
+Wall-clock time for ModelFinder: 63.897 seconds (0h:1m:3s)
+Generating 1000 samples for ultrafast bootstrap (seed: 0)...
+
+NOTE: 12 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+Thoroughly optimizing +I+G parameters from 10 start values...
+Init pinv, alpha: 0.000, 0.942 / Estimate: 0.000, 0.601 / LogL: -12976.189
+Init pinv, alpha: 0.029, 0.942 / Estimate: 0.159, 0.946 / LogL: -12963.585
+Init pinv, alpha: 0.058, 0.942 / Estimate: 0.157, 0.938 / LogL: -12963.620
+Init pinv, alpha: 0.087, 0.942 / Estimate: 0.158, 0.944 / LogL: -12963.595
+Init pinv, alpha: 0.115, 0.942 / Estimate: 0.159, 0.946 / LogL: -12963.583
+Init pinv, alpha: 0.144, 0.942 / Estimate: 0.156, 0.935 / LogL: -12963.629
+Init pinv, alpha: 0.173, 0.942 / Estimate: 0.168, 0.975 / LogL: -12963.550
+Init pinv, alpha: 0.202, 0.942 / Estimate: 0.170, 0.979 / LogL: -12963.566
+Init pinv, alpha: 0.231, 0.942 / Estimate: 0.171, 0.984 / LogL: -12963.579
+Init pinv, alpha: 0.260, 0.942 / Estimate: 0.172, 0.987 / LogL: -12963.589
+Optimal pinv,alpha: 0.168, 0.975 / LogL: -12963.550
+
+Parameters optimization took 3.484 sec
+Computing ML distances based on estimated model parameters... 0.197 sec
+Computing BIONJ tree...
+0.011 seconds
+Log-likelihood of BIONJ tree: -12966.833
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.630 second
+Computing log-likelihood of 98 initial trees ... 1.249 seconds
+Current best score: -12963.550
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -12963.546
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 2: -12958.191
+Iteration 10 / LogL: -12960.653 / Time: 0h:0m:6s
+Iteration 20 / LogL: -12966.947 / Time: 0h:0m:8s
+Finish initializing candidate tree set (5)
+Current best tree score: -12958.191 / CPU time: 4.651
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Iteration 30 / LogL: -12958.517 / Time: 0h:0m:10s (0h:0m:26s left)
+Iteration 40 / LogL: -12958.354 / Time: 0h:0m:13s (0h:0m:21s left)
+Iteration 50 / LogL: -12984.152 / Time: 0h:0m:15s (0h:0m:16s left)
+Log-likelihood cutoff on original alignment: -13005.726
+Iteration 60 / LogL: -12958.287 / Time: 0h:0m:17s (0h:0m:12s left)
+Iteration 70 / LogL: -12958.212 / Time: 0h:0m:20s (0h:0m:9s left)
+Iteration 80 / LogL: -12958.294 / Time: 0h:0m:22s (0h:0m:6s left)
+Iteration 90 / LogL: -12958.343 / Time: 0h:0m:25s (0h:0m:3s left)
+Iteration 100 / LogL: -12959.168 / Time: 0h:0m:27s (0h:0m:0s left)
+Log-likelihood cutoff on original alignment: -13005.726
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+TREE SEARCH COMPLETED AFTER 103 ITERATIONS / Time: 0h:0m:28s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -12958.191
+Optimal log-likelihood: -12958.191
+Proportion of invariable sites: 0.168
+Gamma shape alpha: 0.980
+Parameters optimization took 1 rounds (0.045 sec)
+BEST SCORE FOUND : -12958.191
+Creating bootstrap support values...
+Split supports printed to NEXUS file /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.splits.nex
+Total tree length: 8.460
+
+Total number of iterations: 103
+CPU time used for tree search: 72.314 sec (0h:1m:12s)
+Wall-clock time used for tree search: 24.879 sec (0h:0m:24s)
+Total CPU time used: 83.515 sec (0h:1m:23s)
+Total wall-clock time used: 28.894 sec (0h:0m:28s)
+
+Computing bootstrap consensus tree...
+Reading input file /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.splits.nex...
+41 taxa and 158 splits.
+Consensus tree written to /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.contree
+Reading input trees file /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.contree
+Log-likelihood of consensus tree: -12958.378
+
+Analysis results written to: 
+  IQ-TREE report:                /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.iqtree
+  Maximum-likelihood tree:       /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.treefile
+  Likelihood distances:          /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.splits.nex
+  Consensus tree:                /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.contree
+  Screen log file:               /mnt/c/Users/david/AppData/Local/Temp/tmpktf7_6ci/out.log
+
+Date and Time: Tue Dec  8 01:11:54 2026

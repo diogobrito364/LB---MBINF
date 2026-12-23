@@ -1,0 +1,7 @@
+,comprimento_aa,massa_Da,pI_teórico,carga_líquida_pH7.0,GRAVY_(Kyte-Doolittle),índice_de_instabilidade,índice_alifático,instável (índice ≥ 40)
+atzA,474.0,52485.24,6.02,-9.62,-0.145,39.4,89.5,False
+atzB,481.0,52112.85,5.7,-12.05,0.069,28.6,90.2,False
+atzC,403.0,44937.85,5.33,-13.53,-0.162,28.9,97.5,False
+atzD,363.0,38199.88,5.74,-10.17,0.025,48.1,88.5,True
+atzE,457.0,48119.49,6.34,-2.0,0.079,35.9,94.7,False
+atzF,605.0,64058.75,5.26,-16.32,0.031,27.7,89.5,False
