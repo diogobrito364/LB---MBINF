@@ -1,0 +1,16 @@
+par,dist_dadores_Å,baixa_confiança
+H74-H76,3.35,False
+H74-H245,3.56,False
+H74-E248,6.29,False
+H74-H280,3.86,False
+H74-D331,3.56,False
+H76-H245,3.17,False
+H76-E248,6.77,False
+H76-H280,5.67,False
+H76-D331,3.28,False
+H245-E248,4.66,False
+H245-H280,4.43,False
+H245-D331,5.14,False
+E248-H280,3.31,False
+E248-D331,6.29,False
+H280-D331,4.5,False
