@@ -1,0 +1,20 @@
+data_utc,fonte,url,ficheiro,bytes,sha256,estado,nota
+2026-12-07 14:03:32,UniProt,https://rest.uniprot.org/uniprotkb/P95442.txt,,,,falhou,TimeoutError: The read operation timed out
+2026-12-07 14:03:34,RCSB PDB,https://files.rcsb.org/download/4V1X.pdb,4V1X.pdb,3842848,ff9a46545a97d8c291dedb572685094300748d040ae6f4bec194acbe5e048cb1,obtido,
+2026-12-07 14:03:36,RCSB PDB,https://files.rcsb.org/download/4V1Y.pdb,4V1Y.pdb,7557284,44c1bd331826ad61b058e50e0a242b268c397f52dea0732cf6bf60c2b38e21db,obtido,
+2026-12-07 14:03:36,RCSB PDB,https://files.rcsb.org/download/2QT3.pdb,2QT3.pdb,574902,b8bbda203a6ea00dac9c97de94c7a5e4bed8ecb79c23d4449bf34e7bbe367348,obtido,
+2026-12-07 18:46:38,NCBI BLAST/swissprot,qblast,atzB_blastp_swissprot.xml,60930,1fd161885d901f334a52d0456f3370c821543ada8572ad7577de292527687d92,obtido,blastp swissprot; expect=1e-10; hitlist_size=250
+2026-12-07 18:46:39,NCBI Entrez/protein,efetch,atzB_hits.fasta,15037,58596df298c3d82074a0a46409dea59f2ce212c71b1b5228b69c55c6e4316378,obtido,+26 sequências
+2026-12-07 18:46:47,UniProt,https://rest.uniprot.org/uniprotkb/P95442.txt,P95442.txt,6359,38e9f988e917e86d28f59e8b6c0584320ef0e35f9f289dfe0c4538c045151f56,obtido,
+2026-12-08 00:39:06,NCBI BLAST/nr,qblast,atzB_blastp_nr.xml,571228,a7c2bdf4bb61e841c571e8dd2cac5d9d12bb42688fc32a150092a6916a096bb2,obtido,blastp nr; expect=1e-10; hitlist_size=250
+2026-12-08 00:39:41,NCBI Entrez/protein,efetch,atzB_hits.fasta,162871,530da54129140aeefcb9147d569c6d1c8b915c9a1f8a1f63e0d55fc4ffe6386b,obtido,+274 sequências
+2026-12-08 00:48:50,NCBI Entrez/protein,efetch,atzB_hits.fasta,177908,fbcf6b9f649fcf9e5bb67eb6b7326bdf454389fa9fd1c8b1669b5270edb1cda8,obtido,+26 sequências
+2026-12-08 00:50:23,NCBI Entrez/protein,efetch,atzB_hits.fasta,192945,3431d9aa624d45cb6f99fdb20ea457c3fb0cf2286ab5f1da2164d99c83d4a131,obtido,+26 sequências
+2026-12-08 00:53:55,NCBI Entrez/protein,efetch,atzB_hits.fasta,207982,7e4dfc447f9e770236c70fd233a3d8ba4d3f0c98e13f17a010a9fb132a8ffabd,obtido,+26 sequências
+2026-12-08 00:55:50,NCBI Entrez/protein,efetch,atzB_hits.fasta,223019,a706b4a912d4c3ec472690a815f6a599dc11be8c8a45494a736a5c6424b8a055,obtido,+26 sequências
+2026-12-08 01:00:09,NCBI Entrez/protein,efetch,atzB_hits.fasta,238056,691e51f9a571b7857165ab4a1712edbf8fda67cb6da6e342bb92adcd444b5c00,obtido,+26 sequências
+2026-12-08 01:03:04,NCBI Entrez/protein,efetch,atzB_hits.fasta,253093,06c6ab695a42592467a8dfa538da1a116094277825d0e8f9af1a3cb782a7b7d9,obtido,+26 sequências
+2026-12-08 01:05:36,NCBI Entrez/protein,efetch,atzB_hits.fasta,268130,929b5bb49e441c48f1a569a15aa4f7f21eb15974cd4b9ed398c6ea750c3dea76,obtido,+26 sequências
+2026-12-08 01:07:23,NCBI Entrez/protein,efetch,atzB_hits.fasta,283167,e2aef602c48d9160ec07b9735df7e1a52a621212ccf82877e0c6e101a2e36aef,obtido,+26 sequências
+2026-12-08 01:08:31,NCBI Entrez/protein,efetch,atzB_hits.fasta,298204,526ac9d9a2de5de5420a88ca7441c37625dd50b690d738e80b3522b4f4965042,obtido,+26 sequências
+2026-12-08 01:09:32,NCBI Entrez/protein,efetch,atzB_hits.fasta,313241,383e19ee38c108068c81d4bd380fa287c7f4e730537592fa777f9f08cf8fd98d,obtido,+26 sequências
