@@ -1,0 +1,24 @@
+PSORTb (https://www.psort.org/psortb/), 27/12/2026
+Transcrito do relatório do servidor (ver PSORTb_atzC.png)
+SeqID: O52063_atzC
+  Analysis Report:
+    CMSVM-            Unknown                       [No details]
+    CytoSVM-          Unknown                       [No details]
+    ECSVM-            Unknown                       [No details]
+    ModHMM-           Unknown                       [No internal helices found]
+    Motif-            Unknown                       [No motifs found]
+    OMPMotif-         Unknown                       [No motifs found]
+    OMSVM-            Unknown                       [No details]
+    PPSVM-            Unknown                       [No details]
+    Profile-          Unknown                       [No matches to profiles found]
+    SCL-BLAST-        Cytoplasmic                   [matched 15595634: cytosine deaminase[Pseudomonas aeruginosa PAO1]]
+    SCL-BLASTe-       Unknown                       [No matches against database]
+    Signal-           Unknown                       [No signal peptide detected]
+  Localization Scores:
+    Cytoplasmic            9.26
+    CytoplasmicMembrane    0.24
+    Periplasmic            0.48
+    OuterMembrane          0.01
+    Extracellular          0.01
+  Final Prediction:
+    Cytoplasmic            9.26

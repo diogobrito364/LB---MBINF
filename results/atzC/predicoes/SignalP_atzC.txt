@@ -1,0 +1,6 @@
+SignalP 6.0 (https://services.healthtech.dtu.dk/services/SignalP-6.0/), 27/12/2026
+Valores transcritos do relatório do servidor (ver SignalP_atzC.png)
+ID: O52063_atzC
+Prediction: Other
+Other	Sec/SPI	Sec/SPII	Tat/SPI	Tat/SPII	Sec/SPIII
+1	0	0	0	0	0
