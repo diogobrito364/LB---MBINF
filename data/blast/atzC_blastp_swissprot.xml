@@ -1,0 +1,881 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_475811</BlastOutput_query-ID>
+  <BlastOutput_query-def>AAB96621.1 atzC - N-isopropylammelide isopropylamino hydrolase [Pseudomonas sp. ADP]</BlastOutput_query-def>
+  <BlastOutput_query-len>403</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>10</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_475811</Iteration_query-ID>
+  <Iteration_query-def>AAB96621.1 atzC - N-isopropylammelide isopropylamino hydrolase [Pseudomonas sp. ADP]</Iteration_query-def>
+  <Iteration_query-len>403</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|O52063.1|</Hit_id>
+  <Hit_def>RecName: Full=N-isopropylammelide isopropyl amidohydrolase [Pseudomonas sp. ADP]</Hit_def>
+  <Hit_accession>O52063</Hit_accession>
+  <Hit_len>403</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>829.706</Hsp_bit-score>
+      <Hsp_score>2142</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>403</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>403</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>403</Hsp_identity>
+      <Hsp_positive>403</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>403</Hsp_align-len>
+      <Hsp_qseq>MSKDFDLIIRNAYLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYTRDAAIEDGLKYYKNATHEEIKRHVIEHAHMQVLHGTLYTRTHVDVDSVAKTKAVEAVLEAKEELKDLIDIQVVAFAQSGFFVDLESESLIRKSLDMGCDLVGGVDPATRENNVEGSLDLCFKLAKEYDVDIDYHIHDIGTVGVYSINRLAQKTIENGYKGRVTTSHAWCFADAPSEWLDEAIPLYKDSGMKFVTCFSSTPPTMPVIKLLEAGINLGCASDNIRDFWVPFGNGDMVQGALIETQRLELKTNRDLGLIWKMITSEGARVLGIEKNYGIEVGKKADLVVLNSLSPQWAIIDQAKRLCVIKNGRIIVKDEVIVA</Hsp_qseq>
+      <Hsp_hseq>MSKDFDLIIRNAYLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYTRDAAIEDGLKYYKNATHEEIKRHVIEHAHMQVLHGTLYTRTHVDVDSVAKTKAVEAVLEAKEELKDLIDIQVVAFAQSGFFVDLESESLIRKSLDMGCDLVGGVDPATRENNVEGSLDLCFKLAKEYDVDIDYHIHDIGTVGVYSINRLAQKTIENGYKGRVTTSHAWCFADAPSEWLDEAIPLYKDSGMKFVTCFSSTPPTMPVIKLLEAGINLGCASDNIRDFWVPFGNGDMVQGALIETQRLELKTNRDLGLIWKMITSEGARVLGIEKNYGIEVGKKADLVVLNSLSPQWAIIDQAKRLCVIKNGRIIVKDEVIVA</Hsp_hseq>
+      <Hsp_midline>MSKDFDLIIRNAYLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYTRDAAIEDGLKYYKNATHEEIKRHVIEHAHMQVLHGTLYTRTHVDVDSVAKTKAVEAVLEAKEELKDLIDIQVVAFAQSGFFVDLESESLIRKSLDMGCDLVGGVDPATRENNVEGSLDLCFKLAKEYDVDIDYHIHDIGTVGVYSINRLAQKTIENGYKGRVTTSHAWCFADAPSEWLDEAIPLYKDSGMKFVTCFSSTPPTMPVIKLLEAGINLGCASDNIRDFWVPFGNGDMVQGALIETQRLELKTNRDLGLIWKMITSEGARVLGIEKNYGIEVGKKADLVVLNSLSPQWAIIDQAKRLCVIKNGRIIVKDEVIVA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|P25524.3|</Hit_id>
+  <Hit_def>RecName: Full=Cytosine deaminase; Short=CD; Short=CDA; Short=CDase; AltName: Full=Cytosine aminohydrolase; AltName: Full=Isoguanine deaminase [Escherichia coli K-12]</Hit_def>
+  <Hit_accession>P25524</Hit_accession>
+  <Hit_len>427</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>152.525</Hsp_bit-score>
+      <Hsp_score>384</Hsp_score>
+      <Hsp_evalue>1.15198e-40</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>399</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>409</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>119</Hsp_identity>
+      <Hsp_positive>197</Hsp_positive>
+      <Hsp_gaps>24</Hsp_gaps>
+      <Hsp_align-len>416</Hsp_align-len>
+      <Hsp_qseq>MSKDFDLIIRNAYLSEKDSVYDIGIVGDRIIKIEAK--IEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYTRDAAIEDGLKYYKNATHEEIKRHVIEHAHMQVLHGTLYTRTHVDVDSVAKTKAVEAVLEAKEELKDLIDIQVVAFAQSGFFVDLESESLIRKSLDMGCDLVGGVD--PATRENNVEGSLDLCFKLAKEYDVDIDYHIHDIGTVGVYSINRLAQKTIENGYKGRVTTSHAWCFADAPSEWLDEAIPLYKDSGMKFVTC----------FSSTPPTMPVIK---LLEAGINLGCASDNIRDFWVPFGNGDMVQGALIETQRLELKTNRDLGLIWKMITSEGARVLGIEKNYGIEVGKKADLVVLNSLSPQWAIIDQAKRLCVIKNGRIIVKDE</Hsp_qseq>
+      <Hsp_hseq>MSNNALQTIINARLPGEEGLWQIHLQDGKISAIDAQSGVMPITENSLDAEQGLVIPPFVEPHIHLDTTQTAGQPN----WNQSGTLFEGIERWAERKALLTHDDVKQRAWQTLKWQIANGIQHVRTHVDV-SDATLTALKAMLEVKQEVAPWIDLQIVAFPQEGILSYPNGEALLEEALRLGADVVGAIPHFEFTREYGVE-SLHKTFALAQKYDRLIDVHCDEIDDEQSRFVETVAALAHHEGMGARVTASHTTAMHSYNGAYTSRLFRLLKMSGINFVANPLVNIHLQGRFDTYPKRRGITRVKEMLESGINVCFGHDDVFDPWYPLGTANMLQVLHMGLHVCQLMGYGQINDGLNLITHHSARTLNLQ-DYGIAAGNSANLIILPAENGFDALRRQVPVRYSVRGGKVIASTQ</Hsp_hseq>
+      <Hsp_midline>MS +    I NA L  ++ ++ I +   +I  I+A+  +    ++ +DA+  LV P FV+ H H+D + T+        W++  T    IE   +     TH+++K+   +    Q+ +G  + RTHVDV S A   A++A+LE K+E+   ID+Q+VAF Q G       E+L+ ++L +G D+VG +     TRE  VE SL   F LA++YD  ID H  +I       +  +A      G   RVT SH          +      L K SG+ FV            F + P    + +   +LE+GIN+    D++ D W P G  +M+Q   +     +L     +     +IT   AR L ++ +YGI  G  A+L++L + +   A+  Q      ++ G++I   +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|P77554.1|</Hit_id>
+  <Hit_def>RecName: Full=Uncharacterized protein YahJ; Flags: Precursor [Escherichia coli K-12]</Hit_def>
+  <Hit_accession>P77554</Hit_accession>
+  <Hit_len>460</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>122.094</Hsp_bit-score>
+      <Hsp_score>305</Hsp_score>
+      <Hsp_evalue>2.22392e-29</Hsp_evalue>
+      <Hsp_query-from>46</Hsp_query-from>
+      <Hsp_query-to>326</Hsp_query-to>
+      <Hsp_hit-from>107</Hsp_hit-from>
+      <Hsp_hit-to>385</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>84</Hsp_identity>
+      <Hsp_positive>149</Hsp_positive>
+      <Hsp_gaps>20</Hsp_gaps>
+      <Hsp_align-len>290</Hsp_align-len>
+      <Hsp_qseq>DAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYTRDAAIEDGLKYYKNATHEEIKRHVIEHAHMQV----LHGTLYTRTHVDVDSVAKTKAVEAVLEAKEELKDLIDIQVVAFAQSGFFVDLESESLIRKSLDMGCDLVGGVDPATRENNVEGSLDLCFKLAKEYDVDIDYHIHDIGTVGVYSINRLAQKTIENG--YKGRVTTSHAWCFADAPSEWLDEAIPLYKDSGMKFVTCFSSTP---PTMPVIKLLEAGINLGCASDNIRDFWVPFGNGDMVQGALIETQ</Hsp_qseq>
+      <Hsp_hseq>DAGGKLMLPTTRDMHIHLDKTFYGGPWR---SLNRP--AGTTIQDMIKLEQKML-PELQPYTQERAEKLIDLLQSKGTTIARSHCNIEPVSGLKNLQNLQAVLARRQAGFECEIVAFPQHGLLLS-KSEPLMREAMQAGAHYVGGLDPTSVDGAMEKSLDTMFQIALDYDKGVDIHLHETTPAGVAAINYMVE-TVEKTPQLKGKLTISHAFALATLNEQQVDE---LANRMVVQQISIASTVPIGTLHMPLKQLHDKGVKVMTGTDSVIDHWSPYGLGDMLEKANLYAQ</Hsp_hseq>
+      <Hsp_midline>DA G L+ P   D H H+DK+F     R     +RP      I+D +K  +     E++ +  E A   +      GT   R+H +++ V+  K ++ +       +   + ++VAF Q G  +  +SE L+R+++  G   VGG+DP + +  +E SLD  F++A +YD  +D H+H+    GV +IN + + T+E     KG++T SHA+  A    + +DE   L     ++ ++  S+ P     MP+ +L + G+ +   +D++ D W P+G GDM++ A +  Q</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|B9J8S0.1|</Hit_id>
+  <Hit_def>RecName: Full=Pterin deaminase; Short=PDA [Rhizobium rhizogenes K84]</Hit_def>
+  <Hit_accession>B9J8S0</Hit_accession>
+  <Hit_len>437</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>97.0561</Hsp_bit-score>
+      <Hsp_score>240</Hsp_score>
+      <Hsp_evalue>7.08174e-21</Hsp_evalue>
+      <Hsp_query-from>25</Hsp_query-from>
+      <Hsp_query-to>395</Hsp_query-to>
+      <Hsp_hit-from>43</Hsp_hit-from>
+      <Hsp_hit-to>421</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>102</Hsp_identity>
+      <Hsp_positive>167</Hsp_positive>
+      <Hsp_gaps>44</Hsp_gaps>
+      <Hsp_align-len>397</Hsp_align-len>
+      <Hsp_qseq>IVGDRIIKIEAKIEGTVKDEI---DAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYTRDAAIEDGLKYYK-----NATHEEIKRHVIEHAHMQVLHGTLYTRTHVDVDSVAKTKAVEAVLEAKEELKDLIDIQVVAFAQSGFFVDLESESLIRKSLDMGCDLVGGVDPATREN-NVEGSLDLCFKLAKEYDVDIDYHIHDIGTVGVYSINRLAQKTIENGYKGRVTTSHAWCFADAPSEWLDEAIPLYKDSGMKFVTCFSST-------PPTMP-------VIKLLEAGINLGCASDNIRDFWVPFGNGDMVQGALIETQRLELKTNRDLGLIWKMITSEGARVLGIEKNYGIEVGKKADLVVLNSLSPQWAII---DQAKRLCVIKNGRII</Hsp_qseq>
+      <Hsp_hseq>VVADGLIK-DILPAGTAPAELAKADMRDGMVWPTFADMHTHLDKG---------HIWERRANPDGSFMGALDAVRSDREANWSAADVRKRMEFSLRAAYAHGTSLIRTHLDSLAPQHRISFEVFSEVREAWKDKIALQAVALFPLDFMVDDAFFADLTTVVREAGGLLGGV---TQMNPDIDAQLDKLIRAAAANGLDIDLHVDETEDREVLTLKAIAAAVLRNGFTGKVTAGHCCSLARQDENVAAATIDLVAKAGISIVALPMCNMYLQDRHPGRTPRWRGVTLLHELAAAGVPTAVASDNTRDPFYAYGDLDPVE-VFREAVRI-LHLDHPLDTAARVVTTSPASILGRPDIGRIAVGGPADLVLFSAR--RWSEFLSRPQSDRV-VLRKGKVI</Hsp_hseq>
+      <Hsp_midline>+V D +IK +    GT   E+   D +  +V P F D HTH+DK            W R    D +    L   +     N +  ++++ +         HGT   RTH+D  +     + E   E +E  KD I +Q VA     F VD    + +   +     L+GGV   T+ N +++  LD   + A    +DID H+ +     V ++  +A   + NG+ G+VT  H    A          I L   +G+  V             P   P       + +L  AG+    ASDN RD +  +G+ D V+    E  R+ L  +  L    +++T+  A +LG      I VG  ADLV+ ++   +W+      Q+ R+ V++ G++I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|P44058.1|</Hit_id>
+  <Hit_def>RecName: Full=Uncharacterized protein HI_0842; Flags: Precursor [Haemophilus influenzae Rd KW20]</Hit_def>
+  <Hit_accession>P44058</Hit_accession>
+  <Hit_len>276</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>62.7734</Hsp_bit-score>
+      <Hsp_score>151</Hsp_score>
+      <Hsp_evalue>7.43974e-10</Hsp_evalue>
+      <Hsp_query-from>41</Hsp_query-from>
+      <Hsp_query-to>278</Hsp_query-to>
+      <Hsp_hit-from>12</Hsp_hit-from>
+      <Hsp_hit-to>242</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>56</Hsp_identity>
+      <Hsp_positive>103</Hsp_positive>
+      <Hsp_gaps>17</Hsp_gaps>
+      <Hsp_align-len>243</Hsp_align-len>
+      <Hsp_qseq>VKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYTRDAAIEDGLKYYKNATHEEIKRHVIEHAHMQVLHGTLYTRTHVDVDSVAKTKAVEAVLEAKEELKDLIDIQVVAFAQSGFFVDLESESLIRKSLDMGC---DLVGGVDPATRENNVEG--SLDLCFKLAKEYDVDIDYHIHDIGTVGVYSINRLAQKTIENGYKGRVTTSHAWCFADAPSEWLDEAIPLYKDSGMKFVTC</Hsp_qseq>
+      <Hsp_hseq>IRDEIIKKG-----GWVNAHAHADRAFTMTPEKIGIYHSSNLQQKWDLVDEVK--RTSSVDDYYARFCQSIELMISQGVTAFGTFVDIDPICEDRAIIAAHKAREVYKHDIILKFANQTLKGVI-----EPTARKWFDIGAEMVDMIGGLPYRDELDYGRGLEAMDILLDKAKSLGIMCHVHVDQFNNPSEKETEQLCDKTIEHGMEGRVVGIHGISIGSHSKEYRYKLYEKMRKAKMMMIAC</Hsp_hseq>
+      <Hsp_midline>++DEI  KG     G+V+AH H D++FT T E++  + S    +   + D +K  + ++ ++      +   + +  G     T VD+D + + +A+ A  +A+E  K  I ++       G       E   RK  D+G    D++GG+      +   G  ++D+    AK   +    H+            +L  KTIE+G +GRV   H         E+  +     + + M  + C</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>sp|C6A048.1|</Hit_id>
+  <Hit_def>RecName: Full=5-methylthioadenosine/S-adenosylhomocysteine deaminase; Short=MTA/SAH deaminase [Thermococcus sibiricus MM 739]</Hit_def>
+  <Hit_accession>C6A048</Hit_accession>
+  <Hit_len>424</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>51.6026</Hsp_bit-score>
+      <Hsp_score>122</Hsp_score>
+      <Hsp_evalue>5.60668e-06</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>376</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>368</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>107</Hsp_identity>
+      <Hsp_positive>167</Hsp_positive>
+      <Hsp_gaps>88</Hsp_gaps>
+      <Hsp_align-len>414</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNAYLSEKDSV----YDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYTRDAAIEDGLKYYKNATHEEIKRHVIEHAHMQVLHGTLYTRTHVDVDSVAKTKAVEAVLEAKEELKDLIDIQVVAFAQSGFFVDL---ESESL-IRKSLDMGC-----------DLVGGVDPAT---------RENNVEGSLDLCFKLAKEYDVDIDYHIHDIGTVGVYSINRLAQKTIENGY-KGRVTTSHAWCFADAPSEWL---DEAIPLYKDSGMKFVTCFSSTPPTMPVIKLLEAGINL-----GCASDNIRDFWVPFGNGDMVQ----GALIETQRLELKTNRDLGLIWKMITSEGARVLGIEKNYG-IEVGKKADLVVLNSLSPQ</Hsp_qseq>
+      <Hsp_hseq>MSILIKNGYVIYGDSLKIIKADIYIENNKISKIGKDLTKSADHVIDAKGRVISPGFINAHTHS-----------PMVLLRGLADDISLMEWLQNYVWPVEKKLKR---VHIYWGALLGTL------EMIKTGTTTFVDMYFHMEEVAKAVEEIGLRAYLSYG-MVDLGDEEKRSIEIRETLKLLKFIESLSSPRVEFLFGPHAPYTCSPKLLTWVREKADETGKMITIHLSETKD-EVKQIKEKYGKTPVELLDEL-------GFLKNDVIAAHGVWLTDKEIEILAKRDVTIVHNPASNMKLGSG------VMSLEKLLKAGVNVALGTDGAASNN---------NLDMIEEMKLAALLHKVHTLNPTLADAKTVFKMATQNGAKALRL--NAGVIKEGALADVIVIDFNKPH</Hsp_hseq>
+      <Hsp_midline>  ++I+N Y+   DS+     DI I  ++I KI   +  +    IDAKG ++SPGF++AHTH            P    R    D ++ + L+ Y     +++KR    H +   L GTL      ++     T  V+     +E  K + +I + A+   G  VDL   E  S+ IR++L +              L G   P T         RE   E    +   L++  D ++       G   V  ++ L       G+ K  V  +H     D   E L   D  I     S MK  +        M + KLL+AG+N+     G AS+N         N DM++     AL+        T  D   ++KM T  GA+ L +  N G I+ G  AD++V++   P </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>sp|Q1J391.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Deinococcus geothermalis DSM 11300]</Hit_def>
+  <Hit_accession>Q1J391</Hit_accession>
+  <Hit_len>449</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>50.0618</Hsp_bit-score>
+      <Hsp_score>118</Hsp_score>
+      <Hsp_evalue>2.17218e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>65</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>64</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>23</Hsp_identity>
+      <Hsp_positive>40</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNAYLSEKDSV--YDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDK</Hsp_qseq>
+      <Hsp_hseq>YDLLVRGGQLVREGGVEQADLGVVEERIVEIAPELMGDAREELDARGLHVFPGAVDIHVHFNE</Hsp_hseq>
+      <Hsp_midline>+DL++R   L  +  V   D+G+V +RI++I  ++ G  ++E+DA+G  V PG VD H H ++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>sp|Q8RFG1.1|</Hit_id>
+  <Hit_def>RecName: Full=Imidazolonepropionase; AltName: Full=Imidazolone-5-propionate hydrolase [Fusobacterium nucleatum subsp. nucleatum ATCC 25586]</Hit_def>
+  <Hit_accession>Q8RFG1</Hit_accession>
+  <Hit_len>413</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.6766</Hsp_bit-score>
+      <Hsp_score>117</Hsp_score>
+      <Hsp_evalue>2.51093e-05</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>397</Hsp_query-to>
+      <Hsp_hit-from>27</Hsp_hit-from>
+      <Hsp_hit-to>412</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>98</Hsp_identity>
+      <Hsp_positive>171</Hsp_positive>
+      <Hsp_gaps>70</Hsp_gaps>
+      <Hsp_align-len>425</Hsp_align-len>
+      <Hsp_qseq>DFDLIIRNAYLS-EKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYT----RDAAIEDGLKYYKNATHEEIKRHVIEHAHMQVLHGTLYTRTHVDVDSVAKTKAVEAV-LEAKEELKDLIDIQVVAFAQ-----SGFFVDLESESLIRKSLDMGCDLVGGVDPATRENNVEGSLDL-C-------------FKLAKEYDVDIDYHIHDIGTV-GVYSINRLAQKTIENGYKGRVTTSHAWCFADAPSEWLDEAIPLYKDSGMKFVTCFSSTPPTMPVIKLLEAGINLGCASDNIRDFWVPFGNGDMVQGALIETQRLELKTNRDLGLIWKMITSEGARVLGIEKNYG-IEVGKKADLVVLNSLSPQWAI----IDQAKRLCVIKNGRIIVK</Hsp_qseq>
+      <Hsp_hseq>NIEVIENNGYIVIEKDKIVAVG--SGEVLK-EYLTPAT--EMVDLSGKLVTPGLIDSHTHLVHGGSRENEFAMKIAGVPYLEILEKGGGILSTLKSTRNASEQEL------------IEKTLKSLRHMLELGVTTVEAKSGYGLNLEDELKQLEVTKILGYLQPVTLVSTFMAAHATPPEYKDNKEGYVQEVIKMLPIVKERNLAEFCDIFCEDKVFSVDESRRILTVAKELGYKLKIHADEIVSLGGVELAAELGATSAEHLMK--ITDSGINALAN--SNVIADLLP---------ATSFNLMEHYAPARKMIEAGIQIALSTD-YNPGSCPSENLQFVMQ--IGAAHLKMTPKE----VFKSVTINAAKAIDKQDTIGSIEVGKKADITVFDAPSMAYFLYHFGINHTD--SVYKNGKLVFK</Hsp_hseq>
+      <Hsp_midline>+ ++I  N Y+  EKD +  +G     ++K E     T  + +D  G LV+PG +D+HTH+    +   E   K    PY     +   I   LK  +NA+ +E+            +  TL +  H+    V   +A     L  ++ELK L   +++ + Q     S F     +    + + +     V  + P  +E N+    D+ C               +AKE    +  H  +I ++ GV     L   + E+  K  +T S     A+  S  + + +P          T F+      P  K++EAGI +  ++D       P  N   V    I    L++        ++K +T   A+ +  +   G IEVGKKAD+ V ++ S  + +    I+      V KNG+++ K</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>sp|Q1AS71.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Rubrobacter xylanophilus DSM 9941]</Hit_def>
+  <Hit_accession>Q1AS71</Hit_accession>
+  <Hit_len>454</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>49.2914</Hsp_bit-score>
+      <Hsp_score>116</Hsp_score>
+      <Hsp_evalue>3.33737e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>65</Hsp_query-to>
+      <Hsp_hit-from>4</Hsp_hit-from>
+      <Hsp_hit-to>65</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>36</Hsp_positive>
+      <Hsp_gaps>1</Hsp_gaps>
+      <Hsp_align-len>62</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNAYLSEKDS-VYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDK</Hsp_qseq>
+      <Hsp_hseq>FDLIVRGGTVVRGGCEVADVGVADGVISAVGPDLEGGAREEIDARGLLVLPGAIDAHVHFNE</Hsp_hseq>
+      <Hsp_midline>FDLI+R   +      V D+G+    I  +   +EG  ++EIDA+G LV PG +DAH H ++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>sp|A9MW45.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Paratyphi B str. SPB7]</Hit_def>
+  <Hit_accession>A9MW45</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.9062</Hsp_bit-score>
+      <Hsp_score>115</Hsp_score>
+      <Hsp_evalue>5.2193e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>65</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>64</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>28</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDK</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVIDIAVQGGKIAAIGENL-GEAKNVLDATGLIVSPGMVDAHTHISE</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI + G +I  I   + G  K+ +DA G +VSPG VDAHTH+ +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>sp|B4SXM8.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Newport str. SL254] &gt;sp|B4T9L5.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Heidelberg str. SL476] &gt;sp|B5BD11.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Paratyphi A str. AKU_12601] &gt;sp|B5EYC3.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Agona str. SL483] &gt;sp|B5FLN3.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Dublin str. CT_02021853] &gt;sp|B5QUT6.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Enteritidis str. P125109] &gt;sp|Q5PCG0.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Paratyphi A str. ATCC 9150] &gt;sp|Q7CR08.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Typhimurium str. LT2] &gt;sp|Q8XGS6.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Typhi]</Hit_def>
+  <Hit_accession>B4SXM8</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.521</Hsp_bit-score>
+      <Hsp_score>114</Hsp_score>
+      <Hsp_evalue>5.50204e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>65</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>64</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>28</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDK</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVIDIAVQGGKIAAIGENL-GEAKNVLDATGLIVSPGMVDAHTHISE</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI + G +I  I   + G  K+ +DA G +VSPG VDAHTH+ +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>sp|Q57S43.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Choleraesuis str. SC-B67]</Hit_def>
+  <Hit_accession>Q57S43</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.1358</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>7.35389e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>65</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>64</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>28</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDK</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVIDIAVQGGKIAAIGENLE-EAKNVLDATGLIVSPGMVDAHTHISE</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI + G +I  I   +E   K+ +DA G +VSPG VDAHTH+ +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>sp|B7N966.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli UMN026]</Hit_def>
+  <Hit_accession>B7N966</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.1358</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>7.82056e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>69</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>68</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>39</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTS</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVVDIAVKGGKIAAIGQDL-GDAKEVMDASGLVVSPGMVDAHTHISEPGRS</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI + G +I  I   + G  K+ +DA G +VSPG VDAHTH+ +   S</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>sp|B1IZ89.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli ATCC 8739]</Hit_def>
+  <Hit_accession>B1IZ89</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.1358</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>7.82056e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>69</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>68</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>39</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTS</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVVDIAVKGGKIAAIGQDL-GDAKEVMDASGLVVSPGMVDAHTHISEPGRS</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI + G +I  I   + G  K+ +DA G +VSPG VDAHTH+ +   S</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>sp|A7ZXG5.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli HS]</Hit_def>
+  <Hit_accession>A7ZXG5</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.1358</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>7.82056e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>69</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>68</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>39</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTS</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVVDIAVKGGKIAAIGQDL-GDAKEVMDASGLVVSPGMVDAHTHISEPGRS</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI + G +I  I   + G  K+ +DA G +VSPG VDAHTH+ +   S</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>sp|B6I0G2.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli SE11] &gt;sp|B7L7D8.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli 55989] &gt;sp|B7M4L5.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli IAI1]</Hit_def>
+  <Hit_accession>B6I0G2</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.1358</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>8.02951e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>69</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>68</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>39</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTS</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVVDIAVKGGKIAAIGQDL-GDAKEVMDASGLVVSPGMVDAHTHISEPGRS</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI + G +I  I   + G  K+ +DA G +VSPG VDAHTH+ +   S</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>sp|A7ZIR8.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli O139:H28 str. E24377A]</Hit_def>
+  <Hit_accession>A7ZIR8</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.1358</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>8.02951e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>69</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>68</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>39</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTS</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVVDIAVKGGKIAAIGQDL-GDAKEVMDASGLVVSPGMVDAHTHISEPGRS</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI + G +I  I   + G  K+ +DA G +VSPG VDAHTH+ +   S</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>sp|B1XGB0.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli str. K-12 substr. DH10B] &gt;sp|C4ZUW1.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli BW2952] &gt;sp|P77671.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli K-12]</Hit_def>
+  <Hit_accession>B1XGB0</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>48.1358</Hsp_bit-score>
+      <Hsp_score>113</Hsp_score>
+      <Hsp_evalue>8.02951e-05</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>69</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>68</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>39</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTS</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVVDIAVKGGKIAAIGQDL-GDAKEVMDASGLVVSPGMVDAHTHISEPGRS</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI + G +I  I   + G  K+ +DA G +VSPG VDAHTH+ +   S</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>sp|B1LKD0.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli SMS-3-5]</Hit_def>
+  <Hit_accession>B1LKD0</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.7506</Hsp_bit-score>
+      <Hsp_score>112</Hsp_score>
+      <Hsp_evalue>0.000122423</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>69</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>68</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>28</Hsp_identity>
+      <Hsp_positive>39</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTS</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVVDVAVKGGKIAAIGQDL-GDAKEVMDASGLVVSPGMVDAHTHISEPGRS</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V D+ + G +I  I   + G  K+ +DA G +VSPG VDAHTH+ +   S</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>20</Hit_num>
+  <Hit_id>sp|Q12WS1.1|</Hit_id>
+  <Hit_def>RecName: Full=5&apos;-deoxyadenosine deaminase; Short=5&apos;-dA deaminase; AltName: Full=5&apos;-methylthioadenosine deaminase; Short=MTA deaminase; AltName: Full=Adenosine deaminase; AltName: Full=S-adenosylhomocysteine deaminase; Short=SAH deaminase [Methanococcoides burtonii DSM 6242]</Hit_def>
+  <Hit_accession>Q12WS1</Hit_accession>
+  <Hit_len>434</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>0.000151264</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>113</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>122</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>37</Hsp_identity>
+      <Hsp_positive>53</Hsp_positive>
+      <Hsp_gaps>12</Hsp_gaps>
+      <Hsp_align-len>120</Hsp_align-len>
+      <Hsp_qseq>DLIIRNAYLSEKDSVYD------IGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKS-FTSTGERLP-KFWSR----PYTRDAAIEDGLKYYKNATHEEIKRHVIEHAHM</Hsp_qseq>
+      <Hsp_hseq>DIIIKNGYVLTMDPEVDDIPNGVVVIEGGKIVEVAETTSATANTVIDAQGGVVMPGFVNTHTHAGMTLFRGYADDLPLAQWLQEHIWPAEAELTASDVLAGTRLACLEMIKSGTIAFADM</Hsp_hseq>
+      <Hsp_midline>D+II+N Y+   D   D      + I G +I+++      T    IDA+G +V PGFV+ HTH   + F    + LP   W +    P   +    D L   + A  E IK   I  A M</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>21</Hit_num>
+  <Hit_id>sp|B5R646.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Salmonella enterica subsp. enterica serovar Gallinarum str. 287/91]</Hit_def>
+  <Hit_accession>B5R646</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>47.3654</Hsp_bit-score>
+      <Hsp_score>111</Hsp_score>
+      <Hsp_evalue>0.000162157</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>65</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>64</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>28</Hsp_identity>
+      <Hsp_positive>37</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>63</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDK</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVIDIAAQGGKIAAIGENL-GEAKNVLDATGLIVSPGMVDAHTHISE</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI   G +I  I   + G  K+ +DA G +VSPG VDAHTH+ +</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>22</Hit_num>
+  <Hit_id>sp|P72349.3|</Hit_id>
+  <Hit_def>RecName: Full=D-aminoacylase; AltName: Full=N-acyl-D-amino-acid deacylase [Achromobacter xylosoxidans]</Hit_def>
+  <Hit_accession>P72349</Hit_accession>
+  <Hit_len>484</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>46.595</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>0.000234601</Hsp_evalue>
+      <Hsp_query-from>2</Hsp_query-from>
+      <Hsp_query-to>76</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>84</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>25</Hsp_identity>
+      <Hsp_positive>39</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>79</Hsp_align-len>
+      <Hsp_qseq>SKDFDLIIRNAYLSEKDSV----YDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGERLPK</Hsp_qseq>
+      <Hsp_hseq>SQPFDLLLAGGTLIDGSNTPGRRADLGVRGDRIAAIGDLSDAAAHTRVDVSGLVVAPGFIDSHTHDDNYLLRRRDMTPK</Hsp_hseq>
+      <Hsp_midline>S+ FDL++    L +  +      D+G+ GDRI  I    +      +D  G +V+PGF+D+HTH D       +  PK</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>23</Hit_num>
+  <Hit_id>sp|A1A8H7.1|</Hit_id>
+  <Hit_def>RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli APEC O1] &gt;sp|B7ME34.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli S88] &gt;sp|B7MQM2.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli ED1a] &gt;sp|B7UKI9.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli O127:H6 str. E2348/69] &gt;sp|Q0TKD0.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli 536] &gt;sp|Q1RF23.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli UTI89] &gt;sp|Q8FK60.1| RecName: Full=Allantoinase; AltName: Full=Allantoin-utilizing enzyme [Escherichia coli CFT073]</Hit_def>
+  <Hit_accession>A1A8H7</Hit_accession>
+  <Hit_len>453</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>46.595</Hsp_bit-score>
+      <Hsp_score>109</Hsp_score>
+      <Hsp_evalue>0.000249338</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>69</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>68</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>29</Hsp_identity>
+      <Hsp_positive>38</Hsp_positive>
+      <Hsp_gaps>3</Hsp_gaps>
+      <Hsp_align-len>67</Hsp_align-len>
+      <Hsp_qseq>FDLIIRNA--YLSEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTS</Hsp_qseq>
+      <Hsp_hseq>FDLIIKNGTVILENEARVVDIAVKDGKIAAIGQDL-GDAKDVMDASGLVVSPGMVDAHTHISEPGRS</Hsp_hseq>
+      <Hsp_midline>FDLII+N    L  +  V DI +   +I  I   + G  KD +DA G +VSPG VDAHTH+ +   S</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>24</Hit_num>
+  <Hit_id>sp|B8JBF9.1|</Hit_id>
+  <Hit_def>RecName: Full=Imidazolonepropionase; AltName: Full=Imidazolone-5-propionate hydrolase [Anaeromyxobacter dehalogenans 2CP-1]</Hit_def>
+  <Hit_accession>B8JBF9</Hit_accession>
+  <Hit_len>421</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.8246</Hsp_bit-score>
+      <Hsp_score>107</Hsp_score>
+      <Hsp_evalue>0.000370513</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>99</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>115</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>33</Hsp_identity>
+      <Hsp_positive>51</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>108</Hsp_align-len>
+      <Hsp_qseq>LIIRNAYLSEKD-SVYDIGIV--------GDRII------KIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYTRDAAIEDGLKYYKNAT</Hsp_qseq>
+      <Hsp_hseq>LVLRNAVVATCDRSPSDAGLLPGAAVAVEGRRVAWVGRDRDLEAEVNAGGAQVIDARGGLVTPGLVDSHTHLVFAGERAGEFALRCAGRSYLQVALSGGGIAVTTRAT</Hsp_hseq>
+      <Hsp_midline>L++RNA ++  D S  D G++        G R+        +EA++       IDA+G LV+PG VD+HTH+  +    GE   +   R Y + A    G+     AT</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>25</Hit_num>
+  <Hit_id>sp|A0LKV6.1|</Hit_id>
+  <Hit_def>RecName: Full=Imidazolonepropionase; AltName: Full=Imidazolone-5-propionate hydrolase [Syntrophobacter fumaroxidans MPOB]</Hit_def>
+  <Hit_accession>A0LKV6</Hit_accession>
+  <Hit_len>424</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.8246</Hsp_bit-score>
+      <Hsp_score>107</Hsp_score>
+      <Hsp_evalue>0.000406336</Hsp_evalue>
+      <Hsp_query-from>17</Hsp_query-from>
+      <Hsp_query-to>375</Hsp_query-to>
+      <Hsp_hit-from>40</Hsp_hit-from>
+      <Hsp_hit-to>391</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>92</Hsp_identity>
+      <Hsp_positive>151</Hsp_positive>
+      <Hsp_gaps>57</Hsp_gaps>
+      <Hsp_align-len>384</Hsp_align-len>
+      <Hsp_qseq>KDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGERLPKFWSRPYT----RDAAIEDGLKYYKNATHEEIKRHVIEHAHMQVLHG--TLYTRTHVDVDSVAKTKAVEAVLE-AKEELKDLIDIQVVA-------FAQSGFFVDLESESLI----RKSLDMGCDLV--GGVDPATRENNVEGSLDLCFKLAKEYDVDIDYHIHDIGTVGVYSINRLAQKTIENGYKGRVTTSHAWCFADAPSEWLDEAIPLYKDSGMKFVTCFSSTPPTMPVIKLLEAGINLGCASD-NIRDFW---VPFGNGDMVQGALIETQRLELKTNRDLGLIWKMITSEGARVLGIEKNYG-IEVGKKADLVVLNSLSP</Hsp_qseq>
+      <Hsp_hseq>KDGV--IEAVGDEREVLAGISAGQVDEEIDCRGYCVIPGFVDPHTHMCFAKTREEEFLLRIEGMEYLEILGRGGGILSSVRAARAATEDELFAFTRKHVMTALGLGTTTLEIKSGYGLDTESELRMLRVIERIGRETPLDVVPTFLGAHAIPEEHVAHPDGYVDLVVHEMLPAVARHSGAVFCDVFCEAGVFSVAQSRRV---LEAARGVGLELKIHTD-EVHDLGG------SALAAELRATSAEHLLRTSETNLRAMAEAGVVGILLP---------ATAYSLRRRYAPARRMVELGLPVAVATDCNPGTAYTESMPFVYGLAVLGMGLSMQEALVAA-----------TLNGAYAIGQGGRVGSLEVGKSADFLLLDGKSP</Hsp_hseq>
+      <Hsp_midline>KD V  I  VGD    +     G V +EID +G  V PGFVD HTHM  + T   E L +     Y     R   I   ++  + AT +E+     +H    +  G  TL  ++   +D+ ++ + +  +    +E   D++   + A        A    +VDL    ++    R S  + CD+    GV    +   V   L+    +  E  +  D  +HD+G       + LA +      +  + TS     A A +  +   +P          T +S      P  +++E G+ +  A+D N    +   +PF  G  V G  +  Q   +             T  GA  +G     G +EVGK AD ++L+  SP</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>26</Hit_num>
+  <Hit_id>sp|C3MG57.1|</Hit_id>
+  <Hit_def>RecName: Full=Adenine deaminase; Short=Adenase; Short=Adenine aminase [Sinorhizobium fredii NGR234]</Hit_def>
+  <Hit_accession>C3MG57</Hit_accession>
+  <Hit_len>565</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.8246</Hsp_bit-score>
+      <Hsp_score>107</Hsp_score>
+      <Hsp_evalue>0.000510698</Hsp_evalue>
+      <Hsp_query-from>22</Hsp_query-from>
+      <Hsp_query-to>72</Hsp_query-to>
+      <Hsp_hit-from>39</Hsp_hit-from>
+      <Hsp_hit-to>87</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>22</Hsp_identity>
+      <Hsp_positive>30</Hsp_positive>
+      <Hsp_gaps>2</Hsp_gaps>
+      <Hsp_align-len>51</Hsp_align-len>
+      <Hsp_qseq>DIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGE</Hsp_qseq>
+      <Hsp_hseq>DIAISGDRIVGTCGDYEG--REEIDVSGRIVVPGFIDTHLHIESSLVTPHE</Hsp_hseq>
+      <Hsp_midline>DI I GDRI+      EG  ++EID  G +V PGF+D H H++ S  +  E</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>27</Hit_num>
+  <Hit_id>sp|Q8CPJ6.1|</Hit_id>
+  <Hit_def>RecName: Full=Dihydroorotase; Short=DHOase [Staphylococcus epidermidis ATCC 12228]</Hit_def>
+  <Hit_accession>Q8CPJ6</Hit_accession>
+  <Hit_len>425</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.0542</Hsp_bit-score>
+      <Hsp_score>105</Hsp_score>
+      <Hsp_evalue>0.000689491</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>63</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>62</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>36</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>58</Hsp_align-len>
+      <Hsp_qseq>IIRNAYLSEKDSVYDIGIVGDRIIKIEAKIEGTVKD--EIDAKGNLVSPGFVDAHTHM</Hsp_qseq>
+      <Hsp_hseq>ILKNGILKDTEILID----GKRIKQISSKINASSSNIEVIDAKGNLIAPGFVDVHVHL</Hsp_hseq>
+      <Hsp_midline>I++N  L + + + D    G RI +I +KI  +  +   IDAKGNL++PGFVD H H+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>28</Hit_num>
+  <Hit_id>sp|Q5HPZ0.1|</Hit_id>
+  <Hit_def>RecName: Full=Dihydroorotase; Short=DHOase [Staphylococcus epidermidis RP62A]</Hit_def>
+  <Hit_accession>Q5HPZ0</Hit_accession>
+  <Hit_len>425</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.0542</Hsp_bit-score>
+      <Hsp_score>105</Hsp_score>
+      <Hsp_evalue>0.000720456</Hsp_evalue>
+      <Hsp_query-from>8</Hsp_query-from>
+      <Hsp_query-to>63</Hsp_query-to>
+      <Hsp_hit-from>9</Hsp_hit-from>
+      <Hsp_hit-to>62</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>36</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>58</Hsp_align-len>
+      <Hsp_qseq>IIRNAYLSEKDSVYDIGIVGDRIIKIEAKIEGTVKD--EIDAKGNLVSPGFVDAHTHM</Hsp_qseq>
+      <Hsp_hseq>ILKNGILKDTEILID----GKRIKQISSKINASSSNIEVIDAKGNLIAPGFVDVHVHL</Hsp_hseq>
+      <Hsp_midline>I++N  L + + + D    G RI +I +KI  +  +   IDAKGNL++PGFVD H H+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>29</Hit_num>
+  <Hit_id>sp|P0DD64.1|</Hit_id>
+  <Hit_def>RecName: Full=Dihydroorotase; Short=DHOase [Streptococcus pyogenes MGAS315] &gt;sp|P0DD65.1| RecName: Full=Dihydroorotase; Short=DHOase [Streptococcus pyogenes SSI-1] &gt;sp|Q5XCK2.1| RecName: Full=Dihydroorotase; Short=DHOase [Streptococcus pyogenes MGAS10394] &gt;sp|Q7CNB0.1| RecName: Full=Dihydroorotase; Short=DHOase [Streptococcus pyogenes MGAS8232]</Hit_def>
+  <Hit_accession>P0DD64</Hit_accession>
+  <Hit_len>422</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.0542</Hsp_bit-score>
+      <Hsp_score>105</Hsp_score>
+      <Hsp_evalue>0.000818538</Hsp_evalue>
+      <Hsp_query-from>7</Hsp_query-from>
+      <Hsp_query-to>63</Hsp_query-to>
+      <Hsp_hit-from>2</Hsp_hit-from>
+      <Hsp_hit-to>62</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>24</Hsp_identity>
+      <Hsp_positive>36</Hsp_positive>
+      <Hsp_gaps>4</Hsp_gaps>
+      <Hsp_align-len>61</Hsp_align-len>
+      <Hsp_qseq>LIIRNAYL----SEKDSVYDIGIVGDRIIKIEAKIEGTVKDEIDAKGNLVSPGFVDAHTHM</Hsp_qseq>
+      <Hsp_hseq>ILIKNGRVMDPKSQRDQVADVLIDGKQIVKIASAIECQEAQVIDASGLIVAPGLVDIHVHF</Hsp_hseq>
+      <Hsp_midline>++I+N  +    S++D V D+ I G +I+KI + IE      IDA G +V+PG VD H H </Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>30</Hit_num>
+  <Hit_id>sp|Q6ANH1.1|</Hit_id>
+  <Hit_def>RecName: Full=Adenine deaminase 2; Short=Adenase 2; Short=Adenine aminase 2 [Desulfotalea psychrophila LSv54]</Hit_def>
+  <Hit_accession>Q6ANH1</Hit_accession>
+  <Hit_len>576</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>45.0542</Hsp_bit-score>
+      <Hsp_score>105</Hsp_score>
+      <Hsp_evalue>0.000824072</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>72</Hsp_query-to>
+      <Hsp_hit-from>20</Hsp_hit-from>
+      <Hsp_hit-to>87</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>23</Hsp_identity>
+      <Hsp_positive>43</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>71</Hsp_align-len>
+      <Hsp_qseq>DLIIRNAYLSEKDSVYDIGIVGDRIIKIEAKIEG----TVKDEIDAKGNLVSPGFVDAHTHMDKSFTSTGE</Hsp_qseq>
+      <Hsp_hseq>DLVIKNAKVVD---VFNARVIQGDIAIVDGLIAGVGDYSCKNELDAEGQYAAPGFIDSHIHIESSYVSPEE</Hsp_hseq>
+      <Hsp_midline>DL+I+NA + +   V++  ++   I  ++  I G    + K+E+DA+G   +PGF+D+H H++ S+ S  E</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
