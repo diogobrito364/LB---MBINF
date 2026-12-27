@@ -1,0 +1,2 @@
+Organism,Gene and protein accession,Protein family assignment,Fold evidence,Reaction and enzyme information,Substrate,Subcellular location,Strongest evidence for the function
+Pseudomonas sp. ADP,atzD / P58329 / AAK50331.1,IPR014086 / PF09663 (InterProScan; Pfam E = 1.2e-140),"4BVQ, X-ray 1.9 Å; Toblerone fold",EC 3.5.2.15; RHEA:70363,Cyanuric acid,"Provavelmente citoplasmática/solúvel (SignalP Other; DeepTMHMM GLOB, 0 TMR; PSORTb Unknown)",Experimental (PMID:12788776; PMID:23651355)

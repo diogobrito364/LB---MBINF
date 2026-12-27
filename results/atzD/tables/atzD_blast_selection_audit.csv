@@ -1,0 +1,70 @@
+db,accession,selecionado,motivo
+swissprot,P58329,True,Registo revisto retido
+swissprot,Q2RGM7,True,Registo revisto retido
+swissprot,P0A3V4,True,Registo revisto retido
+swissprot,Q89E06,True,Registo revisto retido
+swissprot,W6RJ11,True,Registo revisto retido
+swissprot,A8ICF8,True,Registo revisto retido
+swissprot,Q1M7F3,True,Registo revisto retido
+swissprot,C6BAU4,True,Registo revisto retido
+swissprot,H0SH23,True,Registo revisto retido
+swissprot,A8IKD2,True,Registo revisto retido
+swissprot,Q8RSQ2,True,Registo revisto retido
+swissprot,A1SGT4,True,Registo revisto retido
+swissprot,U3N9N6,True,Registo revisto retido
+swissprot,A1SPN2,True,Registo revisto retido
+swissprot,B0UET5,True,Registo revisto retido
+swissprot,H8ZKW0,True,Registo revisto retido
+swissprot,F4CUJ4,True,Registo revisto retido
+swissprot,E3JD18,True,Registo revisto retido
+swissprot,H8ZKS8,True,Registo revisto retido
+nr,WP_011117191,False,Autorreferência redundante com P58329
+nr,ABK41866,True,"Exceção: anotada partial, mas 363 aa e 100% cobertura; validar origem"
+nr,4BVQ_A,False,Estrutura PDB / extensão de expressão
+nr,AIG51547,False,"Sequência parcial (93,94% da consulta)"
+nr,WP_154164646,True,Representante taxonómico selecionado
+nr,WP_332539676,False,Amostragem de representantes — não selecionado
+nr,WP_332549008,False,Amostragem de representantes — não selecionado
+nr,MEG3061919,False,Amostragem de representantes — não selecionado
+nr,WP_332682993,False,Amostragem de representantes — não selecionado
+nr,WP_489594559,False,Amostragem de representantes — não selecionado
+nr,WP_231042957,False,Amostragem de representantes — não selecionado
+nr,WP_315126259,False,Amostragem de representantes — não selecionado
+nr,WP_175505574,False,Amostragem de representantes — não selecionado
+nr,MID8550781,True,Representante taxonómico selecionado
+nr,MIX1968302,True,Representante taxonómico selecionado
+nr,MIV2489635,False,Amostragem de representantes — não selecionado
+nr,WP_047219898,False,Amostragem de representantes — não selecionado
+nr,MBC7734439,True,Representante taxonómico selecionado
+nr,CAH2807102,True,Representante taxonómico selecionado
+nr,CAH2805195,False,Amostragem de representantes — não selecionado
+nr,WP_087283155,False,Amostragem de representantes — não selecionado
+nr,RYF40623,False,Amostragem de representantes — não selecionado
+nr,MDP2034950,False,Amostragem de representantes — não selecionado
+nr,MES2384993,False,Amostragem de representantes — não selecionado
+nr,MGQ2979291,False,Amostragem de representantes — não selecionado
+nr,MBA4326996,True,Representante taxonómico selecionado
+nr,MDO8387458,False,Amostragem de representantes — não selecionado
+nr,WP_298924591,False,Amostragem de representantes — não selecionado
+nr,CAH2942580,False,Amostragem de representantes — não selecionado
+nr,WP_136574217,True,Representante taxonómico selecionado
+nr,WP_196994691,True,Representante taxonómico selecionado
+nr,WP_312130515,False,Amostragem de representantes — não selecionado
+nr,MES2537063,False,Amostragem de representantes — não selecionado
+nr,MIZ2160051,True,Representante taxonómico selecionado
+nr,WP_503995396,True,Representante taxonómico selecionado
+nr,WP_503727618,False,Amostragem de representantes — não selecionado
+nr,MIW3543772,False,Amostragem de representantes — não selecionado
+nr,MIU6011621,False,Amostragem de representantes — não selecionado
+nr,MFT4992162,False,Amostragem de representantes — não selecionado
+nr,MFT5035044,True,Representante taxonómico selecionado
+nr,MEZ7849163,False,Amostragem de representantes — não selecionado
+nr,MFT6697524,False,Amostragem de representantes — não selecionado
+nr,MFB0898512,False,Amostragem de representantes — não selecionado
+nr,WP_126184121,False,Amostragem de representantes — não selecionado
+nr,MDR6521533,False,Amostragem de representantes — não selecionado
+nr,WP_445288469,False,Amostragem de representantes — não selecionado
+nr,MHX8630771,True,Representante taxonómico selecionado
+nr,MBB3640294,False,Amostragem de representantes — não selecionado
+nr,MET3479362,False,Amostragem de representantes — não selecionado
+nr,MET3395336,False,Amostragem de representantes — não selecionado

@@ -1,0 +1,111 @@
+CONTEÚDO PARA O PADLET — atzD | Jakes Peñagarikano
+1.ª consulta — 27/12/2026
+
+INSTRUCCIONES (NO PUBLICAR ESTE ENCABEZADO)
+Copia cada título y su texto en la sección indicada del Padlet del grupo.
+Añade la figura señalada desde la carpeta results/atzD/figuras/ del ZIP.
+Los textos de las publicaciones están en portugués europeo. Los bloques de "Anexo" indican qué adjuntar, no forman parte del cuerpo de la publicación.
+No es necesario repetir los BLAST ni copiar los mensajes de tus compañeros. Revisa los textos y los créditos antes de publicar.
+
+────────────────────────────────────────────────────────────
+1 | VISÃO GERAL & VIA
+Título: atzD (P58329) — Identidade e função na via da atrazina
+Texto:
+AtzD é a cianurato amidohidrolase de Pseudomonas sp. ADP (UniProt P58329; GenBank AAK50331.1; EC 3.5.2.15). A proteína, com 363 aminoácidos e evidência experimental ao nível proteico (PE = 1), catalisa a abertura hidrolítica do anel do ácido cianúrico, produzido pela ação sequencial de AtzA, AtzB e AtzC.
+
+• Reação (RHEA:70363): cianurato + H₂O → 1-carboxibiureto + H⁺.
+• A AtzD inicia a via inferior da mineralização, não degrada diretamente a atrazina.
+• Ao contrário das três hidrolases anteriores, apresenta a arquitetura Toblerone e utiliza díades Ser–Lys; Mg²⁺ desempenha um papel estrutural.
+• Homotetrâmero; Kₘ de 23 ou 57 µM e kcat de 73 ou 6,8 s⁻¹ para ácido cianúrico, provenientes de estudos distintos.
+Fontes: UniProt P58329 (https://www.uniprot.org/uniprotkb/P58329/entry); Fruchey et al. (2003), https://doi.org/10.1128/AEM.69.6.3653-3657.2003; Peat et al. (2013), https://doi.org/10.1111/mmi.12249.
+Anexo: F1_AtzD_Toblerone.png
+
+────────────────────────────────────────────────────────────
+2 | SEQUENCIA E FEATURES NO NCBI
+Título: atzD — Validação cruzada GenBank, RefSeq e UniProt
+Texto:
+Extraíram-se os CDS a partir dos registos completos do plasmídeo pADP-1 (108 845 pb), U66917.2 (GenBank) e NC_004956.1 (RefSeq). O CDS de atzD encontra-se entre as posições 101 053–102 144 na cadeia positiva, com 1 092 pb (incluindo codão stop), traduzindo uma proteína de 363 aa. A tradução de AAK50331.1 é idêntica à de WP_011117191.1 (RefSeq) e P58329 (Swiss-Prot). A identidade das três traduções confirma a seleção da proteína de referência. Os registos e FASTA foram preservados em cache no repositório, e a extração e validação são reproduzíveis no notebook.
+Fontes: https://www.ncbi.nlm.nih.gov/nuccore/U66917.2 ; https://www.ncbi.nlm.nih.gov/nuccore/NC_004956.1 ; https://www.uniprot.org/uniprotkb/P58329/entry.
+Anexo: atzD_reference.csv (results/atzD/tables/), ou a figura da publicação seguinte.
+
+────────────────────────────────────────────────────────────
+3 | CONTEXTO GENÓMICO E REGULAÇÃO
+Título: atzD — Organização do operão inferior atzDEF
+Texto:
+Em U66917.2, atzD, atzE e atzF encontram-se consecutivos na cadeia positiva. A montante situa-se o regulador da família LysR, AtzR (orf99; AAK50330.1), na orientação divergente; a região intergénica entre os dois CDS mede 199 pb. Esta organização compacta contrasta com a dispersão dos genes da via superior atzABC. A anotação histórica de atzDEF foi refinada por estudos posteriores, que identificaram atzDGEHF. A proximidade dos genes é consistente com a expressão coordenada; a evidência de co-transcrição provém da literatura e não apenas do mapa genómico.
+A presença de atzD num plasmídeo catabólico conjugativo é compatível com mobilidade genética, mas não permite concluir que se trate de um transposão IS1071. A caracterização detalhada dos promotores e da regulação por azoto e AtzR será aprofundada na etapa seguinte.
+Fontes: Martinez et al. (2001), https://doi.org/10.1128/JB.183.19.5684-5697.2001; Esquirol et al. (2018), https://pmc.ncbi.nlm.nih.gov/articles/PMC5961051/.
+Anexo: atzD_context_genbank.png
+
+────────────────────────────────────────────────────────────
+4 | DOMÍNIOS & ESTRUTURA 3D
+Título: atzD — InterProScan, arquitetura e propriedades proteicas
+Texto:
+InterProScan 6.0.3.0 (InterPro 111.0; 27/12/2026) identificou 13 correspondências: sete de métodos clássicos e seis predições suplementares InterPro-N. A proteína insere-se na família de cianurato hidrolases/barbiturases IPR014086, confirmada por Pfam PF09663 (aa 6–362; E = 1,2 × 10⁻¹⁴⁰). CATH-Gene3D identifica três unidades repetidas: A (1–106, IPR043008), B (107–253, IPR043006) e C (254–363, IPR043007). A assinatura NCBIFAM NF052395 (4–362; E = 1,9 × 10⁻¹⁵⁷) corrobora a anotação.
+Esta arquitetura Toblerone difere do barril TIM das enzimas AtzA/B/C. A relação de família não permite, por si só, distinguir cianurato amidohidrolases de barbiturases.
+Propriedades calculadas (Biopython): massa média 38 199,88 Da; pI 5,74; GRAVY 0,025; carga estimada a pH 7 de −10,17; índice de instabilidade 48,07 (predição, não medição experimental); hidropatia máxima de 1,40 (janela 19 aa).
+Fontes: https://www.ebi.ac.uk/interpro/entry/InterPro/IPR014086/ ; Blum et al. (2026), https://doi.org/10.1093/bioadv/vbag141. Resultados TSV/JSON originais no GitHub.
+Anexo: atzD_domains.png
+
+────────────────────────────────────────────────────────────
+5 | DOMÍNIOS & ESTRUTURA 3D
+Título: atzD — Centro ativo e Mg²⁺ estrutural
+Texto:
+Foram analisadas quatro estruturas experimentais de AtzD: 4BVQ (fosfato, 1,90 Å), 4BVR (ácido cianúrico, 2,58 Å), 4BVS (melamina, 2,60 Å) e 4BVT (ácido barbitúrico, 3,10 Å). A estrutura 4BVQ tem melhor resolução; 4BVR é particularmente informativa para visualizar o substrato.
+Na numeração de P58329/4BVR identificam-se as três díades K40/S83, K162/S232 e K295/S343, e argininas R52, R194 e R324 próximas do centro ativo. As distâncias Lys-NZ–Ser-OG em 4BVR são 3,07, 2,88 e 2,90 Å, respetivamente. A geometria não estabelece, por si só, qual serina atua como nucleófilo.
+O Mg²⁺ encontra-se a 12,45 Å do ligando em 4BVR, coerente com um papel estrutural. A abertura do anel catalisada por AtzD distingue-se da hidrólise dependente de metal das enzimas da via superior.
+Fontes: https://www.rcsb.org/structure/4BVR ; Peat et al. (2013), https://doi.org/10.1111/mmi.12249.
+Anexo: F3_AtzD_centro_ativo.png. Opcional: F5_AtzD_magnesio.png (noutro post, se desejado).
+
+────────────────────────────────────────────────────────────
+6 | DOMÍNIOS & ESTRUTURA 3D
+Título: atzD — Localização subcelular e topologia
+Texto:
+Analisou-se a sequência P58329 (363 aa) nos três preditores recomendados:
+• SignalP 6.0 (Other, Fast): classificação OTHER, probabilidade 1,000000 e 0,000000 nas cinco classes de péptido sinal. Não foi detetado péptido sinal Sec ou Tat.
+• DeepTMHMM 1.0.57: classificação GLOB; 0 regiões transmembranares e sequência 1–363 classificada como inside (I).
+• PSORTb 3.0.3 (Bacteria, Gram Negative): predição final Unknown, pontuação 2,00 em todos os compartimentos. O módulo Signal não detetou péptido sinal; ModHMM assinalou uma hélice interna, mas não estabeleceu localização.
+As duas primeiras predições, a hidropatia e a estrutura experimental sustentam uma proteína solúvel, provavelmente citoplasmática. PSORTb é inconclusivo, pelo que a localização não deve ser apresentada como confirmada pelos três métodos ou experimentalmente.
+Fontes: https://services.healthtech.dtu.dk/services/SignalP-6.0/ ; https://dtu.biolib.com/DeepTMHMM ; https://psort.org/psortb/ ; Hallgren et al. (2022), https://doi.org/10.1101/2022.04.08.487609.
+Anexo: atzD_hidropatia.png (gráfico complementar); os relatórios estão em results/atzD/predicoes/.
+
+────────────────────────────────────────────────────────────
+7 | HOMOLOGIA
+Título: atzD — BLASTp Swiss-Prot e NR: homologia e especificidade
+Texto:
+A sequência AAK50331.1 (363 aa) foi usada em BLASTp contra Swiss-Prot e NR. Aplicaram-se E-value ≤ 10⁻¹⁰ e cobertura ≥ 80%: 19/19 hits Swiss-Prot e 50/50 hits NR passaram os filtros (69 registos, incluindo a autorreferência). Swiss-Prot: identidade 34,55–100%, cobertura 95,32–100%; NR: identidade 62,43–100%, cobertura 93,66–100%.
+
+A análise incluiu 13 CAH curadas (incluindo P58329), três BAH e três CyAH sem especificidade definida na anotação. A maioria das CAH tem a assinatura RTRGG (R194, T320, R324, G344, G345), com a exceção RSRGG de W6RJ11. Nas três BAH encontram-se NHKVS ou NHKVA. Assim, a conservação das díades catalíticas gerais e a identidade global não bastam para inferir o substrato. Os hits NR são candidatos a CAH, não funções experimentalmente validadas.
+
+ABK41866 (Arthrobacter sp. AD25) tem 99,72% de identidade e 100% de cobertura, sendo uma candidata particularmente relevante para a hipótese de transferência horizontal. A anotação como sequência parcial deve ser tida em conta.
+Fonte: XML BLAST obtidos por Jakes e preservados em data/blast/; Peat et al. (2013), https://doi.org/10.1111/mmi.12249.
+Anexo: atzD_blast_specificity_summary.csv (results/atzD/tables/).
+
+────────────────────────────────────────────────────────────
+8 | FILOGENIA
+Título: atzD — MSA, árvore filogenética e conservação evolutiva
+Texto:
+Foram selecionadas 32 sequências: 19 hits Swiss-Prot (incluindo as BAH para comparação funcional) e 13 representantes adicionais NR, evitando autorreferências, registos de estrutura e cópias redundantes. O MAFFT produziu 414 colunas; construiu-se uma árvore Neighbor-Joining com BLOSUM62, 1 000 réplicas bootstrap e semente 42. A raiz no ponto médio serve apenas para visualização, não representa uma árvore de espécies.
+• As três BAH formam um clado com suporte bootstrap de 100%; o par P58329–ABK41866 tem também suporte de 100% e difere apenas em M339T.
+• K162, S232, K295, S343 e R52 são invariantes nesta amostra; K40 e S83 são conservados em 31/32 sequências.
+• A proximidade de uma AtzD de Pseudomonas com outra de Arthrobacter apoia a hipótese de transferência horizontal, não demonstra o mecanismo ou o evento. A comparação independente com 16S/rpoB e a validação da taxonomia de alguns registos ficam para a próxima etapa.
+A filogenia é preliminar; vários nós internos têm suporte inferior a 50%. Tabelas, FASTA e árvore Newick estão disponíveis no repositório.
+Anexo principal: atzD_blast_selected_tree.png.
+Anexo opcional (segunda publicação): F7_AtzD_conservacao_bolso.png — conservação dos resíduos do MSA mapeada sobre 4BVR em PyMOL; vermelho = 0%, branco = 50%, azul = 100% de identidade à referência, ligando amarelo.
+
+────────────────────────────────────────────────────────────
+9 | CRÉDITOS, REFERÊNCIAS & USO DE IA
+Título: atzD — Créditos, reprodutibilidade e fontes
+Texto:
+Jakes Peñagarikano — responsável pela análise de atzD e pelas pesquisas BLASTp Swiss-Prot/NR originais. A preparação do código, integração dos resultados, análise bioinformática, figuras PyMOL, testes de execução e redação interpretativa teve apoio substancial do ChatGPT. Os servidores InterProScan, SignalP, DeepTMHMM e PSORTb foram utilizados com assistência de IA em 27/12/2026; os resultados são reais e as limitações foram preservadas. A saída original InterProScan (TSV/JSON) e SignalP foi guardada; PSORTb e DeepTMHMM foram transcritos a partir dos relatórios apresentados pelos servidores.
+Dados: NCBI, UniProt/Swiss-Prot, InterPro/Pfam, RCSB PDB. Ferramentas: Biopython, MAFFT, Matplotlib, PyMOL, InterProScan, SignalP, DeepTMHMM e PSORTb. O notebook é autónomo e reutiliza a cache dos BLAST, sem novas submissões automáticas. Resultados e interpretações devem ser revistos pelo autor e pelos colegas antes da entrega.
+Repositório: https://github.com/diogobrito364/LB---MBINF
+Referências principais: Martinez et al. (2001), https://doi.org/10.1128/JB.183.19.5684-5697.2001; Fruchey et al. (2003), https://doi.org/10.1128/AEM.69.6.3653-3657.2003; Peat et al. (2013), https://doi.org/10.1111/mmi.12249.
+
+────────────────────────────────────────────────────────────
+10 | PADLET GLOBAL DA TURMA (partilhar com o grupo; publicar apenas se ainda faltar)
+Título: Pseudomonas sp. ADP — degradação da atrazina (pADP-1)
+Texto:
+O grupo analisa quatro enzimas da via catabólica da atrazina no plasmídeo pADP-1 de Pseudomonas sp. ADP: atzA (Diogo Brito, P72156), atzB (David Fernandes, P95442), atzC (Bruno Martins, O52063) e atzD (Jakes Peñagarikano, P58329). AtzA, AtzB e AtzC convertem sequencialmente a atrazina em ácido cianúrico; AtzD inicia a abertura do anel na via inferior. A abordagem integra contexto genómico, pesquisa de homólogos, anotação funcional, localização subcelular, alinhamento múltiplo e filogenia.
+Padlet do grupo: https://padlet.com/pg65057/degradacao-de-atrazina-em-pseudomonas-sp-adp-laboratorios-de-s126abf5664fxblkulqn
+GitHub: https://github.com/diogobrito364/LB---MBINF

@@ -1,0 +1,8 @@
+gene,início,fim,cadeia,produto,accession
+orf97,97655,98737,-1,hypothetical protein,AAK50328.1
+orf98,98776,99834,-1,hypothetical protein,AAK50329.1
+orf99,99885,100853,-1,putative transcriptional regulator,AAK50330.1
+atzD,101053,102144,1,cyanuric acid amidohydrolase,AAK50331.1
+atzE,102427,103800,1,biuret hydrolase,AAK50332.1
+atzF,104283,106100,1,allophanate hydrolase,AAK50333.1
+orf103,106159,106941,-1,hypothetical protein,AAK50334.1

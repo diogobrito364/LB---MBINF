@@ -1,0 +1,4 @@
+ferramenta,predição,detalhe
+"SignalP 6.0 (Other, Fast)",Other (sem péptido sinal),Other = 1; restantes classes = 0 (valores apresentados)
+DeepTMHMM 1.0.57,GLOB (globular),0 TMR; inside 1–363
+PSORTb 3.0.3 (Gram-negative),Unknown,"Todos os compartimentos = 2,00; Signal: sem péptido sinal; ModHMM: 1 hélice interna, resultado inconclusivo"

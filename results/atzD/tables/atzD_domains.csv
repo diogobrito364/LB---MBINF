@@ -1,0 +1,6 @@
+base,accession,nome,início,fim,score_API
+interpro,IPR014086,Cyanuric acid hydrolase/Barbiturase,2,363,
+interpro,IPR043006,"Cyanuric acid hydrolase/Barbiturase, repeating unit B",107,253,
+interpro,IPR043007,"Cyanuric acid hydrolase/Barbiturase, repeating unit C",254,363,
+interpro,IPR043008,"Cyanuric acid hydrolase/Barbiturase, repeating unit A",1,106,
+pfam,PF09663,Amidohydrolase ring-opening protein (Amido_AtzD_TrzD),6,362,0.0

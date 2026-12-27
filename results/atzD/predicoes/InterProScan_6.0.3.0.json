@@ -1,0 +1,593 @@
+{
+  "interproscan-version" : "6.0.3.0",
+  "interpro-version" : "111.0",
+  "results" : [
+    {
+      "sequence" : "MYHIDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIARA",
+      "md5" : "258DB391CD321A856BE5CE3B7C7396EF",
+      "matches" : [
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.30.1330.170",
+            "name" : null,
+            "description" : "Cyanuric acid hydrolase/Barbiturase, RU A",
+            "type" : "Homologous_superfamily",
+            "signatureLibraryRelease" : {
+              "library" : "CATH-Gene3D",
+              "version" : "4.3.0"
+            },
+            "entry" : {
+              "accession" : "IPR043008",
+              "name" : "AtzD/Barbiturase_RUA",
+              "description" : "Cyanuric acid hydrolase/Barbiturase, repeating unit A",
+              "type" : "Homologous_superfamily",
+              "goXRefs" : [ ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "cyanuric acid degradation I",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-8025"
+                },
+                {
+                  "name" : "cyanuric acid degradation II",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-5169"
+                }
+              ]
+            }
+          },
+          "model-ac" : "4bvqA01",
+          "evalue" : 6.2E-47,
+          "score" : 159.7,
+          "source" : "CATH-Gene3D",
+          "locations" : [
+            {
+              "start" : 1,
+              "end" : 106,
+              "representative" : true,
+              "hmmStart" : 3,
+              "hmmEnd" : 107,
+              "hmmLength" : 107,
+              "hmmBounds" : "C_TERMINAL_COMPLETE",
+              "evalue" : 4.1E-46,
+              "score" : 157.1,
+              "envelopeStart" : 1,
+              "envelopeEnd" : 106,
+              "location-fragments" : [
+                {
+                  "start" : 1,
+                  "end" : 106,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.30.1330.180",
+            "name" : null,
+            "description" : "Cyanuric acid hydrolase/Barbiturase, RU B",
+            "type" : "Homologous_superfamily",
+            "signatureLibraryRelease" : {
+              "library" : "CATH-Gene3D",
+              "version" : "4.3.0"
+            },
+            "entry" : {
+              "accession" : "IPR043006",
+              "name" : "AtzD/Barbiturase_RUB",
+              "description" : "Cyanuric acid hydrolase/Barbiturase, repeating unit B",
+              "type" : "Homologous_superfamily",
+              "goXRefs" : [ ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "cyanuric acid degradation I",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-8025"
+                },
+                {
+                  "name" : "cyanuric acid degradation II",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-5169"
+                }
+              ]
+            }
+          },
+          "model-ac" : "4bvqA02",
+          "evalue" : 2.0E-61,
+          "score" : 208.0,
+          "source" : "CATH-Gene3D",
+          "locations" : [
+            {
+              "start" : 107,
+              "end" : 253,
+              "representative" : true,
+              "hmmStart" : 3,
+              "hmmEnd" : 146,
+              "hmmLength" : 147,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 2.0E-61,
+              "score" : 208.0,
+              "envelopeStart" : 107,
+              "envelopeEnd" : 253,
+              "location-fragments" : [
+                {
+                  "start" : 107,
+                  "end" : 253,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.30.1330.160",
+            "name" : null,
+            "description" : "Cyanuric acid hydrolase/Barbituras, RU C",
+            "type" : "Homologous_superfamily",
+            "signatureLibraryRelease" : {
+              "library" : "CATH-Gene3D",
+              "version" : "4.3.0"
+            },
+            "entry" : {
+              "accession" : "IPR043007",
+              "name" : "AtzD/Barbiturase_RUC",
+              "description" : "Cyanuric acid hydrolase/Barbiturase, repeating unit C",
+              "type" : "Homologous_superfamily",
+              "goXRefs" : [ ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "cyanuric acid degradation I",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-8025"
+                },
+                {
+                  "name" : "cyanuric acid degradation II",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-5169"
+                }
+              ]
+            }
+          },
+          "model-ac" : "4bvqA03",
+          "evalue" : 1.1E-48,
+          "score" : 165.9,
+          "source" : "CATH-Gene3D",
+          "locations" : [
+            {
+              "start" : 254,
+              "end" : 363,
+              "representative" : true,
+              "hmmStart" : 2,
+              "hmmEnd" : 109,
+              "hmmLength" : 110,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 1.5E-48,
+              "score" : 165.4,
+              "envelopeStart" : 254,
+              "envelopeEnd" : 363,
+              "location-fragments" : [
+                {
+                  "start" : 254,
+                  "end" : 363,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "MF_01989",
+            "name" : "Cyc_amidohydrol",
+            "description" : "Cyanuric acid amidohydrolase",
+            "type" : "Family",
+            "signatureLibraryRelease" : {
+              "library" : "HAMAP",
+              "version" : "2026_01"
+            },
+            "entry" : {
+              "accession" : "IPR014086",
+              "name" : "AtzD/Barbiturase",
+              "description" : "Cyanuric acid hydrolase/Barbiturase",
+              "type" : "Family",
+              "goXRefs" : [
+                {
+                  "name" : "hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in cyclic amides",
+                  "databaseName" : "GO",
+                  "category" : "MOLECULAR_FUNCTION",
+                  "id" : "GO:0016812"
+                }
+              ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "cyanuric acid degradation I",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-8025"
+                },
+                {
+                  "name" : "cyanuric acid degradation II",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-5169"
+                }
+              ]
+            }
+          },
+          "model-ac" : "MF_01989",
+          "source" : "HAMAP",
+          "locations" : [
+            {
+              "start" : 2,
+              "end" : 363,
+              "representative" : true,
+              "score" : 38.457352,
+              "cigarAlignment" : "283M4D79M",
+              "alignment" : "YHIDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDD----EMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIARA",
+              "location-fragments" : [
+                {
+                  "start" : 2,
+                  "end" : 363,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "NF052395",
+            "name" : "CyanAcHdlAtzD",
+            "description" : "cyanuric acid amidohydrolase",
+            "type" : "Family",
+            "signatureLibraryRelease" : {
+              "library" : "NCBIFAM",
+              "version" : "20.0"
+            },
+            "entry" : null
+          },
+          "model-ac" : "NF052395",
+          "evalue" : 1.7E-157,
+          "score" : 535.6,
+          "source" : "NCBIFAM",
+          "locations" : [
+            {
+              "start" : 4,
+              "end" : 362,
+              "representative" : false,
+              "hmmStart" : 2,
+              "hmmEnd" : 363,
+              "hmmLength" : 364,
+              "hmmBounds" : "INCOMPLETE",
+              "evalue" : 1.9E-157,
+              "score" : 535.4,
+              "envelopeStart" : 3,
+              "envelopeEnd" : 363,
+              "location-fragments" : [
+                {
+                  "start" : 4,
+                  "end" : 362,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "TIGR02714",
+            "name" : "amido_AtzD_TrzD",
+            "description" : "ring-opening amidohydrolase",
+            "type" : "Family",
+            "signatureLibraryRelease" : {
+              "library" : "NCBIFAM",
+              "version" : "20.0"
+            },
+            "entry" : {
+              "accession" : "IPR014086",
+              "name" : "AtzD/Barbiturase",
+              "description" : "Cyanuric acid hydrolase/Barbiturase",
+              "type" : "Family",
+              "goXRefs" : [
+                {
+                  "name" : "hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in cyclic amides",
+                  "databaseName" : "GO",
+                  "category" : "MOLECULAR_FUNCTION",
+                  "id" : "GO:0016812"
+                }
+              ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "cyanuric acid degradation I",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-8025"
+                },
+                {
+                  "name" : "cyanuric acid degradation II",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-5169"
+                }
+              ]
+            }
+          },
+          "model-ac" : "TIGR02714",
+          "evalue" : 1.1E-197,
+          "score" : 667.9,
+          "source" : "NCBIFAM",
+          "locations" : [
+            {
+              "start" : 4,
+              "end" : 363,
+              "representative" : false,
+              "hmmStart" : 1,
+              "hmmEnd" : 366,
+              "hmmLength" : 366,
+              "hmmBounds" : "COMPLETE",
+              "evalue" : 1.2E-197,
+              "score" : 667.8,
+              "envelopeStart" : 4,
+              "envelopeEnd" : 363,
+              "location-fragments" : [
+                {
+                  "start" : 4,
+                  "end" : 363,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PF09663",
+            "name" : "Amido_AtzD_TrzD",
+            "description" : "Amidohydrolase ring-opening protein (Amido_AtzD_TrzD)",
+            "type" : "Family",
+            "signatureLibraryRelease" : {
+              "library" : "Pfam",
+              "version" : "39.0"
+            },
+            "entry" : {
+              "accession" : "IPR014086",
+              "name" : "AtzD/Barbiturase",
+              "description" : "Cyanuric acid hydrolase/Barbiturase",
+              "type" : "Family",
+              "goXRefs" : [
+                {
+                  "name" : "hydrolase activity, acting on carbon-nitrogen (but not peptide) bonds, in cyclic amides",
+                  "databaseName" : "GO",
+                  "category" : "MOLECULAR_FUNCTION",
+                  "id" : "GO:0016812"
+                }
+              ],
+              "pathwayXRefs" : [
+                {
+                  "name" : "cyanuric acid degradation I",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-8025"
+                },
+                {
+                  "name" : "cyanuric acid degradation II",
+                  "databaseName" : "MetaCyc",
+                  "id" : "PWY-5169"
+                }
+              ]
+            }
+          },
+          "model-ac" : "PF09663",
+          "evalue" : 1.0E-140,
+          "score" : 480.4,
+          "source" : "Pfam",
+          "locations" : [
+            {
+              "start" : 6,
+              "end" : 362,
+              "representative" : false,
+              "hmmStart" : 2,
+              "hmmEnd" : 358,
+              "hmmLength" : 358,
+              "hmmBounds" : "C_TERMINAL_COMPLETE",
+              "evalue" : 1.2E-140,
+              "score" : 480.2,
+              "envelopeStart" : 5,
+              "envelopeEnd" : 362,
+              "location-fragments" : [
+                {
+                  "start" : 6,
+                  "end" : 362,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.30.1330.180",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "CATH-Gene3D",
+              "version" : "4.3.0"
+            },
+            "entry" : null
+          },
+          "model-ac" : "G3DSA:3.30.1330.180",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 106,
+              "end" : 255,
+              "score" : 0.9999184,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 106,
+                  "end" : 255,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.30.1330.170",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "CATH-Gene3D",
+              "version" : "4.3.0"
+            },
+            "entry" : null
+          },
+          "model-ac" : "G3DSA:3.30.1330.170",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 1,
+              "end" : 107,
+              "score" : 0.9999017,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 1,
+                  "end" : 107,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "G3DSA:3.30.1330.160",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "CATH-Gene3D",
+              "version" : "4.3.0"
+            },
+            "entry" : null
+          },
+          "model-ac" : "G3DSA:3.30.1330.160",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 254,
+              "end" : 362,
+              "score" : 0.9997219,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 254,
+                  "end" : 362,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "TIGR02714",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "NCBIFAM",
+              "version" : "17.0"
+            },
+            "entry" : null
+          },
+          "model-ac" : "TIGR02714",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 4,
+              "end" : 362,
+              "score" : 0.999117,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 4,
+                  "end" : 362,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "MF_01989",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "HAMAP",
+              "version" : "2025_01"
+            },
+            "entry" : null
+          },
+          "model-ac" : "MF_01989",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 2,
+              "end" : 362,
+              "score" : 0.9997302,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 2,
+                  "end" : 362,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "signature" : {
+            "accession" : "PF09663",
+            "name" : null,
+            "description" : null,
+            "type" : null,
+            "signatureLibraryRelease" : {
+              "library" : "Pfam",
+              "version" : "37.3"
+            },
+            "entry" : null
+          },
+          "model-ac" : "PF09663",
+          "source" : "InterPro-N",
+          "locations" : [
+            {
+              "start" : 5,
+              "end" : 361,
+              "score" : 0.99950373,
+              "representative" : false,
+              "location-fragments" : [
+                {
+                  "start" : 5,
+                  "end" : 361,
+                  "dc-status" : "CONTINUOUS"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "xref" : [
+        {
+          "name" : "P58329_atzD",
+          "id" : "P58329_atzD"
+        }
+      ]
+    }
+  ]
+}

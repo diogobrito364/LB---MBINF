@@ -1,0 +1,24 @@
+PSORTb 3.0.3 — transcrição do relatório observado no servidor; 27/12/2026.
+https://psort.org/psortb/ ; Bacteria, Gram Negative, Normal, Via the web.
+SeqID: P58329_atzD
+Analysis Report:
+    CMSVM-            Unknown                       [No details]
+    CytoSVM-          Unknown                       [No details]
+    ECSVM-           Unknown                       [No details]
+    ModHMM-           Unknown                       [1 internal helix found]
+    Motif-            Unknown                       [No motifs found]
+    OMPMotif-         Unknown                       [No motifs found]
+    OMSVM-            Unknown                       [No details]
+    PPSVM-            Unknown                       [No details]
+    Profile-          Unknown                       [No matches to profiles found]
+    SCL-BLAST-        Unknown                       [No matches against database]
+    SCL-BLASTe-       Unknown                       [No matches against database]
+    Signal-           Unknown                       [No signal peptide detected]
+Localization Scores:
+    Cytoplasmic            2.00
+    CytoplasmicMembrane    2.00
+    Periplasmic            2.00
+    OuterMembrane          2.00
+    Extracellular          2.00
+Final Prediction:
+    Unknown

@@ -1,0 +1,16 @@
+tipo,posição,resíduo(s),anotação
+ACT_SITE,162,K,{'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989'}
+ACT_SITE,232,S,"{'note': 'Nucleophile', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989'}"
+BINDING,52,R,"{'ligand': 'substrate', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,83–84,SG,"{'ligand': 'substrate', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,194,R,"{'ligand': 'substrate', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,232–233,SA,"{'ligand': 'substrate', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,297,E,"{'ligand': 'Mg(2+)', 'ligand_id': 'ChEBI:CHEBI:18420', 'ligand_note': 'structural', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,324,R,"{'ligand': 'substrate', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,343–344,SG,"{'ligand': 'substrate', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,346,A,"{'ligand': 'Mg(2+)', 'ligand_id': 'ChEBI:CHEBI:18420', 'ligand_note': 'structural', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,349,Q,"{'ligand': 'Mg(2+)', 'ligand_id': 'ChEBI:CHEBI:18420', 'ligand_note': 'structural', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,350,G,"{'ligand': 'Mg(2+)', 'ligand_id': 'ChEBI:CHEBI:18420', 'ligand_note': 'structural', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,351,P,"{'ligand': 'Mg(2+)', 'ligand_id': 'ChEBI:CHEBI:18420', 'ligand_note': 'structural', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+BINDING,354,G,"{'ligand': 'Mg(2+)', 'ligand_id': 'ChEBI:CHEBI:18420', 'ligand_note': 'structural', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000269|PubMed:23651355'}"
+SITE,320,T,"{'note': 'Important for substrate specificity', 'evidence': 'ECO:0000255|HAMAP-Rule:MF_01989,ECO:0000305|PubMed:23651355'}"

@@ -1,0 +1,10 @@
+gene,início,fim,cadeia,produto,accession
+HTY49_RS00490,97655,98737,-1,BMP family ABC transporter substrate-binding protein,WP_011117188.1
+HTY49_RS00495,98776,99558,-1,hypothetical protein,WP_306106513.1
+HTY49_RS00500,99885,100787,-1,LysR family transcriptional regulator,WP_058487128.1
+atzD,101053,102144,1,cyanuric acid amidohydrolase,WP_011117191.1
+atzg,102218,102424,1,1-carboxybiuret hydrolase subunit AtzG,WP_082996223.1
+atzE,102427,103800,1,1-carboxybiuret hydrolase subunit AtzE,WP_011117192.1
+hpxZ,103806,104195,1,oxalurate catabolism protein HpxZ,WP_064987550.1
+atzF,104283,106100,1,allophanate hydrolase,WP_011117193.1
+HTY49_RS00530,106159,107076,-1,DNA-binding protein,WP_058487127.1

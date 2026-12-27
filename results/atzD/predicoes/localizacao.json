@@ -1,0 +1,22 @@
+{
+  "accession": "P58329",
+  "length": 363,
+  "date": "2026-12-27",
+  "results": [
+    {
+      "ferramenta": "SignalP 6.0 (Other, Fast)",
+      "predição": "Other (sem péptido sinal)",
+      "detalhe": "Other = 1; restantes classes = 0 (valores apresentados)"
+    },
+    {
+      "ferramenta": "DeepTMHMM 1.0.57",
+      "predição": "GLOB (globular)",
+      "detalhe": "0 TMR; inside 1–363"
+    },
+    {
+      "ferramenta": "PSORTb 3.0.3 (Gram-negative)",
+      "predição": "Unknown",
+      "detalhe": "Todos os compartimentos = 2,00; Signal: sem péptido sinal; ModHMM: 1 hélice interna, resultado inconclusivo"
+    }
+  ]
+}

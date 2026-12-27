@@ -1,0 +1,7 @@
+SignalP 6.0 — transcrição dos valores visíveis no relatório do servidor DTU; 27/12/2026.
+Query: P58329_atzD (363 aa), organism Other, long output, fast.
+JobID: 6B312D0D0027EDFA2660760A
+URL: https://services.healthtech.dtu.dk/cgi-bin/webface2.cgi?jobid=6B312D0D0027EDFA2660760A&wait=20
+Prediction: Other
+Likelihood shown by server: Other 1; Sec/SPI 0; Sec/SPII 0; Tat/SPI 0; Tat/SPII 0; Sec/SPIII 0.
+Valores apresentados pelo servidor; não inferir precisão adicional. Não foi detetado péptido sinal.

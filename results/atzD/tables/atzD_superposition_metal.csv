@@ -1,0 +1,5 @@
+PDB,ligando,resolução (Å),pares Cα,RMSD vs 4BVR (Å),distância mínima Mg–ligando (Å)
+4BVQ,Fosfato,1.9,363,0.42,12.629
+4BVR,Ácido cianúrico,2.58,363,0.0,12.446
+4BVS,Melamina,2.6,363,0.205,12.668
+4BVT,Ácido barbitúrico,3.1,363,0.291,12.529
