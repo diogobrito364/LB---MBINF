@@ -1,0 +1,573 @@
+<?xml version="1.0" encoding="US-ASCII"?>
+<!DOCTYPE BlastOutput PUBLIC "-//NCBI//NCBI BlastOutput/EN" "http://www.ncbi.nlm.nih.gov/dtd/NCBI_BlastOutput.dtd">
+<BlastOutput>
+  <BlastOutput_program>blastp</BlastOutput_program>
+  <BlastOutput_version>BLASTP 2.18.0+</BlastOutput_version>
+  <BlastOutput_reference>Stephen F. Altschul, Thomas L. Madden, Alejandro A. Sch&amp;auml;ffer, Jinghui Zhang, Zheng Zhang, Webb Miller, and David J. Lipman (1997), &quot;Gapped BLAST and PSI-BLAST: a new generation of protein database search programs&quot;, Nucleic Acids Res. 25:3389-3402.</BlastOutput_reference>
+  <BlastOutput_db>swissprot</BlastOutput_db>
+  <BlastOutput_query-ID>Query_4024105</BlastOutput_query-ID>
+  <BlastOutput_query-def>AAK50331.1 atzD - cyanuric acid amidohydrolase [Pseudomonas sp. ADP]</BlastOutput_query-def>
+  <BlastOutput_query-len>363</BlastOutput_query-len>
+  <BlastOutput_param>
+    <Parameters>
+      <Parameters_matrix>BLOSUM62</Parameters_matrix>
+      <Parameters_expect>10</Parameters_expect>
+      <Parameters_gap-open>11</Parameters_gap-open>
+      <Parameters_gap-extend>1</Parameters_gap-extend>
+      <Parameters_filter>F</Parameters_filter>
+    </Parameters>
+  </BlastOutput_param>
+<BlastOutput_iterations>
+<Iteration>
+  <Iteration_iter-num>1</Iteration_iter-num>
+  <Iteration_query-ID>Query_4024105</Iteration_query-ID>
+  <Iteration_query-def>AAK50331.1 atzD - cyanuric acid amidohydrolase [Pseudomonas sp. ADP]</Iteration_query-def>
+  <Iteration_query-len>363</Iteration_query-len>
+<Iteration_hits>
+<Hit>
+  <Hit_num>1</Hit_num>
+  <Hit_id>sp|P58329.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Pseudomonas sp. ADP]</Hit_def>
+  <Hit_accession>P58329</Hit_accession>
+  <Hit_len>363</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>733.791</Hsp_bit-score>
+      <Hsp_score>1893</Hsp_score>
+      <Hsp_evalue>0</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>363</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>363</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>363</Hsp_identity>
+      <Hsp_positive>363</Hsp_positive>
+      <Hsp_gaps>0</Hsp_gaps>
+      <Hsp_align-len>363</Hsp_align-len>
+      <Hsp_qseq>MYHIDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIARA</Hsp_qseq>
+      <Hsp_hseq>MYHIDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIARA</Hsp_hseq>
+      <Hsp_midline>MYHIDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIARA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>2</Hit_num>
+  <Hit_id>sp|Q2RGM7.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Moorella thermoacetica ATCC 39073]</Hit_def>
+  <Hit_accession>Q2RGM7</Hit_accession>
+  <Hit_len>367</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>422.165</Hsp_bit-score>
+      <Hsp_score>1084</Hsp_score>
+      <Hsp_evalue>9.21903e-147</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>362</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>366</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>212</Hsp_identity>
+      <Hsp_positive>268</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>367</Hsp_align-len>
+      <Hsp_qseq>MYHIDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSD-----DEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIAR</Hsp_qseq>
+      <Hsp_hseq>MQKVEVFRIPTASPDDISGLATLIDSGKINPAEIVAILGKTEGNGCVNDFTRGFATQSLAMYLAEKLGISREEVVKKVAFIMSGGTEGVMTPHITVFVRKDVQEPAKP-GKRLAVGVAFTRDFLPEELGRMEQVNEVARAVKEAMKDAQIDDPRDVHFVQIKCPLLTAERIEDAKRRGKDVVVNDTYKSMAYSRGASALGVALALGEISADKISNEAICHDWNLYSSVASTSAGVELLNDEIIVVGNSTNSASDLVIGHSVMKDAIDADAVRAALKDAGLKFDCCPPAEELAKIVNVLAKAEAASSGTVRGRRNTMLDDSDINHTRSARAVVNAVIASVVGDPMVYVSGGAEHQGPDGGGPIAVIAR</Hsp_hseq>
+      <Hsp_midline>M  ++VFRIP  SP D SGL  LI++G++ PA+IVA++GKTEGNGCVND+TR +AT  LA  L   L +   EV K+VAF+MSGGTEGV++PH TVF R+   +  +P GKRL +G+AFTRDFLPEE+GR  Q+ E A AVK AM+DA I    D+HFVQ+KCPLLT  +I  A+ RG   V  DTY+SM YSRGASALG+ALA  E+ +  + +E++ +DW+L SS+AS SAG+EL ++ +I +G S  + S+LVI H VM DAIDA +VR  ++  G++ D     +E+ +IVNV AKAEA+  G VRG R+TML DSDIN TR ARAV  A IASVVG  MVYVSGGAEHQGP GGGP AVIAR</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>3</Hit_num>
+  <Hit_id>sp|P0A3V4.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Enterobacter cloacae] &gt;sp|P0A3V5.1| RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Pseudomonas sp.]</Hit_def>
+  <Hit_accession>P0A3V4</Hit_accession>
+  <Hit_len>370</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>408.683</Hsp_bit-score>
+      <Hsp_score>1049</Hsp_score>
+      <Hsp_evalue>2.19066e-141</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>362</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>368</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>212</Hsp_identity>
+      <Hsp_positive>256</Hsp_positive>
+      <Hsp_gaps>7</Hsp_gaps>
+      <Hsp_align-len>364</Hsp_align-len>
+      <Hsp_qseq>VFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPA--GKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSD-----DEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIAR</Hsp_qseq>
+      <Hsp_hseq>VFRVPMSNPADVSGVAKLIDEGVIRAEEVVCVLGKTEGNGCVNDFTRGYTTLAFKVYFSEKLGVSRQEVGERIAFIMSGGTEGVMAPHCTIFTVQKTDNKQKTAAEGKRLAVQQIFTREFLPEEIGRMPQVTETADAVRRAMREAGIADASDVHFVQVKCPLLTAGRMHDAVERGHTVATEDTYESMGYSRGASALGIALALGEVEKANLSDEVITADYSLYSSVASTSAGIELMNNEIIVMGNSRAWGGDLVIGHAEMKDAIDGAAVRQALRDVGCCENDLPTVDELGRVVNVFAKAEASPDGEVRNRRHTMLDDSDINSTRHARAVVNAVIASIVGDPMVYVSGGSEHQGPAGGGPVAVIAR</Hsp_hseq>
+      <Hsp_midline>VFR+P  +P D SG+  LI+ G +   ++V V+GKTEGNGCVND+TR Y T          L +   EV +R+AF+MSGGTEGV++PH T+F  +   +  + A  GKRL +   FTR+FLPEEIGR  Q+TETA AV+RAMR+AGIA   D+HFVQVKCPLLT  ++  A  RG    T DTYESMGYSRGASALGIALA  EV  + L DE +  D+SL SS+AS SAGIEL +N +I +G S     +LVI H  M DAID A+VR+ +  +G   +     DE+ R+VNVFAKAEASPDG VR  RHTML DSDINSTRHARAV  A IAS+VG  MVYVSGG+EHQGPAGGGP AVIAR</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>4</Hit_num>
+  <Hit_id>sp|Q89E06.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Bradyrhizobium diazoefficiens USDA 110]</Hit_def>
+  <Hit_accession>Q89E06</Hit_accession>
+  <Hit_len>370</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>379.407</Hsp_bit-score>
+      <Hsp_score>973</Hsp_score>
+      <Hsp_evalue>8.2831e-130</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>362</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>367</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>221</Hsp_identity>
+      <Hsp_positive>258</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>365</Hsp_align-len>
+      <Hsp_qseq>IDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAG---KRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIE--SLGIRSDDEMDR-IVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIAR</Hsp_qseq>
+      <Hsp_hseq>VGVFKIVTKGPGDVSGLMAMIGSGAIDPKSILAVLGKTEGNGGVNDFTREYAVAALCTALAPQLGLSPEEVEQRIAFVMSGGTEGVLSPHITVFTRREV--ERRPAGLSGKRLSIGMAHTRDFLPEELGRAAQIAETAAAVKAAMADAGIADPADVHFVQIKCPLLTSDRVEAASARGNKTATTSAYGSMAYSRGASALGVAVALGETGSD-ISDGDVLRRYDLFSKVASTSAGIELMHNVVIVLGNSAASASEFEIGHAVMNDAIDAAAVTSALKCVGLGVAPQAEAGRELVNIFAKAEASPDGSVRGFRHTMLEDTDISSTRHARAAVGGLIAGLAGTGAVYVSGGAEHQGPAGGGPVAVIAR</Hsp_hseq>
+      <Hsp_midline>+ VF+I    PGD SGL  +I +G + P  I+AV+GKTEGNG VND+TREYA A L   L   L L P EVE+R+AFVMSGGTEGVLSPH TVF RR      RPAG   KRL++G+A TRDFLPEE+GR AQI ETA AVK AM DAGIA   D+HFVQ+KCPLLT  ++ +A +RG    TT  Y SM YSRGASALG+A+A  E  S  + D  VL  + L S +AS SAGIEL HNVVI +G S  + SE  I H VM+DAIDAA+V   ++   LG+    E  R +VN+FAKAEASPDG VRG RHTML D+DI+STRHARA  G  IA + G G VYVSGGAEHQGPAGGGP AVIAR</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>5</Hit_num>
+  <Hit_id>sp|W6RJ11.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Ectopseudomonas oleovorans CECT 5344]</Hit_def>
+  <Hit_accession>W6RJ11</Hit_accession>
+  <Hit_len>363</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>323.553</Hsp_bit-score>
+      <Hsp_score>828</Hsp_score>
+      <Hsp_evalue>6.02737e-108</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>363</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>363</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>182</Hsp_identity>
+      <Hsp_positive>233</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>363</Hsp_align-len>
+      <Hsp_qseq>VFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFA---RRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESL--GIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIARA</Hsp_qseq>
+      <Hsp_hseq>VTRLTVAAPNDVSALAQAIESGEVDPTRVIAVLGKTEGNGCVNDFTRAFATSTLKRFFAERLALNETEVDERIAFVMSGGTEGGLSPHWLVFEVDDSAPSRDTTTPG---LAAGVAFTRDLRPEEIGRTSQVELTRDAVLRAMAAAGIQRVEDVHFVQIKCPLLTAARINEAAARGQSVACHDTYESMGYSRGASALGVAAALGDLPGDVR-DEQICREWSLYSSRASSSAGIELLRNEVLVLGNAPGWDPEYRIGHAVMEDALDAQAIERALASVPGGDKIKLTPERLAGLLVKAEPSASGSIRGNRHVMSDDSDINGSRHARALVGGVLAGQLGDTRLFVSGGAEHQGPNGGGPLALIVRS</Hsp_hseq>
+      <Hsp_midline>V R+   +P D S L   IE+G V P  ++AV+GKTEGNGCVND+TR +AT+ L       L L   EV++R+AFVMSGGTEG LSPH  VF      P+ D   P    L  G+AFTRD  PEEIGR +Q+  T  AV RAM  AGI  ++D+HFVQ+KCPLLT A+I  A +RG +    DTYESMGYSRGASALG+A A  ++P  +  DE +  +WSL SS AS+SAGIEL  N V+ +G +     E  I H VM DA+DA ++ R + S+  G +     +R+  +  KAE S  G +RG RH M  DSDIN +RHARA+ G  +A  +G   ++VSGGAEHQGP GGGP A+I R+</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>6</Hit_num>
+  <Hit_id>sp|A8ICF8.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyclic amide hydrolase; Short=CyAH; AltName: Full=Ring-opening amidohydrolase [Azorhizobium caulinodans ORS 571]</Hit_def>
+  <Hit_accession>A8ICF8</Hit_accession>
+  <Hit_len>366</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>307.375</Hsp_bit-score>
+      <Hsp_score>786</Hsp_score>
+      <Hsp_evalue>1.28675e-101</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>349</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>352</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>178</Hsp_identity>
+      <Hsp_positive>219</Hsp_positive>
+      <Hsp_gaps>6</Hsp_gaps>
+      <Hsp_align-len>351</Hsp_align-len>
+      <Hsp_qseq>IDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIR-----SDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQ</Hsp_qseq>
+      <Hsp_hseq>VGVHKLAMSAPGDVSELAALIETGAVNPREIVALVGKTEGNGGANDFTRGLATLSYQLLLARHLGLSPEEVGQRIAFVWSGGTEGVLSPHATLFTRAPD-DGPMPAEPRLALGIGITRDIAPEEVGTTAMVEAVAGAVHTALAEAGITEPADVHYVQVKGPLLTPATIADADRRGARLVTRDPNGSKPYARGAMALGVALGLGEVAAERITPDMIACDMEVFSAVASTSAGGELTKCEVLLFGNAPGATSAFRIGHGVLKDAIDVAGVKEALRSAGLSFHGTPSEEQAHEIVAVFAKAEAPVNGRLRGRRTTMLSDADIHYERHARAAVGAVIASVTGDPAIFVSGGTEHQ</Hsp_hseq>
+      <Hsp_midline>+ V ++   +PGD S L  LIETG V P +IVA++GKTEGNG  ND+TR  AT      L RHL L P EV +R+AFV SGGTEGVLSPH T+F R P  D   PA  RL LGI  TRD  PEE+G  A +   AGAV  A+ +AGI    D+H+VQVK PLLTPA IA A  RG   VT D   S  Y+RGA ALG+AL   EV +  +  + +  D  + S++AS SAG EL    V+  G +  ATS   I HGV+ DAID A V+  + S G+      S+++   IV VFAKAEA  +G +RG R TMLSD+DI+  RHARA  GA IASV G   ++VSGG EHQ</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>7</Hit_num>
+  <Hit_id>sp|Q1M7F3.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Rhizobium johnstonii 3841]</Hit_def>
+  <Hit_accession>Q1M7F3</Hit_accession>
+  <Hit_len>351</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>301.982</Hsp_bit-score>
+      <Hsp_score>772</Hsp_score>
+      <Hsp_evalue>1.22973e-99</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>360</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>346</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>174</Hsp_identity>
+      <Hsp_positive>215</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>355</Hsp_align-len>
+      <Hsp_qseq>VFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVI</Hsp_qseq>
+      <Hsp_hseq>VFRVPADGPDDVAGVEALFASGLQA-NNIVAVLGKTEGNGCVNDFTRGYATRSFETLFSRYGV-------DGVSIIMSGGTEGALSPHWTVFARETV---ETPGERALAIGVSRTPALSPEHLGRREQILLVAEGVKSAMRDAGIDDPADAHFVQIKCPLLTSRRIAEAEAAGRTVATHDTLKSMGLSRGASALGVAVALGEIDATSINDADICTRFDLFSRCASTSSGVELTDHEIIVLGMSAKWSGPLSIDHAVMRDAIDAHSVRKARERL-----PENSRLAAVLAKAEPDPSGEIDGRRHTMLDDSDIAGTRHARAFVGGVLAGIFGITDLYVSGGAEHQGPPGGGPVAII</Hsp_hseq>
+      <Hsp_midline>VFR+P   P D +G+E L  +G  A  +IVAV+GKTEGNGCVND+TR YAT        R+           V+ +MSGGTEG LSPH TVFAR        P  + L +G++ T    PE +GR  QI   A  VK AMRDAGI    D HFVQ+KCPLLT  +IA A + G    T DT +SMG SRGASALG+A+A  E+ ++ + D  +   + L S  AS S+G+EL  + +I +GMS + +  L I H VM DAIDA SVR+  E L      E  R+  V AKAE  P G + G RHTML DSDI  TRHARA  G  +A + G   +YVSGGAEHQGP GGGP A+I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>8</Hit_num>
+  <Hit_id>sp|C6BAU4.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Rhizobium leguminosarum bv. trifolii WSM1325]</Hit_def>
+  <Hit_accession>C6BAU4</Hit_accession>
+  <Hit_len>351</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>298.516</Hsp_bit-score>
+      <Hsp_score>763</Hsp_score>
+      <Hsp_evalue>2.54596e-98</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>360</Hsp_query-to>
+      <Hsp_hit-from>8</Hsp_hit-from>
+      <Hsp_hit-to>346</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>173</Hsp_identity>
+      <Hsp_positive>215</Hsp_positive>
+      <Hsp_gaps>16</Hsp_gaps>
+      <Hsp_align-len>355</Hsp_align-len>
+      <Hsp_qseq>VFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVI</Hsp_qseq>
+      <Hsp_hseq>VFRVPADGPDDVAGVEALFASGLQA-NNVVAVLGKTEGNGCVNDFTRGYATRSFETLFSRYGV-------DGVSIIMSGGTEGALSPHWTVFARE---TVETPGERALAIGVSRTPALPPEHLGRREQILLVAEGVKSAMRDAGIDDPADVHFVQIKCPLLTSRRIAEAEAAGRTVATHDTLKSMGLSRGASALGVAVALGEIDATSIGDADICTRFDLFSRCASTSSGGELTDHEIIVLGMSAKWSGPLSIDHAVMLDAIDAHSVRKARERL-----PENSRLAAVLAKAEPDPSGRIDGRRHTMLDDSDIAGTRHARAFVGGVLAGIFGITDLYVSGGAEHQGPPGGGPVAII</Hsp_hseq>
+      <Hsp_midline>VFR+P   P D +G+E L  +G  A  ++VAV+GKTEGNGCVND+TR YAT        R+           V+ +MSGGTEG LSPH TVFAR        P  + L +G++ T    PE +GR  QI   A  VK AMRDAGI    D+HFVQ+KCPLLT  +IA A + G    T DT +SMG SRGASALG+A+A  E+ ++ + D  +   + L S  AS S+G EL  + +I +GMS + +  L I H VM DAIDA SVR+  E L      E  R+  V AKAE  P G + G RHTML DSDI  TRHARA  G  +A + G   +YVSGGAEHQGP GGGP A+I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>9</Hit_num>
+  <Hit_id>sp|H0SH23.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Bradyrhizobium sp. ORS 375]</Hit_def>
+  <Hit_accession>H0SH23</Hit_accession>
+  <Hit_len>372</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>299.286</Hsp_bit-score>
+      <Hsp_score>765</Hsp_score>
+      <Hsp_evalue>2.75953e-98</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>360</Hsp_query-to>
+      <Hsp_hit-from>10</Hsp_hit-from>
+      <Hsp_hit-to>368</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>175</Hsp_identity>
+      <Hsp_positive>221</Hsp_positive>
+      <Hsp_gaps>10</Hsp_gaps>
+      <Hsp_align-len>362</Hsp_align-len>
+      <Hsp_qseq>VFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAG--KRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEM-----DRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVI</Hsp_qseq>
+      <Hsp_hseq>VHRLPMRSPDDVAALEAAITQGTIDPAGIVAILGKTEGNGCVNDFTRAFAVRSLEALLGRHLAT---EAVRQIAMVMSGGTEGALSPHMIVFEAREVDEGHAPRAFAASLALGRARTPVLPSEHLGRMQQVAQVAAGVRAAMNDAGITDAGDVHYVQVKCPLLTMERIEAAEARGVRTAVRDTLKSMGFSRGASALGVAVALGELAMDELSDTEICTDYARYSERAATSGGVELLDHEIMVAGMSRDWTGPLAIDHGVMRDAIDIEPARAALARLGLDVPGQLPAAARGRIAAVLAKAEAAQSGKVRDVRHTMLDDSDVSSTRHARAFVGGALAGLFGFTDLFVSGGAEHQGPDGGGPVAII</Hsp_hseq>
+      <Hsp_midline>V R+P  SP D + LE  I  G + PA IVA++GKTEGNGCVND+TR +A   L A LGRHL     E  +++A VMSGGTEG LSPH  VF  R   + H P      L LG A T     E +GR  Q+ + A  V+ AM DAGI    D+H+VQVKCPLLT  +I +A +RG      DT +SMG+SRGASALG+A+A  E+    L D  +  D++  S  A+ S G+EL  + ++  GMS   T  L I HGVM DAID    R  +  LG+    ++      RI  V AKAEA+  G VR +RHTML DSD++STRHARA  G A+A + G   ++VSGGAEHQGP GGGP A+I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>10</Hit_num>
+  <Hit_id>sp|A8IKD2.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Azorhizobium caulinodans ORS 571]</Hit_def>
+  <Hit_accession>A8IKD2</Hit_accession>
+  <Hit_len>356</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>298.516</Hsp_bit-score>
+      <Hsp_score>763</Hsp_score>
+      <Hsp_evalue>3.05215e-98</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>361</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>351</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>183</Hsp_identity>
+      <Hsp_positive>221</Hsp_positive>
+      <Hsp_gaps>12</Hsp_gaps>
+      <Hsp_align-len>357</Hsp_align-len>
+      <Hsp_qseq>VFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRP-AGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIA</Hsp_qseq>
+      <Hsp_hseq>VHRIATASPDDVSGLAAAIATGAIAPAGILAIFGKTEGNGCVNDFSRGFAVQSLQMLLRGHMGAAADEV----CLVMSGGTEGGMSPHFLVFER---AEGNAPEAAPALAIGRAHTPDLPFEALGRMGQVRMVAQAVRRAMAAAGITDPEDVHFVQVKCPLLTAMRVKEAEARGATTATSDTLKSMGLSRGASALGIALALGEVAEDALSDAVICADYGLWSARASCSSGIELLGHEIVVLGMSEGWSGPLAIAHGVMADAIDVTPVKAALSALGA----EAGEATIVLAKAEPSRSGRIRGKRHTMLDDSDISPTRHARAFVAGALAGVVGHTEIYVSGGGEHQGPDGGGPVAVIA</Hsp_hseq>
+      <Hsp_midline>V RI   SP D SGL   I TG +APA I+A+ GKTEGNGCVND++R +A   L   L  H+     EV      VMSGGTEG +SPH  VF R    + + P A   L +G A T D   E +GR  Q+   A AV+RAM  AGI   +D+HFVQVKCPLLT  ++  A +RG    T+DT +SMG SRGASALGIALA  EV    L D  +  D+ L S+ AS S+GIEL  + ++ +GMSE  +  L IAHGVM+DAID   V+  + +LG     E      V AKAE S  G +RG RHTML DSDI+ TRHARA    A+A VVGH  +YVSGG EHQGP GGGP AVIA</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>11</Hit_num>
+  <Hit_id>sp|Q8RSQ2.3|</Hit_id>
+  <Hit_def>RecName: Full=Barbiturase; AltName: Full=Barbituric acid hydrolase; Short=BAH [Rhodococcus erythropolis]</Hit_def>
+  <Hit_accession>Q8RSQ2</Hit_accession>
+  <Hit_len>369</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>270.781</Hsp_bit-score>
+      <Hsp_score>691</Hsp_score>
+      <Hsp_evalue>3.40097e-87</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>360</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>364</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>161</Hsp_identity>
+      <Hsp_positive>209</Hsp_positive>
+      <Hsp_gaps>9</Hsp_gaps>
+      <Hsp_align-len>363</Hsp_align-len>
+      <Hsp_qseq>IDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIR------SDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVI</Hsp_qseq>
+      <Hsp_hseq>IEVRKVPLHSVSDASELAKLIDDGVLEADRVIAVIGKTEGNGGVNDYTRIIADRAFREVLSAKGNRSPEEVAE-VPIVWSGGTDGVISPHATIFATVPADKVTKTDEPRLTVGVAMSEQLLPEDIGRTAMITKVAAAVKDAMADAGITDPADVHYVQTKTPLLTIHTIRDAKSRGKTVWTEQTHESMDLSNGGTALGIAVALGEI--DMPTDEDVMHSRELFSSVASCSSGVELDRAQIVVVGNARGVGGRYRIGHSVMKDPLDQDGIWAAIRDAGLELPERPHSNDLDGQLVNVFLKCEASQDGTVRGRRNAMLDDSDVHWHRQIKSCVGGVTAAVTGDPAVFVSVSAAHQGPEGGGPVAAI</Hsp_hseq>
+      <Hsp_midline>I+V ++P HS  D S L  LI+ G +    ++AV+GKTEGNG VNDYTR  A       L       P EV + V  V SGGT+GV+SPH T+FA  PA    +    RLT+G+A +   LPE+IGR A IT+ A AVK AM DAGI    D+H+VQ K PLLT   I  A+SRG    T  T+ESM  S G +ALGIA+A  E+   M  DE V++   L SS+AS S+G+EL+   ++ +G +        I H VM D +D   +   I   G+       S+D   ++VNVF K EAS DG VRG R+ ML DSD++  R  ++  G   A+V G   V+VS  A HQGP GGGP A I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>12</Hit_num>
+  <Hit_id>sp|A1SGT4.1|</Hit_id>
+  <Hit_def>RecName: Full=Barbiturase 1; AltName: Full=Barbituric acid hydrolase 1; Short=BAH 1 [Nocardioides sp. JS614]</Hit_def>
+  <Hit_accession>A1SGT4</Hit_accession>
+  <Hit_len>371</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>268.085</Hsp_bit-score>
+      <Hsp_score>684</Hsp_score>
+      <Hsp_evalue>3.90612e-86</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>360</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>367</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>165</Hsp_identity>
+      <Hsp_positive>216</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>367</Hsp_align-len>
+      <Hsp_qseq>IDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAID---AHRPAG-KRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGI------RSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVI</Hsp_qseq>
+      <Hsp_hseq>IEVRKVPIHSVADASELAKLIDDGVMQAERVIAIIGKTEGNGGVNDYTRIIADRAFREVLVE--KGAPAEQVKQVPIVWSGGTDGVISPHATIFATVPPEDLTGALAPSDEQRLTVGFAMSERLAPEDIGRTAMITKVADAVKVAMERAGISDPADVHYVQTKTPLLTIHTIRDAKSRGKTVWTEHTHESMDLSNGCTALGIAVALGEI--EMPSDEDVMHDRSLYSSVASCSSGVELDQAQVVVVGNAPGVGGRYRIGHSVMKDALDQDGIWEAIKDAGLDLPERPRTSDLDGRLVNVFLKCEASQDGLVRGRRNAMLDDSDVHWHRQIKSCVGGVTAAVTGDPAVFVSVSAAHQGPDGGGPVAAI</Hsp_hseq>
+      <Hsp_midline>I+V ++P HS  D S L  LI+ G +    ++A++GKTEGNG VNDYTR  A       L    +  P E  K+V  V SGGT+GV+SPH T+FA  P  D   A  P+  +RLT+G A +    PE+IGR A IT+ A AVK AM  AGI+   D+H+VQ K PLLT   I  A+SRG    T  T+ESM  S G +ALGIA+A  E+   M  DE V++D SL SS+AS S+G+EL+   V+ +G +        I H VM DA+D   +   I+  G+      R+ D   R+VNVF K EAS DG+VRG R+ ML DSD++  R  ++  G   A+V G   V+VS  A HQGP GGGP A I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>13</Hit_num>
+  <Hit_id>sp|U3N9N6.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH; AltName: Full=Cyanuric acid hydrolase [Sarocladium sp.]</Hit_def>
+  <Hit_accession>U3N9N6</Hit_accession>
+  <Hit_len>341</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>244.202</Hsp_bit-score>
+      <Hsp_score>622</Hsp_score>
+      <Hsp_evalue>2.55997e-77</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>360</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>336</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>155</Hsp_identity>
+      <Hsp_positive>207</Hsp_positive>
+      <Hsp_gaps>26</Hsp_gaps>
+      <Hsp_align-len>361</Hsp_align-len>
+      <Hsp_qseq>MYHIDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDE-SVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVI</Hsp_qseq>
+      <Hsp_hseq>MAPIEILKFPISSPGDISPLKKLQDAG-YDPSNILAVVGKTEGNGCVNDFSRTLASAVWEP------RIPSDAVT-----IFSGGTEGVLSPHVTFFLRSPG---DKETG--LSAAVGHTRRFEPHEIGTDEQAQQVATTTSSLIEQMGVTP-DQVHMVLIKCPLLTSEKLETIRALGRVPVTTDTYESMARSRYASAVGIAAAVGEIQHTRIPEAVSKAGTWS---AKASCSSGAELEDCHILVLASTSAQGSRLHAVSRPMADAMDAASILALME----LAKKDGGKIVQVFAKAEADPSGHVREWRHTMNTDSDIHSTRHARAAVGGLIAGLVSDAEIYVSGGAEGQGPSGGGSLCLV</Hsp_hseq>
+      <Hsp_midline>M  I++ + P  SPGD S L+ L + G   P++I+AV+GKTEGNGCVND++R  A+A+         ++P   V      + SGGTEGVLSPH T F R P     +  G  L+  +  TR F P EIG   Q  + A      +   G+   D +H V +KCPLLT  K+ + R+ G  PVTTDTYESM  SR ASA+GIA A  E+  + + +  S    WS   + AS S+G ELE   ++ +  +    S L      M+DA+DAAS+   +E     +  +  +IV VFAKAEA P G VR  RHTM +DSDI+STRHARA  G  IA +V    +YVSGGAE QGP+GGG   ++</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>14</Hit_num>
+  <Hit_id>sp|A1SPN2.1|</Hit_id>
+  <Hit_def>RecName: Full=Barbiturase 2; AltName: Full=Barbituric acid hydrolase 2; Short=BAH 2 [Nocardioides sp. JS614]</Hit_def>
+  <Hit_accession>A1SPN2</Hit_accession>
+  <Hit_len>371</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>243.047</Hsp_bit-score>
+      <Hsp_score>619</Hsp_score>
+      <Hsp_evalue>1.99453e-76</Hsp_evalue>
+      <Hsp_query-from>4</Hsp_query-from>
+      <Hsp_query-to>360</Hsp_query-to>
+      <Hsp_hit-from>5</Hsp_hit-from>
+      <Hsp_hit-to>366</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>150</Hsp_identity>
+      <Hsp_positive>201</Hsp_positive>
+      <Hsp_gaps>13</Hsp_gaps>
+      <Hsp_align-len>366</Hsp_align-len>
+      <Hsp_qseq>IDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMD---------RIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVI</Hsp_qseq>
+      <Hsp_hseq>IEVRKVPIEHVSDAAGLADLIDAGVFSADDVIAVVGKTEGNGGVNDYTRIISTHAYRAVLEEKGTRSKEEVAQ-VPLVWSGGTDGVISPHATIFAYAPEGRYLPTDEPRVTVGYAMSEVLLPEDIGRPAMVEKVAAGVRVAMERAGITDPADVHYVQTKTPLLVQDTINDAERRGETVYTHNTLESMDVSNATTALGIAVALGEI--EMPTAEQIFHDLSLYSSVASCSSGVELDQAQIVVVGNARGVGGRFRVGHSIMKDALDMDGVWAAIRDAGL-DDMPVDCIHPRHIKGRLVNLFLKCEADPTGRVRGRRNIMLDDSDVAWHRQIKACVGGVVAAVSGDPMNFVSVAAVHQGPSGGGPVIAI</Hsp_hseq>
+      <Hsp_midline>I+V ++P     D +GL DLI+ G  +  D++AV+GKTEGNG VNDYTR  +T    A L         EV + V  V SGGT+GV+SPH T+FA  P          R+T+G A +   LPE+IGR A + + A  V+ AM  AGI    D+H+VQ K PLL    I  A  RG    T +T ESM  S   +ALGIA+A  E+   M   E + +D SL SS+AS S+G+EL+   ++ +G +        + H +M DA+D   V   I   G+  D  +D         R+VN+F K EA P G VRG R+ ML DSD+   R  +A  G  +A+V G  M +VS  A HQGP+GGGP   I</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>15</Hit_num>
+  <Hit_id>sp|B0UET5.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Methylobacterium sp. 4-46]</Hit_def>
+  <Hit_accession>B0UET5</Hit_accession>
+  <Hit_len>369</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>240.35</Hsp_bit-score>
+      <Hsp_score>612</Hsp_score>
+      <Hsp_evalue>2.08125e-75</Hsp_evalue>
+      <Hsp_query-from>5</Hsp_query-from>
+      <Hsp_query-to>362</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>361</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>171</Hsp_identity>
+      <Hsp_positive>217</Hsp_positive>
+      <Hsp_gaps>14</Hsp_gaps>
+      <Hsp_align-len>364</Hsp_align-len>
+      <Hsp_qseq>DVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEM------DRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIAR</Hsp_qseq>
+      <Hsp_hseq>EILRLPMAAPDDVSAIAASLRDGRLDPGDVVAVFAKTEGNGCVNDFTRPLAVQALRGLFG---PLIGEAALGRIAMVMSGGTEGGLSPHWLVIAAR---EAAGP-GPALAVGQARTPPLAAEDLGRRAQVEMVAAGVRAAMREAGLDA-GQVHYVQVKCPLLTSERIGAALARGAAPATRDTLKSMGLSRAAAALGAALALGEVPAAAIGETVAETDPGRHARRCGASAGVELLDHEVVVMGMSPDWTGPLVIDHAVMADAIDLRPVAACLGRLGLLGPDGFVDEAGRARLAALLAKAEASADGAIRGRRHTMLTDSDIAPTRHARGFVAGALAGLVGATDLFVSGGAEFQGPDGGGPVAVIAR</Hsp_hseq>
+      <Hsp_midline>++ R+P  +P D S +   +  GR+ P D+VAV  KTEGNGCVND+TR  A   L    G    L       R+A VMSGGTEG LSPH  V A R   +A  P G  L +G A T     E++GR AQ+   A  V+ AMR+AG+ +   +H+VQVKCPLLT  +I +A +RG AP T DT +SMG SR A+ALG ALA  EVP++ + +     D    +    ASAG+EL  + V+ +GMS   T  LVI H VM+DAID   V   +  LG+   D         R+  + AKAEAS DG +RG RHTML+DSDI  TRHAR     A+A +VG   ++VSGGAE QGP GGGP AVIAR</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>16</Hit_num>
+  <Hit_id>sp|H8ZKW0.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Rhodococcus sp. (in: high G+C Gram-positive bacteria)]</Hit_def>
+  <Hit_accession>H8ZKW0</Hit_accession>
+  <Hit_len>353</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>237.654</Hsp_bit-score>
+      <Hsp_score>605</Hsp_score>
+      <Hsp_evalue>1.35259e-74</Hsp_evalue>
+      <Hsp_query-from>6</Hsp_query-from>
+      <Hsp_query-to>360</Hsp_query-to>
+      <Hsp_hit-from>6</Hsp_hit-from>
+      <Hsp_hit-to>338</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>152</Hsp_identity>
+      <Hsp_positive>204</Hsp_positive>
+      <Hsp_gaps>26</Hsp_gaps>
+      <Hsp_align-len>357</Hsp_align-len>
+      <Hsp_qseq>VFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPS--SMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVI</Hsp_qseq>
+      <Hsp_hseq>LYTVPTAGPDDVAALKAL--DGHSA-SDILAVIGKTEGNGCVNDFSRTLSAAVWHPLL-----------EDSAITVFSGGAEGVISPHVNIFVRDERQYSGHPRG--LVTAVGRTRVIGPEEIGRPAQVDAVHETVVALLTELGVGP-DDVHLVLIKCPLLSSDAIAGVHRRGLRPVTTDTYESMSRSRAASALGIAMALKECDRDRALLALEGRDDVWSARASASSGA---ELDDCHILVVAESDAAANPLRAAHTAMRDALDIQALTEVFDRIAA----EGGTVRQIFAKAEADPSGAIRGYRHTMLTDSDVNATRHARAAVGGLIAALHGNGAVYVSGGAEHQGPSGGGSVTVI</Hsp_hseq>
+      <Hsp_midline>++ +P   P D + L+ L   G  A +DI+AV+GKTEGNGCVND++R  + A+    L           E     V SGG EGV+SPH  +F R     +  P G  L   +  TR   PEEIGR AQ+      V   + + G+   DD+H V +KCPLL+   IA    RG  PVTTDTYESM  SR ASALGIA+A +E     ++L  E   + WS  +S +S +   EL+   ++ +  S+ A + L  AH  M DA+D  ++    + +      E   +  +FAKAEA P G +RG RHTML+DSD+N+TRHARA  G  IA++ G+G VYVSGGAEHQGP+GGG   VI</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>17</Hit_num>
+  <Hit_id>sp|F4CUJ4.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyanuric acid amidohydrolase; Short=CAH [Pseudonocardia benzenivorans CB1190]</Hit_def>
+  <Hit_accession>F4CUJ4</Hit_accession>
+  <Hit_len>344</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>234.187</Hsp_bit-score>
+      <Hsp_score>596</Hsp_score>
+      <Hsp_evalue>2.78066e-73</Hsp_evalue>
+      <Hsp_query-from>1</Hsp_query-from>
+      <Hsp_query-to>362</Hsp_query-to>
+      <Hsp_hit-from>1</Hsp_hit-from>
+      <Hsp_hit-to>341</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>154</Hsp_identity>
+      <Hsp_positive>201</Hsp_positive>
+      <Hsp_gaps>29</Hsp_gaps>
+      <Hsp_align-len>366</Hsp_align-len>
+      <Hsp_qseq>MYHIDVFRIPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKR--LTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEV--PSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSDDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIAR</Hsp_qseq>
+      <Hsp_hseq>MTVVDIVKRTTSSPDDTALVKTLADAG-YSTADVVALVAKTEGNGCVNDFSRTLADHTWDAVL------PADAVT-----VFSGGTEGVLSPHASAF-----VGTDRPAAPEGALVAAVGRTASIPIADLGRAGQVRAVAARVRELCADAALEP-GDVHLVLVKCPLLTTESISRCLADGVEPATRDTLRSMAMSRAASALGVAVALGEISEPDAAAALRGEADVWS---SVASISSGAELDDCHILVLGNSPAAHGPLRAVHGVMRDAMDA----RTVLDLLDRVSADGGEVVQVLAKAEADPSGSIRGRRHTMLTDSDLSSTRHARAAVGGLLAGLVGDSAIYVSGGAEHQGPPGGGPVTVVYR</Hsp_hseq>
+      <Hsp_midline>M  +D+ +    SP DT+ ++ L + G  + AD+VA++ KTEGNGCVND++R  A     A L      P   V      V SGGTEGVLSPH + F     +   RPA     L   +  T      ++GR  Q+   A  V+    DA +    D+H V VKCPLLT   I+   + G  P T DT  SM  SR ASALG+A+A  E+  P +        + WS   S+AS S+G EL+   ++ +G S  A   L   HGVM DA+DA    RT+  L  R   +   +V V AKAEA P G +RG RHTML+DSD++STRHARA  G  +A +VG   +YVSGGAEHQGP GGGP  V+ R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>18</Hit_num>
+  <Hit_id>sp|E3JD18.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyclic amide hydrolase; Short=CyAH; AltName: Full=Ring-opening amidohydrolase [Pseudofrankia inefficax]</Hit_def>
+  <Hit_accession>E3JD18</Hit_accession>
+  <Hit_len>390</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>190.274</Hsp_bit-score>
+      <Hsp_score>482</Hsp_score>
+      <Hsp_evalue>7.31176e-56</Hsp_evalue>
+      <Hsp_query-from>9</Hsp_query-from>
+      <Hsp_query-to>362</Hsp_query-to>
+      <Hsp_hit-from>23</Hsp_hit-from>
+      <Hsp_hit-to>386</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>136</Hsp_identity>
+      <Hsp_positive>193</Hsp_positive>
+      <Hsp_gaps>18</Hsp_gaps>
+      <Hsp_align-len>368</Hsp_align-len>
+      <Hsp_qseq>IPCHSPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAIDAHRPAGKR---LTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTD----TYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRSD-----DEMDRIVNVFAKAEASPDGVVRGMRHTMLSDSDINSTRHARAVTGAAIASVVGHGMVYVSGGAE--HQGPAGGGPFAVIAR</Hsp_qseq>
+      <Hsp_hseq>VPMLAPNDTAAFRALFASGAVDPASVVALIAKSEGSGLHNDHARVFADVSLRTALAEARGCPVEDLADSVTVAVSGGSPGVISPHVTVVTQEWVADL--PAGLPGVGLVVGRGHTEPILPEDIGRTAQVDKVADAVAAAMLDAGVTDPDDVHLVMVKGPALSSRAVADALSRGKTVVTGDYGIGPMGSMCWSNDASALGVAVALGEVKRDLVADDRIRSDWDLFSAVAATSSGGEKRGGEVLLLANSAQSASELRIGHGITRDMADTEGIKTAIRTAGVDFDCCLSPAQQAQVVQVFGKFVLPGSDVLRGQHITALDDHEAHHV--AKAVGGALVVSITGQPMSFISGGERNSHMGPPGGNPVAAVVR</Hsp_hseq>
+      <Hsp_midline>+P  +P DT+    L  +G V PA +VA++ K+EG+G  ND+ R +A   L   L      P  ++   V   +SGG+ GV+SPH TV  +    D   PAG     L +G   T   LPE+IGR AQ+ + A AV  AM DAG+   DD+H V VK P L+   +A A SRG   VT D       SM +S  ASALG+A+A  EV   ++ D+ + +DW L S++A+ S+G E     V+ +  S Q+ SEL I HG+  D  D   ++  I + G+  D      +  ++V VF K       V+RG   T L D + +    A+AV GA + S+ G  M ++SGG    H GP GG P A + R</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+<Hit>
+  <Hit_num>19</Hit_num>
+  <Hit_id>sp|H8ZKS8.1|</Hit_id>
+  <Hit_def>RecName: Full=Cyclic amide hydrolase; Short=CyAH; AltName: Full=Ring-opening amidohydrolase [Rhodococcus sp. (in: high G+C Gram-positive bacteria)]</Hit_def>
+  <Hit_accession>H8ZKS8</Hit_accession>
+  <Hit_len>349</Hit_len>
+  <Hit_hsps>
+    <Hsp>
+      <Hsp_num>1</Hsp_num>
+      <Hsp_bit-score>155.992</Hsp_bit-score>
+      <Hsp_score>393</Hsp_score>
+      <Hsp_evalue>4.4311e-43</Hsp_evalue>
+      <Hsp_query-from>13</Hsp_query-from>
+      <Hsp_query-to>362</Hsp_query-to>
+      <Hsp_hit-from>3</Hsp_hit-from>
+      <Hsp_hit-to>349</Hsp_hit-to>
+      <Hsp_query-frame>0</Hsp_query-frame>
+      <Hsp_hit-frame>0</Hsp_hit-frame>
+      <Hsp_identity>123</Hsp_identity>
+      <Hsp_positive>178</Hsp_positive>
+      <Hsp_gaps>15</Hsp_gaps>
+      <Hsp_align-len>356</Hsp_align-len>
+      <Hsp_qseq>SPGDTSGLEDLIETGRVAPADIVAVMGKTEGNGCVNDYTREYATAMLAACLGRHLQLPPHEVEKRVAFVMSGGTEGVLSPHHTVFARRPAID-AHRPAGKRLTLGIAFTRDFLPEEIGRHAQITETAGAVKRAMRDAGIASIDDLHFVQVKCPLLTPAKIASARSRGCAPVTTDTYESMGYSRGASALGIALATEEVPSSMLVDESVLNDWSLSSSLASASAGIELEHNVVIAIGMSEQATSELVIAHGVMSDAIDAASVRRTIESLGIRS----DDEMDRIVNVFAKAEASPDGVVRGMRHTMLSDS-DINSTRHARAVTGAAIASVVGHGMVYVSGGAEHQGPAGGGPFAVIAR</Hsp_qseq>
+      <Hsp_hseq>SPEDTAGVEAALAAEGFSPTDVRAVMCMTESDG----FGRGYASLAFAHAFAPALGCPPEDVAQQIPMIMIGGCSGLVTPYAAVFVDDPASSWVTDGSGGGLSIGVTTTATLNPLDVGTPAMVDAVADAVRSAMAAAGIDKVADVHNVQIKTPWPSSAALLDGPLSGL-----DAGSVGAMARAAGALGVAVALGEVSRADITADVFLRDPNLRSDVASVSAGTERVDAAVLVMGNSPTSASPYRIGHGVLRDGIDPHGVLDALRAVGIDSGWPFTADTTPVEHVFLKSAVDGTDECRGRRHVLRTDYLGPYSWLLGKAVVHATVASIVGDPMMQVSGGGEHQGPPGGGTVAVIAR</Hsp_hseq>
+      <Hsp_midline>SP DT+G+E  +     +P D+ AVM  TE +G    + R YA+   A      L  PP +V +++  +M GG  G+++P+  VF   PA       +G  L++G+  T    P ++G  A +   A AV+ AM  AGI  + D+H VQ+K P  + A +      G      D       +R A ALG+A+A  EV  + +  +  L D +L S +AS SAG E     V+ +G S  + S   I HGV+ D ID   V   + ++GI S      +   + +VF K+        RG RH + +D     S    +AV  A +AS+VG  M+ VSGG EHQGP GGG  AVIAR</Hsp_midline>
+    </Hsp>
+  </Hit_hsps>
+</Hit>
+</Iteration_hits>
+  <Iteration_stat>
+    <Statistics>
+      <Statistics_db-num>488044</Statistics_db-num>
+      <Statistics_db-len>186244593</Statistics_db-len>
+      <Statistics_hsp-len>0</Statistics_hsp-len>
+      <Statistics_eff-space>0</Statistics_eff-space>
+      <Statistics_kappa>0.041</Statistics_kappa>
+      <Statistics_lambda>0.267</Statistics_lambda>
+      <Statistics_entropy>0.14</Statistics_entropy>
+    </Statistics>
+  </Iteration_stat>
+</Iteration>
+</BlastOutput_iterations>
+</BlastOutput>
