@@ -18,6 +18,9 @@ from Bio.SeqRecord import SeqRecord
 from pathlib import Path
 from Bio.PDB import PDBList, PDBParser
 from Bio.PDB.SASA import ShrakeRupley
+import random
+from Bio.Phylo.Consensus import bootstrap_trees, get_support
+
 
 
 def search_ncbi_records(email, query, db="nuccore", retmax=20):
@@ -730,11 +733,18 @@ def build_phylogenetic_tree(
 
     # 1. Inferir a árvore Neighbor-Joining com BLOSUM62 (com cache)
     if not os.path.exists(tree_file):
+        random.seed(42) 
         aln = AlignIO.read(alignment_file, "fasta")
         for record in aln:
             record.seq = record.seq.upper()
-        dm = DistanceCalculator(model).get_distance(aln)
+        calc = DistanceCalculator(model)
+        dm = calc.get_distance(aln)
         tree_nj = DistanceTreeConstructor().nj(dm)
+
+        # Calcular bootstrap 1000
+        construtor = DistanceTreeConstructor(calc, "nj")
+        replicas = list(bootstrap_trees(aln, 1000, construtor))
+        tree_nj = get_support(tree_nj, replicas)
 
         for clade in tree_nj.find_clades():
             if clade.name and clade.name.startswith("Inner"):
@@ -750,9 +760,8 @@ def build_phylogenetic_tree(
    # 3. Desenhar com espaço reservado à direita para os nomes
     max_depth = max(tree.depths().values())
     fig, ax = plt.subplots(figsize=figsize)
-    Phylo.draw(tree, axes=ax, branch_labels=lambda c: None, do_show=False)
+    Phylo.draw(tree, axes=ax,  branch_labels=lambda c: f"{c.confidence:.0f}" if c.confidence is not None else "", do_show=False,)
     ax.set_xlim(-0.02 * max_depth, max_depth * (1 + label_space))
-
     plt.tight_layout()
     plt.savefig(img_file, dpi=300, bbox_inches="tight")
     plt.close(fig)
